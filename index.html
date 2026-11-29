@@ -324,7 +324,14 @@
     .ev-list { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 28px; }
   }
   @media (max-width: 860px) {
-    .bar nav { display: none; } .bar .bar-ctas { margin-left: auto; }
+    /* phones: logo and both buttons on top, the whole menu on a second row you can swipe */
+    html { scroll-padding-top: 104px; }
+    .bar .wrap { flex-wrap: wrap; height: auto; column-gap: 12px; row-gap: 0; }
+    .brand { height: 52px; } .bar .bar-ctas { margin-left: auto; }
+    .bar nav { order: 3; flex: 0 0 100%; margin: 0 0 0 -11px; padding: 0 0 8px; overflow-x: auto; scrollbar-width: none;
+      -webkit-mask-image: linear-gradient(90deg, #000 88%, transparent); mask-image: linear-gradient(90deg, #000 88%, transparent); }
+    .bar nav::-webkit-scrollbar { display: none; }
+    .bar nav a { white-space: nowrap; flex: none; }
     .three, .calc, .offer { grid-template-columns: 1fr; }
     .three { gap: 28px; }
     .tour { grid-template-columns: 1fr; gap: 0; }
@@ -336,6 +343,8 @@
     .rail-nav { display: none; }
     .hl { height: 520px; }
   }
+  @media (max-width: 400px) { .bar .bar-ctas { gap: 6px; } .bar .pill { padding: 8px 11px; font-size: .78rem; } .brand { font-size: 1rem; } }
+  @media (max-width: 360px) { .brand { font-size: 0; gap: 0; } .coin { width: 28px; height: 28px; } }
   @media (max-width: 620px) {
     .bento, .keys { grid-template-columns: 1fr; }
     .tile.s2, .tile.s3, .tile.s4, .tile.s6 { grid-column: auto; }
@@ -379,7 +388,7 @@
 <header class="bar" id="bar"><div class="wrap">
   <a class="brand" href="#"><span class="coin" aria-hidden="true"></span>Chauchera</a>
   <nav aria-label="Secciones"><a href="#lo-esencial">Funciones</a><a href="#como">Cómo funciona</a><a href="#ecuador">Ecuador</a><a href="#calculadora">Calculadora</a><a href="#precio">Precio</a><a href="#preguntas">Preguntas</a><a href="./guias/">Guías</a></nav>
-  <span class="bar-ctas"><a class="pill ghost" data-href="buy" data-sale>Comprar</a><a class="pill" data-href="download" data-sale>Probar gratis</a></span>
+  <span class="bar-ctas"><a class="pill" data-href="buy" data-sale>Comprar</a><a class="pill" data-href="download" data-sale>Probar gratis</a></span>
 </div></header>
 
 <main>
