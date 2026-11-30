@@ -206,6 +206,7 @@
   .ways li { display: grid; gap: 2px; }
   .ways b { font-weight: 600; } .ways span { color: var(--ink-2); }
   .ways .soon { font: 600 .74rem/1 var(--sans); color: var(--copper); border: 1px solid var(--copper-deep); background: var(--copper-deep); padding: 4px 8px; border-radius: 99px; margin-left: 8px; vertical-align: 2px; }
+  @media (min-width: 861px) { .phone-grid.flip > figure { order: 2; } }
   @media (max-width: 860px) { .phone-grid { grid-template-columns: 1fr; gap: 36px; } }
 
   /* ── made for Mac: keys ── */
@@ -229,7 +230,7 @@
   .offer { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 18px; margin-top: 60px; }
   .offer .tile { min-height: 340px; }
   .plans { grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: stretch; }
-  .price small { font-size: clamp(1.05rem, 1.6vw, 1.35rem); font-weight: 600; letter-spacing: -0.01em; color: var(--ink-2); margin-left: 4px; }
+  .price small, .tile .num small { font-size: clamp(1.05rem, 1.6vw, 1.35rem); font-weight: 600; letter-spacing: -0.01em; color: var(--ink-2); margin-left: 4px; }
   .copper .price small { color: inherit; opacity: .75; }
   .plans .ticks li.h { margin-top: 8px; color: var(--ink); }
   .plans .ticks li.h:first-child { margin-top: 0; }
@@ -318,7 +319,7 @@
 
   /* ── household: one month of two people ── */
   .split { margin: 0; background: var(--tile); border-radius: 30px; padding: 26px 24px 22px; max-width: 520px; width: 100%; justify-self: center; }
-  .split-head { display: flex; justify-content: space-between; align-items: baseline; margin: 0 4px 14px; }
+  .split-head { display: flex; flex-wrap: wrap; gap: 4px 12px; justify-content: space-between; align-items: baseline; margin: 0 4px 14px; }
   .split-head b { font: 650 1.15rem/1 var(--display); letter-spacing: -0.02em; } .split-head span { color: var(--ink-3); font-size: .9rem; }
   .split table { width: 100%; border-collapse: collapse; font-size: .95rem; font-variant-numeric: tabular-nums; }
   .split th { font: 600 .78rem/1 var(--sans); color: var(--ink-3); text-align: left; padding: 0 4px 10px; }
@@ -329,7 +330,7 @@
   .split .who.both { background: var(--copper-deep); color: var(--copper-2); }
   .owe { margin: 12px 0 0; padding: 14px 16px; border-radius: 16px; background: var(--copper-deep); color: var(--ink-2); font-size: .95rem; }
   .owe b { color: var(--ink); font-weight: 650; }
-  @media (max-width: 480px) { .split { padding: 20px 14px 16px; } .split table { font-size: .86rem; } .split th:nth-child(2), .split td:nth-child(2) { display: none; } }
+  @media (max-width: 480px) { .split { padding: 20px 14px 16px; } .split table { font-size: .86rem; } .split th:nth-child(2), .split td:nth-child(2) { display: none; } .split.keep th:nth-child(2), .split.keep td:nth-child(2) { display: table-cell; } }
 
   /* ── iPhone, drawn from the app's home screen (ios/Chauchera Home) ── */
   .iphone { margin: 0; justify-self: center; width: min(320px, 82vw); aspect-ratio: 9 / 19.5; padding: 11px; border-radius: 54px;

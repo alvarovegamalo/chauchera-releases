@@ -45,6 +45,7 @@
   "Tarjetas: fecha de corte, pago total, pago mínimo, compras a meses y aviso antes de pagar",
   "Suscripciones y gastos hormiga, con aviso cuando una suscripción sube de precio",
   "Metas de ahorro con aporte mensual y aviso si vas atrasado",
+  "Asistente: ideas de tus propios gastos para llegar a tu meta, lo que cuesta pagar solo el mínimo de la tarjeta, un chequeo y lecciones simples",
   "Modo pareja: lo tuyo, lo de tu pareja y lo compartido, y quién le debe a quién",
   "Categorías sugeridas que aprenden de tus correcciones, sin enviar nada a internet",
   "Escanea un recibo: el total, la fecha y el local se leen en tu equipo",
@@ -115,6 +116,14 @@
   },
   {
    "@type": "Question",
+   "name": "¿Chauchera me ayuda a ahorrar?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Sí. Con el asistente (llega en la próxima versión) le dices para qué quieres ahorrar, por ejemplo $5.000 para un viaje, y te dice cuánto apartar cada mes y de dónde sacarlo en tus propios gastos: los gastos hormiga, un poco menos en restaurantes o delivery, las suscripciones que puedes revisar. Te muestra lo que cuesta pagar solo el mínimo de tu tarjeta y cuánto te ahorras si pagas más, y te hace un chequeo: fondo de emergencia, cuánto ahorras de lo que ganas y tus deudas. Viene en Básica, $40 al año."
+   }
+  },
+  {
+   "@type": "Question",
    "name": "¿Qué plan me conviene?",
    "acceptedAnswer": {
     "@type": "Answer",
@@ -168,7 +177,7 @@
 <link rel="icon" href="./img/icon-192.png">
 <link rel="apple-touch-icon" href="./apple-touch-icon.png">
 <link rel="preload" href="./fonts/InterTight.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="./home.css?v=5">
+<link rel="stylesheet" href="./home.css?v=6">
 </head>
 <body class="lista">
 <script>
@@ -253,6 +262,63 @@
     <div class="tile s2 reveal" style="--d:1"><span class="m">Importa de todo</span><h3>Trae tus movimientos del banco.</h3><p>O pasa todo de una vez desde Quicken u otra app de finanzas que exporte QIF.</p>
       <div class="chips"><span>OFX</span><span>QFX</span><span>QIF</span><span>CSV</span><span>Excel</span><span>Quicken</span></div></div>
     <div class="tile s2 reveal" style="--d:2"><span class="m">Avisos</span><h3>Nada se te pasa.</h3><p>Recordatorios de pagos, saldo bajo, gastos grandes y presupuestos pasados.</p></div>
+  </div>
+</div></section>
+
+<!-- ── assistant ── -->
+<section id="asistente" class="tight"><div class="wrap">
+  <h2 class="center reveal">Un asistente que te ayuda <em>a ahorrar de verdad</em>.</h2>
+  <p class="lede center reveal" style="--d:1">Dile para qué quieres ahorrar y Chauchera busca la plata en tus propios gastos. También te enseña a usar bien tu tarjeta y te hace un chequeo de cómo vas. Todo se calcula en tu Mac, con tus números.</p>
+  <p class="center reveal" style="margin:22px 0 0"><span class="next">Llega en la próxima versión</span></p>
+  <div class="phone-grid">
+    <figure class="split reveal" aria-label="Ejemplo: una meta de $5.000 para un viaje y de dónde sale la plata">
+      <div class="split-head"><b>Viaje a Galápagos · $5.000</b><span>en 24 meses</span></div>
+      <table>
+        <thead><tr><th scope="col">Idea</th><th scope="col">Por qué</th><th scope="col" class="r">Al mes</th></tr></thead>
+        <tbody>
+          <tr><td>Este mes, sin cafés</td><td>18 cafés el mes pasado: $77,40</td><td class="r">+$75</td></tr>
+          <tr><td>Restaurantes</td><td>$240 al mes, un cuarto menos</td><td class="r">+$60</td></tr>
+          <tr><td>Delivery</td><td>$180 al mes, un cuarto menos</td><td class="r">+$45</td></tr>
+          <tr><td>Gimnasio</td><td>Suscripción para revisar</td><td class="r">+$30</td></tr>
+        </tbody>
+      </table>
+      <figcaption class="owe">Necesitas $208,34 al mes. <b>Con estas cuatro ideas juntas $210: llegas a tiempo.</b></figcaption>
+    </figure>
+    <div class="reveal" style="--d:1">
+      <h3>Dile cuánto quieres juntar. Te dice de dónde sacarlo.</h3>
+      <ul class="ways">
+        <li><b>Una meta con fecha</b><span>El viaje, el carro, la entrada de la casa o tu fondo de emergencia: lo que necesitas apartar cada mes para llegar.</span></li>
+        <li><b>Ideas de tus propios gastos</b><span>Los gastos hormiga del mes pasado, un poco menos en restaurantes, delivery o compras, y las suscripciones que puedes revisar. Lo que más suma, primero.</span></li>
+        <li><b>Te dice si alcanza</b><span>Y si no alcanza, cuánto te falta y en cuántos meses llegarías solo con esas ideas.</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="phone-grid flip">
+    <figure class="split keep reveal" aria-label="Ejemplo: lo que cuesta pagar solo el mínimo de una tarjeta">
+      <div class="split-head"><b>Tarjeta · deuda de $1.000</b><span>24&nbsp;% anual</span></div>
+      <table>
+        <thead><tr><th scope="col">Si pagas</th><th scope="col">Terminas en</th><th scope="col" class="r">Intereses</th></tr></thead>
+        <tbody>
+          <tr><td>Solo el mínimo, $50</td><td>26 meses</td><td class="r">$289,88</td></tr>
+          <tr><td>El doble, $100</td><td>12 meses</td><td class="r">$127,04</td></tr>
+          <tr><td>El total, a tiempo</td><td>este mes</td><td class="r">$0</td></tr>
+        </tbody>
+      </table>
+      <figcaption class="owe">Pagando el doble del mínimo <b>te ahorras $162,84 y 14 meses</b>. Sin volver a usar la tarjeta.</figcaption>
+    </figure>
+    <div class="reveal" style="--d:1">
+      <h3>Pagar el mínimo no es buena idea. Te muestra cuánto cuesta.</h3>
+      <ul class="ways">
+        <li><b>Pago total o pago mínimo</b><span>Cuánto pagar y hasta cuándo para no pagar intereses, con la fecha de corte de cada tarjeta.</span></li>
+        <li><b>Lo que cuesta el mínimo</b><span>En meses y en dólares, con la tasa de tu tarjeta, y cuánto te ahorras si pagas más.</span></li>
+        <li><b>Cuánto de tu cupo usas</b><span>Por encima del 30&nbsp;% te avisa: cuida tu historial de crédito y te deja espacio para una emergencia.</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="bento">
+    <div class="tile s2 reveal"><span class="m">Chequeo</span><h3>Cómo vas, en una mirada.</h3><p>Cuántos meses de gastos cubre tu fondo de emergencia, cuánto ahorras de lo que ganas, tu semáforo de deudas, los presupuestos pasados y lo que se va en suscripciones al año.</p></div>
+    <div class="tile s2 reveal" style="--d:1"><span class="m">Aprende</span><h3>Lo que nadie te enseñó de la tarjeta.</h3><p>Corte y fecha de pago, compras a meses, avances de efectivo, el historial de crédito, págate primero, la regla de las 24 horas y más, en palabras simples.</p></div>
+    <div class="tile s2 copper reveal" style="--d:2"><span class="m">Se paga solo</span><h3>Básica cuesta $40 al año.</h3><p>Solo los cafés del ejemplo son $900 al año para tu viaje, y pagar el doble del mínimo te ahorra $162,84. Con seguir una sola idea, Chauchera se paga sola.</p><span class="num c">$900<small>/año</small></span></div>
   </div>
 </div></section>
 
@@ -451,6 +517,7 @@
         <li>Cuentas, tarjetas y efectivo, en cualquier moneda</li>
         <li>¿Me alcanza? hasta tu próximo ingreso</li>
         <li>Presupuesto por categoría y metas de ahorro</li>
+        <li>Asistente: ideas para llegar a tu meta, tu tarjeta sin intereses y un chequeo</li>
         <li>Calendario de pagos con el saldo de cada día</li>
         <li>Tarjetas: corte, pago mínimo y compras a meses</li>
         <li>Sal de deudas: tu plan para pagarlas</li>
@@ -501,6 +568,7 @@
     <details><summary>¿Qué significa «chauchera»?</summary><p>En Ecuador, y en buena parte de los Andes, la chauchera es el monedero de las monedas sueltas, las «chauchas». De ahí el nombre, y la moneda de cobre del logo.</p></details>
     <details><summary>¿Necesita conexión con mi banco?</summary><p>No, y nunca te pedirá la clave de tu banco. Importas los movimientos con los archivos que te da tu banco (OFX, QFX, QIF, CSV o Excel), los pasas desde otra app de finanzas o los escribes.</p></details>
     <details data-sale><summary>¿Cómo pago?</summary><p>Con PayPal o con tarjeta de débito o crédito (a través de PayPal): toca <i>Comprar</i>, pagas y ves tu clave al instante. En Chauchera: <i>Tengo una clave</i>, pegas la clave y listo (necesitas internet esa vez). Es una suscripción anual (Básica $40 o Completa $60 al año), para dos Macs tuyas; si cambias de computadora, escríbenos y la movemos.</p></details>
+    <details><summary>¿Chauchera me ayuda a ahorrar?</summary><p>Sí. Con el asistente (llega en la próxima versión) le dices para qué quieres ahorrar, por ejemplo $5.000 para un viaje, y te dice cuánto apartar cada mes y de dónde sacarlo en tus propios gastos: los gastos hormiga, un poco menos en restaurantes o delivery, las suscripciones que puedes revisar. Te muestra lo que cuesta pagar solo el mínimo de tu tarjeta y cuánto te ahorras si pagas más, y te hace un chequeo: fondo de emergencia, cuánto ahorras de lo que ganas y tus deudas. Viene en Básica, $40 al año.</p></details>
     <details><summary>¿Qué plan me conviene?</summary><p>Si solo quieres ordenar tus cuentas, tu presupuesto, tus tarjetas y tus deudas, <b>Básica</b> te alcanza. Toma <b>Completa</b> si vives en Ecuador y declaras gastos personales o impuesto a la renta, o si quieres planificar en serio: Mi plan, tu patrimonio, el simulador ¿Y si…? o el modo pareja. En la prueba de 7 días usas todo, así que puedes decidir después.</p></details>
     <details><summary>¿Y si no me convence?</summary><p>Tienes 30 días desde que pagas para pedir tu plata de vuelta, sin explicaciones. Escríbenos por <a href="https://wa.me/593999962080?text=Hola%2C%20tengo%20una%20pregunta%20sobre%20Chauchera.">WhatsApp</a> o a avmlabs.dev.ec@gmail.com.</p></details>
     <details><summary>¿Cómo se renueva y qué pasa si no renuevo?</summary><p>Con PayPal la suscripción se renueva sola cada año y la cancelas cuando quieras. Si pagaste por transferencia o Deuna, te escribimos antes de que venza para renovar. Si no renuevas, nada se borra: tus cuentas siguen en tu Mac y puedes verlas y exportarlas cuando quieras; para seguir anotando, renuevas.</p></details>
