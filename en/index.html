@@ -1,0 +1,372 @@
+<!doctype html>
+<!-- Chauchera's home page in English (the Spanish one is ../index.html): the waiting list now, Download and Buy at launch. Fill in CONFIG below
+     first: scripts/check_store.sh refuses while a {{…}} is left. The calculator runs in the browser (chauchera.js). -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chauchera · Personal and household finance on your Mac</title>
+<link rel="canonical" href="https://chauchera.alvarovm.uk/en/">
+<link rel="alternate" hreflang="es" href="https://chauchera.alvarovm.uk/">
+<link rel="alternate" hreflang="en" href="https://chauchera.alvarovm.uk/en/">
+<link rel="alternate" hreflang="x-default" href="https://chauchera.alvarovm.uk/en/">
+<meta name="description" content="Personal and household finance for Mac: accounts, cards, budgets, goals, a debt payoff plan, subscriptions and a couples mode. Pay once, no subscription, no bank login. Your data stays on your computer.">
+<meta property="og:title" content="Chauchera · Your money in order. Your household's too.">
+<meta property="og:description" content="Accounts, budgets, goals and debts on your Mac. Pay once: no subscription, no bank login.">
+<meta property="og:image" content="https://chauchera.alvarovm.uk/img/app/inicio-1200.jpg">
+<meta property="og:url" content="https://chauchera.alvarovm.uk/en/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Chauchera">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="es_EC">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "SoftwareApplication",
+ "name": "Chauchera",
+ "url": "https://chauchera.alvarovm.uk/en/",
+ "description": "Personal and household finance app for Mac: accounts, cards, budgets, goals, a debt payoff plan, subscriptions and a couples mode. Pay once. Your data stays on your computer.",
+ "applicationCategory": "FinanceApplication",
+ "operatingSystem": "macOS 13 or later (Apple Silicon and Intel)",
+ "inLanguage": ["en", "es"],
+ "image": "https://chauchera.alvarovm.uk/img/icon-192.png",
+ "screenshot": "https://chauchera.alvarovm.uk/img/app/inicio-1200.jpg",
+ "downloadUrl": "https://github.com/alvarovegamalo/chauchera-releases/releases/latest/download/Chauchera-para-Mac.dmg",
+ "featureList": [
+  "Bank accounts, cards and cash in one place, in any currency",
+  "Budgets by category, and what you can spend until your next paycheck",
+  "My plan: your 3 money goals for the year, with simple steps",
+  "Net-worth target: income × age ÷ 10, against what you have",
+  "Debt payoff: a traffic light, avalanche or snowball, and a Word download",
+  "What-if simulator: a purchase, a loan or a raise, and your next 12 months",
+  "Credit cards: statement date, full and minimum payment, installments and a reminder",
+  "Subscriptions and small everyday spending, with a warning when a price goes up",
+  "Savings goals with a monthly amount and a warning if you fall behind",
+  "Couples mode: yours, your partner's and shared, and who owes whom",
+  "Suggested categories that learn from your corrections, with nothing sent online",
+  "Scan a receipt: total, date and store read on your own computer",
+  "Import from your bank (OFX, QFX, QIF, CSV, Excel) or from another finance app",
+  "7-day free trial"
+ ],
+ "offers": {"@type": "Offer", "price": "40", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://chauchera.alvarovm.uk/en/#pricing", "description": "One-time payment"},
+ "publisher": {"@type": "Organization", "name": "AVM Labs", "url": "https://avmlabs.alvarovm.uk/"}
+}
+</script>
+<meta name="theme-color" content="#0c0a09">
+<link rel="icon" href="../img/icon-192.png">
+<link rel="preload" href="../fonts/InterTight.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../home.css?v=2">
+</head>
+<body class="lista">
+<script>
+  // ── Fill these in before publishing (scripts/check_store.sh checks) ───────────────────────────────
+  const CONFIG = {
+    nextShipped: false,                  // true the day 2.4 is the download: removes every "Próxima versión" tag
+    mode: "sale",                        // "lista" until launch (the waiting list), then "sale" (Download and Buy)
+    price: "40",                         // one-time, launch price until launchEnds (then regularPrice): shown as "$40"; empty: buttons just say "Comprar"
+    regularPrice: "40",
+    launchEnds: "2026-12-21T05:00:00Z",  // the end of Dec 20 in Ecuador; the checkout switches at the same moment (pay/ LAUNCH_UNTIL)
+    buyUrl: "https://chauchera.alvarovm.uk/pagar/chauchera",   // the checkout (pay/): PayPal or card
+    download: "https://github.com/alvarovegamalo/chauchera-releases/releases/latest/download/Chauchera-para-Mac.dmg",   // RELEASES = https://github.com/alvarovegamalo/chauchera-releases
+    email: "avmlabs.dev.ec@gmail.com",                 // where people write to you
+    name: "Alvaro Vega Malo",                  // who makes Chauchera (as in the privacy policy)
+  };
+  document.body.className = CONFIG.mode === "sale" ? "sale" : "lista";
+</script>
+
+<header class="bar" id="bar"><div class="wrap">
+  <a class="brand" href="#"><span class="coin" aria-hidden="true"></span>Chauchera</a>
+  <nav aria-label="Sections"><a href="#features">Features</a><a href="#plan">Your plan</a><a href="#household">Household</a><a href="#privacy">Privacy</a><a href="#iphone">iPhone</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="../" hreflang="es" lang="es">Español</a></nav>
+  <span class="bar-ctas"><a class="pill" data-href="download" data-sale>Try it free</a></span>
+</div></header>
+
+<main>
+<section class="hero center" id="top"><div class="wrap">
+  <h1 class="rise" style="--d:1">Your money in order.<br><em>Your household's too.</em></h1>
+  <p class="lede rise" style="--d:2">Your accounts, cards, budgets, goals and debts in one place, on your Mac. Know what you can spend today and how to get where you want to be. No subscription, and no one ever gets your bank login.</p>
+
+  <div class="rise" style="--d:3" data-sale>
+    <div class="ctas"><a class="btn" data-href="download">Download · free for 7 days</a><a class="btn ghost" data-href="buy">Buy<span data-optional="price"> · $<span data-text="price"></span></span></a></div>
+    <p class="small" style="margin:16px 0 0">7-day trial, no card · In English or Spanish, in your currency · macOS 13 or later, Apple Silicon and Intel</p>
+  </div>
+
+  <figure class="mac rise" style="--d:4" id="hero-mac">
+    <div class="screen"><div class="glassy"><img class="on" src="../img/app/inicio.jpg" srcset="../img/app/inicio-1200.jpg 1200w, ../img/app/inicio.jpg 2400w" sizes="(max-width: 1100px) 92vw, 1000px"
+      alt="Chauchera on a Mac in dark mode: the home screen with net worth, cash and banks, what you owe and the month, with sample data" width="2400" height="1500" fetchpriority="high"></div></div>
+    <div class="base"></div>
+  </figure>
+  <div class="floor" aria-hidden="true"></div>
+</div></section>
+
+<section id="features" class="tight">
+  <div class="wrap rail-head">
+  <h2 class="reveal">All your money, at a glance.</h2>
+    <div class="rail-nav">
+      <button type="button" data-dir="-1" aria-label="Previous"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3L5 8l5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <button type="button" data-dir="1" aria-label="Next"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </div>
+  </div>
+  <div class="rail" id="rail" tabindex="0" aria-label="Chauchera's essentials; use the arrow keys to move">
+    <article class="hl copper"><div class="txt"><span class="m">Can I afford it?</span><h3>What you can spend until your next paycheck, with every bill still paid.</h3></div>
+      <div class="big">$336.00</div></article>
+    <article class="hl"><div class="txt"><span class="m">Accounts</span><h3>Banks, cards and cash, in one place.</h3></div>
+      <div class="pic"><img src="../img/app/c-transacciones.jpg" alt="" loading="lazy"></div></article>
+    <article class="hl"><div class="txt"><span class="m">Budgets</span><h3>By category, month by month or for the whole year.</h3></div>
+      <div class="pic"><img src="../img/app/c-presupuesto.jpg" alt="" loading="lazy"></div></article>
+    <article class="hl"><div class="txt"><span class="m">Scheduled payments</span><h3>A calendar with your balance on every day.</h3></div>
+      <div class="pic"><img src="../img/app/c-calendario.jpg" alt="" loading="lazy"></div></article>
+    <article class="hl"><div class="txt"><span class="m">Cards</span><h3>Every installment purchase, with its payments in sight.</h3></div>
+      <div class="pic"><img src="../img/app/c-diferidos.jpg" alt="" loading="lazy"></div></article>
+    <article class="hl"><div class="txt"><span class="m">Reports</span><h3>Where your money goes, at a glance.</h3></div>
+      <div class="pic"><img src="../img/app/c-informes.jpg" alt="" loading="lazy"></div></article>
+  </div>
+  <div class="dots" id="dots"></div>
+</section>
+
+<section id="everyday" class="tight"><div class="wrap">
+  <h2 class="center reveal">Know where <em>your money goes</em>.</h2>
+  <p class="lede center reveal" style="--d:1">Everything you expect from a good personal finance app, with no ads and no one looking at your accounts.</p>
+  <div class="bento">
+    <div class="tile s2 copper reveal"><span class="m">Small spending <span class="next">Next version</span></span><h3>The little things that add up.</h3><p>Coffees, delivery and small purchases, added up for the month so you see them together.</p></div>
+    <div class="tile s2 reveal" style="--d:1"><span class="m">Subscriptions <span class="next">Next version</span></span><h3>Found for you.</h3><p>Chauchera finds what you pay every month and tells you when a subscription <b>goes up in price</b>.</p></div>
+    <div class="tile s2 reveal" style="--d:2"><span class="m">Categories that learn <span class="next">Next version</span></span><h3>Every correction counts.</h3><p>It suggests a category for each expense and learns from the ones you change. It all runs on your Mac: nothing is sent online.</p></div>
+    <div class="tile s3 reveal"><span class="m">Credit cards <span class="next">Next version</span></span><h3>Full payment, minimum payment, and when it's due.</h3><p>With your statement date, available credit, installment purchases and a reminder before the due date.</p></div>
+    <div class="tile s3 reveal" style="--d:1"><span class="m">Receipts <span class="next">Next version</span></span><h3>Scan a receipt and it fills itself in.</h3><p>Total, date and store are read from the photo, on your own computer.</p></div>
+    <div class="tile s2 reveal"><span class="m">Budgets</span><h3>As many as you need.</h3><p>Monthly or yearly view, leftovers that roll over to next month, and <b>Fill from history</b>.</p></div>
+    <div class="tile s2 reveal" style="--d:1"><span class="m">Import anything</span><h3>Bring in your bank transactions.</h3><p>Or move everything over at once from another finance app or from Excel.</p>
+      <div class="chips"><span>OFX</span><span>QFX</span><span>QIF</span><span>CSV</span><span>Excel</span><span>Quicken</span></div></div>
+    <div class="tile s2 reveal" style="--d:2"><span class="m">Alerts</span><h3>Nothing slips by.</h3><p>Bill reminders, low balances, large expenses and budgets gone over.</p></div>
+  </div>
+</div></section>
+
+<section id="plan" class="tight"><div class="wrap">
+  <h2 class="center reveal">From knowing what you spend <em>to knowing where you're headed</em>.</h2>
+  <p class="lede center reveal" style="--d:1">Chauchera looks at your own numbers and suggests a plan. You decide.</p>
+  <div class="bento">
+    <div class="tile s4 copper reveal"><span class="m">My plan <span class="next">Next version</span></span><h3>Your 3 money goals for the year, with simple steps.</h3><p>Peace of mind first, then something that truly makes you happy. Each goal comes with its reason and steps anyone can follow, and you rewrite it in your own words.</p></div>
+    <div class="tile s2 reveal" style="--d:1"><span class="m">Net worth <span class="next">Next version</span></span><h3>How much should you have at your age?</h3><p>Your yearly income times your age, divided by 10, against what you really have today.</p><span class="num c">× age ÷ 10</span></div>
+    <div class="tile s3 reveal"><span class="m">Get out of debt <span class="next">Next version</span></span><h3>A traffic light and a way out.</h3><p>All your debts in one list, a traffic light showing how much of your income goes to them, and the order to pay them: highest rate first or smallest balance first. Download it as a Word file to edit.</p>
+      <div class="chips"><span>Traffic light</span><span>Avalanche</span><span>Snowball</span><span>Word</span></div></div>
+    <div class="tile s3 reveal" style="--d:1"><span class="m">What if…? <span class="next">Next version</span></span><h3>Try it before you decide.</h3><p>A purchase paid at once or in installments, a loan or a raise: see your next 12 months. And before you buy, ask <b>can I afford it?</b></p></div>
+    <div class="tile s3 reveal"><span class="m">Savings goals <span class="next">Next version</span></span><h3>For the trip, the car or your emergency fund.</h3><p>With how much to set aside each month and a warning if you fall behind.</p></div>
+    <div class="tile s3 reveal" style="--d:1"><span class="m">What comes next</span><h3>Loans, investments and retirement.</h3><p><b>Loans</b> with their amortization table and scenarios for paying early. <b>Investments</b> with your portfolio. And a <b>retirement planner</b>.</p></div>
+  </div>
+</div></section>
+
+<section id="household" class="tight"><div class="wrap">
+  <h2 class="center reveal">Household money, <em>without the IOUs</em>.</h2>
+  <p class="lede center reveal" style="--d:1">Every account and every expense can be yours, your partner's or shared. Chauchera tells you who owes whom.</p>
+  <p class="center reveal" style="margin:22px 0 0"><span class="next">Coming in the next version</span></p>
+  <div class="phone-grid">
+    <figure class="split reveal" aria-label="Example: Ana and Luis's month in Chauchera">
+      <div class="split-head"><b>Ana and Luis</b><span>November</span></div>
+      <table>
+        <thead><tr><th scope="col">Expense</th><th scope="col">Paid by</th><th scope="col">Whose</th><th scope="col" class="r">Amount</th></tr></thead>
+        <tbody>
+          <tr><td>Rent</td><td>Luis</td><td><span class="who both">Shared</span></td><td class="r">$650.00</td></tr>
+          <tr><td>Groceries</td><td>Ana</td><td><span class="who both">Shared</span></td><td class="r">$186.40</td></tr>
+          <tr><td>Internet</td><td>Ana</td><td><span class="who both">Shared</span></td><td class="r">$35.00</td></tr>
+          <tr><td>Gym</td><td>Luis</td><td><span class="who">Luis</span></td><td class="r">$35.00</td></tr>
+          <tr><td>Dinner with friends</td><td>Ana</td><td><span class="who">Ana</span></td><td class="r">$42.00</td></tr>
+        </tbody>
+      </table>
+      <figcaption class="owe">Half and half: <b>Ana owes Luis $214.30</b></figcaption>
+    </figure>
+    <div class="reveal" style="--d:1">
+      <h3>Each of you with your own, and the home's costs shared.</h3>
+      <ul class="ways">
+        <li><b>Yours and your partner's</b><span>Every account and every expense has an owner. Personal stays personal.</span></li>
+        <li><b>Shared</b><span>Rent, groceries, utilities: split the way you agree, half and half or any share.</span></li>
+        <li><b>Who owes whom</b><span>Chauchera adds up what each of you paid and tells you what's left to settle. No calculator, no arguments.</span></li>
+      </ul>
+    </div>
+  </div>
+  <p class="small center" style="margin-top:22px">You keep one shared book on the household Mac.</p>
+</div></section>
+
+<section class="privacy center" id="privacy"><div class="wrap">
+  <h2 class="reveal">Your accounts stay<br><em>on your Mac</em>.</h2>
+  <p class="lede reveal" style="--d:1">Chauchera has no cloud to keep your data in. It's on your computer, and nowhere else.</p>
+  <div class="three">
+    <div class="reveal"><h3>No bank login</h3><p>It never asks for it and never connects to your bank. You import the files your bank gives you, or note your spending.</p></div>
+    <div class="reveal" style="--d:1"><h3>Automatic backups</h3><p>A full copy every day when it opens, every few hours if something changed, after imports and on quit. And, if you like, a second one in iCloud Drive or on an external disk.</p></div>
+    <div class="reveal" style="--d:2"><h3>Signed by Apple</h3><p>Chauchera for Mac is signed and notarized by Apple. And what you write down is yours: export it to CSV any time.</p></div>
+    <div class="reveal" style="--d:3"><h3>No tracking</h3><p>No ads, no analytics, no tracking cookies, in the app or on this page. <a href="../privacidad.html">Privacy policy</a>.</p></div>
+  </div>
+</div></section>
+
+<section id="phone" class="tight"><div class="wrap">
+  <h2 class="center reveal">Note it <em>from your phone</em>.</h2>
+  <p class="lede center reveal" style="--d:1">You spent $4 at the pharmacy. Email it to yourself or tell Siri, and Chauchera records it on your Mac, with its category.</p>
+  <div class="phone-grid">
+    <div class="chat reveal" aria-label="How it will work on WhatsApp, coming soon">
+      <span class="who">On WhatsApp · <span class="soon">coming soon</span></span>
+      <p class="bubble me">4 at the pharmacy</p>
+      <p class="bubble it">Noted: $4.00 · Health:Pharmacy · Cash</p>
+      <p class="bubble me">groceries 23.40 on the visa</p>
+      <p class="bubble it">Noted: $23.40 · Food:Groceries · Visa</p>
+      <p class="bubble me">lunch 6</p>
+      <p class="bubble it">Noted: $6.00 · Food:Restaurants · Cash<small>Each expense waits for review, with a blue dot, until you see it.</small></p>
+    </div>
+    <div class="reveal" style="--d:1">
+      <h3>Choose how to note it.</h3>
+      <ul class="ways">
+        <li><b>An email to yourself</b><span>Send "pharmacy 4.50" to your own address with +chauchera, and it reaches your Mac.</span></li>
+        <li><b>Siri on your iPhone</b><span>Set up a shortcut once (Chauchera walks you through it), then just tell Siri. Your note travels through your own iCloud Drive.</span></li>
+        <li><b>WhatsApp <span class="soon">coming soon</span></b><span>Message Chauchera's number. Your messages pass through encrypted for your Mac, which deletes them on arrival.</span></li>
+      </ul>
+      <p class="small" style="margin-top:22px">Your Mac can be off: it records it when you open Chauchera. Your accounts stay only on your computer.</p>
+    </div>
+  </div>
+</div></section>
+
+
+<section id="iphone" class="tight"><div class="wrap">
+  <h2 class="center reveal">And soon, <em>on your iPhone</em>.</h2>
+  <p class="lede center reveal" style="--d:1">Chauchera for iPhone is the whole app in your pocket: note an expense in seconds, scan the receipt and see what's left for the month, wherever you are.</p>
+  <div class="phone-grid">
+    <figure class="iphone reveal" aria-label="How Chauchera will look on iPhone: the home screen, with Note an expense, this month's spending, upcoming payments and the latest transactions">
+      <div class="ip-screen" aria-hidden="true">
+        <div class="ip-status"><span>9:41</span><span class="ip-island"></span><span class="ip-icons"><i></i><i></i><i></i></span></div>
+        <div class="ip-title"><span class="coin"></span>Chauchera</div>
+        <div class="ip-add">Note an expense</div>
+        <div class="ip-scan"><svg viewBox="0 0 20 20"><path d="M3 7V4.5A1.5 1.5 0 0 1 4.5 3H7M13 3h2.5A1.5 1.5 0 0 1 17 4.5V7M17 13v2.5a1.5 1.5 0 0 1-1.5 1.5H13M7 17H4.5A1.5 1.5 0 0 1 3 15.5V13M7 8h6M7 11h6M7 14h3"/></svg>Scan a receipt</div>
+        <div class="ip-card">
+          <div class="ip-row"><b>Spent this month</b><b>$1,284.60</b></div>
+          <div class="ip-donut"><span class="ring"></span><ul>
+            <li><i style="--c:#3f8a62"></i>Food<em>38%</em></li><li><i style="--c:#e08a5a"></i>Home<em>24%</em></li>
+            <li><i style="--c:#5b7fc7"></i>Transport<em>16%</em></li><li><i style="--c:#b46aa8"></i>Health<em>12%</em></li><li><i style="--c:#9a948c"></i>Other<em>10%</em></li></ul></div>
+        </div>
+        <p class="ip-h">Upcoming payments</p>
+        <div class="ip-card ip-list">
+          <div class="ip-row"><span>Internet<small>Dec 3</small></span><span>$35.00</span></div>
+          <div class="ip-row"><span>Visa card<small>Dec 8 · statement balance</small></span><span>$412.80</span></div>
+        </div>
+        <p class="ip-h">Latest transactions</p>
+        <div class="ip-card ip-list">
+          <div class="ip-row"><span>Groceries<small>Food</small></span><span class="neg">−$45.50</span></div>
+          <div class="ip-row"><span>Pharmacy<small>Health</small></span><span class="neg">−$4.50</span></div>
+          <div class="ip-row"><span>Salary<small>Income</small></span><span class="pos">+$1,500.00</span></div>
+        </div>
+        <div class="ip-tabs"><span class="on">Home</span><span>Accounts</span><span>Budget</span><span>More</span></div>
+      </div>
+    </figure>
+    <div class="reveal" style="--d:1">
+      <p class="soon-badge">Coming soon to the App Store</p>
+      <ul class="ways">
+        <li><b>Note it in seconds</b><span>The amount, the account, done: Chauchera suggests the category.</span></li>
+        <li><b>Scan the receipt</b><span>The camera reads the total, the date and the store, right on your iPhone.</span></li>
+        <li><b>Your month at a glance</b><span>Your budget, your savings goals and what's coming up to pay.</span></li>
+        <li><b>Your data on your iPhone</b><span>No cloud account and no bank login, just like on your Mac.</span></li>
+      </ul>
+      <form class="join" id="lista-form" data-para="iphone" novalidate aria-label="Tell me when Chauchera comes to iPhone">
+        <label for="lista-email" class="sr">Your email</label>
+        <input id="lista-email" type="email" name="email" autocomplete="email" placeholder="you@email.com" required maxlength="254">
+        <button class="btn" type="submit" id="lista-btn">Notify me</button>
+      </form>
+      <label class="consent" id="consent-row"><input type="checkbox" id="lista-consent" form="lista-form"> I agree to be emailed when it comes to iPhone.</label>
+      <input type="text" name="website" id="lista-website" form="lista-form" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp">
+      <p id="lista-msg" class="msg" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+</div></section>
+
+<section id="mac" class="tight"><div class="wrap">
+  <h2 class="center reveal">Feels <em>right at home</em> on your Mac.</h2>
+  <p class="lede center reveal" style="--d:1">Keyboard shortcuts, menus, notifications and backups, as you expect from a Mac app.</p>
+  <div class="keys">
+    <div class="key reveal"><span class="cap"><kbd>⌘</kbd><kbd>N</kbd></span><span class="t"><b>New transaction</b>in any account.</span></div>
+    <div class="key reveal" style="--d:1"><span class="cap"><kbd>⌘</kbd><kbd>I</kbd></span><span class="t"><b>Import</b>your bank's file.</span></div>
+    <div class="key reveal" style="--d:2"><span class="cap"><kbd>⌘</kbd><kbd>R</kbd></span><span class="t"><b>Reconcile</b>with your statement.</span></div>
+    <div class="key reveal"><span class="cap"><kbd>⌘</kbd><kbd>F</kbd></span><span class="t"><b>Find</b>any transaction.</span></div>
+    <div class="key reveal" style="--d:1"><span class="cap"><kbd>⌘</kbd><kbd>Z</kbd></span><span class="t"><b>Undo</b>the last change, anywhere. The trash keeps 60 days.</span></div>
+    <div class="key reveal" style="--d:2"><span class="cap"><kbd>⇧</kbd><kbd>⌘</kbd><kbd>B</kbd></span><span class="t"><b>Back up now</b>, though it backs up by itself.</span></div>
+  </div>
+  <div class="bento" style="margin-top:18px">
+    <div class="tile s2 reveal"><span class="m">Your language, your currency</span><p>In English or Spanish. Each account in its own currency, with the exchange rate, and everything totaled in yours.</p></div>
+    <div class="tile s2 reveal" style="--d:1"><span class="m">Tidying up is quick</span><p>New bank transactions have a blue dot until you review them. Change the category of many rows at once, and <b>rules</b> do it for you next time.</p></div>
+    <div class="tile s2 reveal" style="--d:2"><span class="m">Exact</span><p>Amounts are stored as decimals, never rounded, and every transaction balances to zero.</p></div>
+  </div>
+</div></section>
+
+
+<section id="compare" class="tight"><div class="wrap">
+  <h2 class="center reveal">What others charge every year, <em>once</em>.</h2>
+  <p class="lede center reveal" style="--d:1">The best-known budgeting apps are good, but you pay for them every year and they keep your accounts on their servers.</p>
+  <div class="compare reveal" style="--d:2">
+    <table>
+      <thead><tr><th scope="col"><span class="sr">What you compare</span></th><th scope="col" class="us">Chauchera</th><th scope="col">YNAB, Monarch or Copilot</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Price</th><td class="us"><b>$40</b>, once</td><td>$95 to $109, every year</td></tr>
+        <tr><th scope="row">Over 3 years</th><td class="us"><b>$40</b></td><td>$285 to $327</td></tr>
+        <tr><th scope="row">Your accounts live</th><td class="us">On your Mac</td><td>On their servers</td></tr>
+        <tr><th scope="row">Your bank login</th><td class="us">Never asked for</td><td>Used to connect your bank</td></tr>
+        <tr><th scope="row">Languages</th><td class="us">English and Spanish</td><td>English</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="small center" style="margin-top:16px">Yearly prices published by each app in November 2026. YNAB, Monarch and Copilot are trademarks of their owners.</p>
+</div></section>
+
+<section id="pricing"><div class="wrap">
+  <h2 class="center reveal">Try it free. <em>Buy it once, it's yours.</em></h2>
+  <p class="lede center reveal" style="--d:1">Use all of it for 7 days, no card needed, and look around with sample data first. If it works for you, you pay once.</p>
+  <div class="offer">
+    <div class="tile reveal"><span class="m">Free trial</span>
+      <span class="price">$0</span><p>7 days · every feature</p>
+      <ul class="ticks"><li>With sample data to look around first</li><li>No card, no sign-up</li><li>Your data stays if you buy later</li></ul>
+      <div style="margin-top:auto;padding-top:28px"><a class="btn ghost" data-href="download">Download Chauchera</a></div></div>
+    <div class="tile copper reveal" style="--d:1"><span class="m">Chauchera license</span>
+      <span class="price">$<span data-text="price"></span></span><p>one-time payment · no subscription</p>
+      <ul class="ticks"><li>Everything in the trial, forever, on two Macs</li><li>All updates included</li><li>Direct support by WhatsApp or email</li></ul>
+      <div style="margin-top:auto;padding-top:28px"><a class="btn" data-href="buy">Buy</a></div></div>
+  </div>
+  <p class="small center reveal" style="margin-top:22px">With PayPal or a card. In Ecuador and prefer a bank transfer or Deuna? <a href="https://wa.me/593999962080?text=Hi%2C%20I%27d%20like%20to%20buy%20Chauchera%20by%20bank%20transfer.">Message us on WhatsApp</a>.</p>
+</div></section>
+
+<section id="ecuador" class="tight"><div class="wrap">
+  <h2 class="center reveal">Living in Ecuador? <em>Your taxes, too.</em></h2>
+  <p class="lede center reveal" style="--d:1">In Ecuador, Chauchera also handles the SRI: e-invoices from your email, personal-expense deductions and your income tax. Anywhere else, you simply don't use it.</p>
+  <div class="ctas center reveal" style="margin-top:8px"><a class="btn ghost" href="../ecuador/" hreflang="es" lang="es">Chauchera y el SRI (en español)</a></div>
+</div></section>
+
+<section class="tight" id="faq"><div class="wrap">
+  <h2 class="center reveal">What everyone asks.</h2>
+  <div class="faq">
+    <details><summary>Does it work outside Ecuador?</summary><p>Yes. Chauchera is a personal finance app for anyone: it works in English or Spanish, with accounts in any currency. The tax features for Ecuador are an extra.</p></details>
+    <details><summary>Does it connect to my bank?</summary><p>No, and it will never ask for your bank login. You import transactions with the files your bank gives you (OFX, QFX, QIF, CSV or Excel), move them over from another finance app, or type them in.</p></details>
+    <details data-sale><summary>How do I pay?</summary><p>With PayPal or a debit or credit card (through PayPal): tap <i>Buy</i>, pay, and your key appears right away. In Chauchera: <i>I have a key</i>, paste it, done (you need internet that one time). It's a one-time payment for two of your Macs; if you change computers, write to us and we'll move it. The checkout is in Spanish.</p></details>
+    <details><summary>What computer do I need?</summary><p>A Mac with macOS 13 (Ventura) or later, Apple Silicon or Intel. Chauchera for iPhone is coming soon (<a href="#iphone">get notified</a>), then Windows.</p></details>
+    <details data-sale><summary>What happens after the 7 days?</summary><p>Your accounts stay put: you can view and export them anytime. To keep adding to them, buy your key and paste it into Chauchera; everything from the trial stays.</p></details>
+    <details><summary>Questions or a problem?</summary><p>Write to us on WhatsApp at <a href="https://wa.me/593999962080?text=Hi%2C%20I%20have%20a%20question%20about%20Chauchera.">+593 99 996 2080</a> or at <a href="mailto:avmlabs.dev.ec@gmail.com">avmlabs.dev.ec@gmail.com</a>. The person who makes Chauchera answers.</p></details>
+  </div>
+</div></section>
+
+<section class="last center tight"><div class="wrap">
+  <span class="coin reveal" style="display:inline-block;width:56px;height:56px;margin-bottom:30px" aria-hidden="true"></span>
+  <h2 class="reveal">Your money, <em>in order</em>.</h2>
+  <p class="lede center reveal" style="--d:1">Try it free for 7 days. If it works for you, it's yours forever with a single payment.</p>
+  <div class="ctas reveal" style="--d:1"><a class="btn" data-href="download">Download · free for 7 days</a><a class="btn ghost" data-href="buy">Buy · $<span data-text="price"></span></a></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <span>© 2026 <span data-optional="name"><span data-text="name"></span> · </span>Chauchera, made in Cuenca, Ecuador, by <a href="https://avmlabs.alvarovm.uk/">AVM Labs</a></span>
+  <span><a href="../" hreflang="es" lang="es">Español</a> · <a href="../privacidad.html">Privacy</a> · <a href="https://wa.me/593999962080?text=Hi%2C%20I%20have%20a%20question%20about%20Chauchera.">WhatsApp</a><span data-optional="email"> · <a data-href="mail">Email</a></span></span>
+</div></footer>
+
+<script>
+  // CONFIG into the page: a field not filled in yet hides what shows it
+  if (Date.now() >= Date.parse(CONFIG.launchEnds)) { CONFIG.price = CONFIG.regularPrice; for (const el of document.querySelectorAll("[data-launch]")) el.remove(); }
+  if (CONFIG.nextShipped) for (const el of document.querySelectorAll(".next")) (el.closest("p.center") ?? el).remove();
+  for (const el of document.querySelectorAll("[data-optional]")) if (!CONFIG[el.dataset.optional] || CONFIG[el.dataset.optional].includes("{{")) el.remove();
+  if (CONFIG.price) for (const el of document.querySelectorAll("[data-noprice]")) el.remove();
+  for (const el of document.querySelectorAll("[data-text]")) el.textContent = CONFIG[el.dataset.text];
+  const LINKS = { download: CONFIG.download, buy: CONFIG.buyUrl, mail: "mailto:" + CONFIG.email };
+  for (const el of document.querySelectorAll("[data-href]")) el.href = LINKS[el.dataset.href];
+</script>
+<script src="../chauchera.js"></script>
+<script src="../home.js?v=2"></script>
+</body>
+</html>

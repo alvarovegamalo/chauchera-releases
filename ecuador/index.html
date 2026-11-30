@@ -1,0 +1,295 @@
+<!doctype html>
+<!-- Chauchera's home page (Spanish, Ecuador): the waiting list now, Download and Buy at launch. Fill in CONFIG below
+     first: scripts/check_store.sh refuses while a {{…}} is left. The calculator runs in the browser (chauchera.js). -->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chauchera en Ecuador · Facturas del SRI, gastos personales y renta en tu Mac</title>
+<link rel="canonical" href="https://chauchera.alvarovm.uk/ecuador/">
+<meta name="description" content="Chauchera para Mac en Ecuador: tus facturas electrónicas llegan solas desde tu correo, gastos personales del SRI, Formulario SRI-GP, impuesto a la renta, décimos y diferidos. Tus datos se quedan en tu computadora.">
+<meta property="og:title" content="Chauchera en Ecuador · Tus facturas, solas.">
+<meta property="og:description" content="Facturas del SRI, gastos personales, SRI-GP y renta, en tu Mac. Sin la clave de tu banco.">
+<meta property="og:image" content="https://chauchera.alvarovm.uk/img/app/facturas-1200.jpg">
+<meta property="og:url" content="https://chauchera.alvarovm.uk/ecuador/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Chauchera">
+<meta property="og:locale" content="es_EC">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "SoftwareApplication",
+ "name": "Chauchera",
+ "url": "https://chauchera.alvarovm.uk/ecuador/",
+ "description": "App de finanzas personales para Mac hecha para Ecuador: facturas electrónicas desde tu correo, gastos personales del SRI, Formulario SRI-GP, impuesto a la renta, décimos, presupuesto y diferidos. Tus datos se quedan en tu computadora.",
+ "applicationCategory": "FinanceApplication",
+ "operatingSystem": "macOS 13 o posterior (Apple Silicon e Intel)",
+ "inLanguage": "es-EC",
+ "countriesSupported": "EC",
+ "image": "https://chauchera.alvarovm.uk/img/icon-192.png",
+ "screenshot": "https://chauchera.alvarovm.uk/img/app/inicio-1200.jpg",
+ "downloadUrl": "https://github.com/alvarovegamalo/chauchera-releases/releases/latest/download/Chauchera-para-Mac.dmg",
+ "featureList": [
+  "Facturas electrónicas del SRI desde tu correo",
+  "Gastos personales y Formulario SRI-GP",
+  "Proyección del impuesto a la renta",
+  "Sueldo, décimos y fondos de reserva",
+  "Presupuesto, cuentas y tarjetas con diferidos",
+  "Tarjetas: fecha de corte, pago total, pago mínimo y aviso antes de la fecha de pago",
+  "Suscripciones y gastos hormiga, con aviso cuando una suscripción sube de precio",
+  "Metas de ahorro con aporte automático y aviso si vas atrasado",
+  "Escanea un recibo o una factura: el total, la fecha y el local se llenan solos, leídos en tu equipo",
+  "Categorías sugeridas que aprenden de tus propios gastos, sin enviar nada a internet",
+  "Avisos de consumo de tu banco anotados solos desde tu correo o los SMS, leídos en tu equipo",
+  "Simulador ¿Y si…?: una compra al contado o diferida, un préstamo o un aumento, y tus próximos 12 meses",
+  "Modo pareja: lo tuyo, lo de tu pareja y lo compartido, quién le debe a quién y los gastos personales de cada cédula",
+  "Prueba gratis de 7 días"
+ ],
+ "offers": {
+  "@type": "Offer",
+  "price": "40",
+  "priceCurrency": "USD",
+  "availability": "https://schema.org/InStock",
+  "url": "https://chauchera.alvarovm.uk/#precio",
+  "description": "Pago único"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "AVM Labs",
+  "url": "https://avmlabs.alvarovm.uk/",
+  "address": {
+   "@type": "PostalAddress",
+   "addressLocality": "Cuenca",
+   "addressRegion": "Azuay",
+   "addressCountry": "EC"
+  }
+ },
+ "author": {
+  "@type": "Person",
+  "name": "Alvaro Vega Malo",
+  "url": "https://avmlabs.alvarovm.uk/"
+ }
+}
+</script>
+<meta name="theme-color" content="#0c0a09">
+<link rel="icon" href="../img/icon-192.png">
+<link rel="preload" href="../fonts/InterTight.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../home.css?v=2">
+</head>
+<body class="lista">
+<script>
+  // ── Fill these in before publishing (scripts/check_store.sh checks) ───────────────────────────────
+  const CONFIG = {
+    mode: "sale",                        // "lista" until launch (the waiting list), then "sale" (Download and Buy)
+    price: "40",                         // one-time, launch price until launchEnds (then regularPrice): shown as "$40"; empty: buttons just say "Comprar"
+    regularPrice: "40",
+    launchEnds: "2026-12-21T05:00:00Z",  // the end of Dec 20 in Ecuador; the checkout switches at the same moment (pay/ LAUNCH_UNTIL)
+    buyUrl: "https://chauchera.alvarovm.uk/pagar/chauchera",   // the checkout (pay/): PayPal or card
+    download: "https://github.com/alvarovegamalo/chauchera-releases/releases/latest/download/Chauchera-para-Mac.dmg",   // RELEASES = https://github.com/alvarovegamalo/chauchera-releases
+    email: "avmlabs.dev.ec@gmail.com",                 // where people write to you
+    name: "Alvaro Vega Malo",                  // who makes Chauchera (as in the privacy policy)
+  };
+  document.body.className = CONFIG.mode === "sale" ? "sale" : "lista";
+</script>
+
+<header class="bar" id="bar"><div class="wrap">
+  <a class="brand" href="../"><span class="coin" aria-hidden="true"></span>Chauchera</a>
+  <nav aria-label="Secciones"><a href="../">Inicio</a><a href="#como">Cómo funciona</a><a href="#ecuador">Ecuador</a><a href="#calculadora">Calculadora</a><a href="#precio">Precio</a><a href="#preguntas">Preguntas</a><a href="../guias/">Guías</a></nav>
+  <span class="bar-ctas"><a class="pill" data-href="download" data-sale>Probar gratis</a></span>
+</div></header>
+
+<main>
+<!-- ── hero ── -->
+<section class="hero center" id="lista"><div class="wrap">
+  <h1 class="rise" style="--d:1">Tus facturas, solas.<br><em>Enero, en orden.</em></h1>
+  <p class="lede rise" style="--d:2">Además de tus finanzas personales, Chauchera se encarga del SRI: tus facturas llegan solas desde tu correo y, en enero, tus gastos personales ya están sumados.</p>
+
+  <div class="rise" style="--d:3" data-sale>
+    <div class="ctas"><a class="btn" data-href="download">Descargar · prueba gratis 7 días</a><a class="btn ghost" data-href="buy">Comprar<span data-optional="price"> · $<span data-text="price"></span></span></a></div>
+    <p class="small" style="margin:16px 0 0">7 días de prueba sin tarjeta · macOS 13 o posterior, Apple Silicon e Intel · Windows: próximamente</p>
+  </div>
+
+  <figure class="mac rise" style="--d:4" id="hero-mac">
+    <div class="screen"><div class="glassy"><img class="on" src="../img/app/facturas.jpg" srcset="../img/app/facturas-1200.jpg 1200w, ../img/app/facturas.jpg 2400w" sizes="(max-width: 1100px) 92vw, 1000px"
+      alt="Chauchera en una Mac: las facturas del SRI frente a tus libros, por grupo de gasto, con datos de ejemplo" width="2400" height="1500" fetchpriority="high"></div></div>
+    <div class="base"></div>
+  </figure>
+  <div class="floor" aria-hidden="true"></div>
+</div></section>
+
+<!-- ── how it works ── -->
+<section id="como" class="tight"><div class="wrap">
+  <h2 class="center reveal">Así funciona.</h2>
+  <p class="lede center reveal" style="--d:1">De la factura que llega a tu correo al formulario que entregas en enero, sin escribir nada dos veces.</p>
+  <div class="tour">
+    <div class="steps">
+      <article class="step on" data-shot="0"><span class="n">1 · Tus facturas</span><h3>Llegan solas.</h3>
+        <p>Conectas tu correo una vez y Chauchera lee cada factura electrónica que te llega. También puedes subir los XML o el listado de <b>SRI en línea</b>. Cada factura se guarda una sola vez y Chauchera te propone con qué transacción va: tú confirmas con un clic.</p>
+        <div class="shot"><img src="../img/app/facturas-1200.jpg" alt="Las facturas del SRI frente a tus libros, por grupo de gasto" width="1200" height="750" loading="lazy"></div></article>
+      <article class="step" data-shot="1"><span class="n">2 · Gastos personales</span><h3>Agrupados como los pide el SRI.</h3>
+        <p>Vivienda, educación, salud, alimentación, vestimenta y turismo, con tu rebaja estimada según la canasta básica y tus cargas. Ves <b>lo que el SRI ve frente a tus libros</b>.</p>
+        <div class="shot"><img src="../img/app/gastos-personales-1200.jpg" alt="Gastos personales del año por grupo del SRI y la rebaja estimada" width="1200" height="750" loading="lazy"></div></article>
+      <article class="step" data-shot="2"><span class="n">3 · Formulario SRI-GP</span><h3>Listo para tu empleador.</h3>
+        <p>Tu proyección de gastos personales del año, casillero por casillero, para revisar y pasar al formulario oficial.</p>
+        <div class="shot"><img src="../img/app/sri-gp-1200.jpg" alt="El Formulario SRI-GP con la proyección de gastos" width="1200" height="750" loading="lazy"></div></article>
+      <article class="step" data-shot="3"><span class="n">4 · Impuesto a la renta</span><h3>Tu proyección del año.</h3>
+        <p>Ingresos, aporte al IESS, rebaja y lo que ya te retuvieron, para declarar en marzo sin sorpresas. Y el <b>paquete del año</b> para tu contador.</p>
+        <div class="shot"><img src="../img/app/renta-1200.jpg" alt="La proyección del impuesto a la renta" width="1200" height="750" loading="lazy"></div></article>
+      <article class="step" data-shot="4"><span class="n">5 · Sueldo y beneficios</span><h3>Lo que de verdad recibes.</h3>
+        <p>Tu sueldo neto, los décimos y los fondos de reserva con sus fechas, y si tu empleador te retiene lo correcto, comparado con tu rol de pagos.</p>
+        <div class="shot"><img src="../img/app/sueldo-1200.jpg" alt="Sueldo y beneficios con la revisión del rol de pagos" width="1200" height="750" loading="lazy"></div></article>
+    </div>
+    <div class="stage" aria-hidden="true">
+      <figure class="mac" id="tour-mac">
+        <div class="screen"><div class="glassy">
+          <img class="on" src="../img/app/facturas.jpg" alt="" width="2400" height="1500">
+          <img src="../img/app/gastos-personales.jpg" alt="" width="2400" height="1500">
+          <img src="../img/app/sri-gp.jpg" alt="" width="2400" height="1500">
+          <img src="../img/app/renta.jpg" alt="" width="2400" height="1500">
+          <img src="../img/app/sueldo.jpg" alt="" width="2400" height="1500">
+        </div></div>
+        <div class="base"></div>
+      </figure>
+    </div>
+  </div>
+</div></section>
+
+<!-- ── Ecuador ── -->
+<section id="ecuador" class="tight"><div class="wrap">
+  <h2 class="center reveal">Habla el idioma <em>del SRI</em>.</h2>
+  <p class="lede center reveal" style="--d:1">Y del IESS, y escribe la plata como la escribes tú: <b>1.234,56</b>.</p>
+  <div class="bento">
+    <div class="tile s2 copper reveal"><span class="m">Rebaja por gastos personales</span><p>Sin cargas familiares, hasta 7 canastas básicas de $821,80, al 18 %.</p><span class="num" data-to="1035">$1.035</span><p class="small">El máximo de 2026 sin cargas.</p></div>
+    <div class="tile s4 pic reveal" style="--d:1"><span class="m">Lo que el SRI ve, frente a tus libros</span><h3>Encuentra la factura que falta antes de declarar.</h3>
+      <div class="frame"><img src="../img/app/c-sri.jpg" alt="Lo que ve el SRI frente a tus libros, por grupo de gasto" loading="lazy"></div></div>
+    <div class="tile s2 reveal"><span class="m">Tarjetas y diferidos</span><h3>Pago total, pago mínimo y hasta cuándo pagar.</h3><p>Con tu fecha de corte, tus compras a meses y un aviso antes de la fecha de pago.</p><span class="num">1 de 6</span></div>
+    <div class="tile s2 reveal" style="--d:1"><span class="m">Décimos y fondos de reserva</span><h3>Con sus fechas, según tu región.</h3><p>Costa y Galápagos o Sierra y Amazonía, mensualizados o no.</p><span class="num">$482</span></div>
+    <div class="tile s2 reveal" style="--d:2"><span class="m">Para tu contador</span><h3>El paquete del año, en un archivo.</h3><p>Tus facturas, el detalle por proveedor y los informes del SRI, listos para enviar.</p><span class="num c">.zip</span></div>
+    <div class="tile s3 reveal"><span class="m">Fechas del SRI</span><h3>Según el noveno dígito de tu cédula.</h3><p>El anexo de gastos personales y la renta, con recordatorios en tu Mac y, si quieres, por Telegram.</p>
+      <div class="chips"><span>SRI-GP</span><span>Anexo</span><span>Renta</span><span>Impuesto predial</span><span>Matriculación</span></div></div>
+    <div class="tile s3 reveal" style="--d:1"><span class="m">Y además</span><h3>Pólizas e ISD.</h3><p>Tus pólizas con su interés, su retención y el aviso de vencimiento. El <b>ISD</b> que pagaste en compras al exterior, sumado por año.</p>
+      <div class="chips"><span>Pólizas</span><span>ISD</span><span>Préstamos</span><span>Canasta básica 2026</span></div></div>
+  </div>
+
+  <div class="year reveal" id="year">
+    <h3 style="margin-bottom:26px">Tu año, sin sustos.</h3>
+    <div class="months" aria-hidden="true">
+      <span class="mo">Ene</span><span class="mo">Feb</span><span class="mo">Mar</span><span class="mo">Abr</span><span class="mo">May</span><span class="mo">Jun</span><span class="mo">Jul</span><span class="mo">Ago</span><span class="mo">Sep</span><span class="mo">Oct</span><span class="mo">Nov</span><span class="mo">Dic</span>
+      <div class="track"><span class="fill" id="today-fill"></span></div>
+    </div>
+    <ol class="ev-list" style="list-style:none;padding:0">
+      <li class="ev"><span class="d">Enero</span><span class="w">Formulario SRI-GP</span><span class="x">A tu empleador, con tus gastos proyectados.</span></li>
+      <li class="ev"><span class="d">10–28 feb</span><span class="w">Anexo de gastos personales</span><span class="x">Según el noveno dígito de tu cédula.</span></li>
+      <li class="ev"><span class="d">15 mar</span><span class="w">Décimo cuarto</span><span class="x">Costa y Galápagos.</span></li>
+      <li class="ev"><span class="d">10–28 mar</span><span class="w">Impuesto a la renta</span><span class="x">Según el noveno dígito de tu cédula.</span></li>
+      <li class="ev"><span class="d">15 ago</span><span class="w">Décimo cuarto</span><span class="x">Sierra y Amazonía.</span></li>
+      <li class="ev"><span class="d">24 dic</span><span class="w">Décimo tercero</span><span class="x">Todo el país.</span></li>
+    </ol>
+  </div>
+</div></section>
+
+<!-- ── calculator ── -->
+<section id="calculadora" class="tight"><div class="wrap">
+  <h2 class="center reveal">¿Te retienen <em>lo correcto</em>?</h2>
+  <p class="lede center reveal" style="--d:1">Pruébalo ahora, con la tabla del impuesto a la renta 2026. Se calcula aquí mismo: no se envía nada.</p>
+  <div class="calc reveal" style="--d:2">
+    <div class="panel">
+      <label class="field"><span>Sueldo mensual</span><span class="money"><input id="salary" inputmode="decimal" placeholder="1.500,00" autocomplete="off"></span></label>
+      <label class="field"><span>Gastos personales del año (opcional)</span><span class="money"><input id="gastos" inputmode="decimal" placeholder="0,00" autocomplete="off"></span></label>
+      <div class="field"><span id="cargas-l">Cargas familiares</span>
+        <input type="hidden" id="cargas" value="0">
+        <div class="seg" id="seg" role="radiogroup" aria-labelledby="cargas-l">
+          <span class="thumb" aria-hidden="true"></span>
+          <button type="button" role="radio" aria-checked="true" data-v="0" aria-label="Sin cargas">0</button>
+          <button type="button" role="radio" aria-checked="false" data-v="1" tabindex="-1">1</button>
+          <button type="button" role="radio" aria-checked="false" data-v="2" tabindex="-1">2</button>
+          <button type="button" role="radio" aria-checked="false" data-v="3" tabindex="-1">3</button>
+          <button type="button" role="radio" aria-checked="false" data-v="4" tabindex="-1">4</button>
+          <button type="button" role="radio" aria-checked="false" data-v="5" tabindex="-1" aria-label="5 o más">5+</button>
+        </div>
+      </div>
+      <label class="field" style="margin:0"><span>Retención en tu rol de pagos (opcional)</span><span class="money"><input id="rol" inputmode="decimal" placeholder="0,00" autocomplete="off"></span></label>
+    </div>
+    <div class="panel answer">
+      <span class="lbl">Retención correcta al mes</span>
+      <span class="bigv" id="big" aria-hidden="true">$0,00</span>
+      <span class="sr" id="r-wh" aria-live="polite">—</span>
+      <div class="rows">
+        <div><span>IESS, aporte personal (9,45 %)</span><span id="r-iess">—</span></div>
+        <div><span>Impuesto del año</span><span id="r-tax">—</span></div>
+        <div><span>Rebaja por gastos personales</span><span id="r-rebate">—</span></div>
+        <div><span>Lo que recibes al mes</span><span id="r-net">—</span></div>
+      </div>
+      <p id="verdict" class="verdict" hidden aria-live="polite"></p>
+    </div>
+  </div>
+  <p class="small center" style="margin-top:22px">En Chauchera, comparas esta cifra con tu rol de pagos real. No incluye exoneraciones por edad o discapacidad ni otros ingresos. <a href="../guias/">Guías del SRI</a></p>
+</div></section>
+
+<!-- ── privacy ── -->
+<section class="privacy center" id="privacidad"><div class="wrap">
+  <h2 class="reveal">Tus cuentas se quedan<br><em>en tu Mac</em>.</h2>
+  <p class="lede reveal" style="--d:1">Chauchera no tiene una nube donde guardar tus datos. Están en tu computadora, y en ninguna otra parte.</p>
+  <div class="three">
+    <div class="reveal"><h3>Sin la clave de tu banco</h3><p>Nunca te la pide ni se conecta a tu banco. Importas los archivos que tu banco te da, o lees tus facturas desde tu propio correo.</p></div>
+    <div class="reveal" style="--d:1"><h3>Respaldos solos</h3><p>Una copia completa cada día al abrir, cada pocas horas si algo cambió, después de importar y al salir. Y, si quieres, una segunda en iCloud Drive o en un disco externo.</p></div>
+    <div class="reveal" style="--d:2"><h3>Sin rastreo</h3><p>Ni publicidad, ni analítica, ni cookies de seguimiento, en la app ni en esta página. <a href="../privacidad.html">Política de privacidad</a>.</p></div>
+  </div>
+</div></section>
+
+<!-- ── try it / price ── -->
+<section id="precio"><div class="wrap">
+  <h2 class="center reveal">Pruébala gratis. <em>Cómprala una vez, es tuya.</em></h2>
+  <p class="lede center reveal" style="--d:1">Usa Chauchera completa durante 7 días, sin tarjeta. Al abrirla puedes mirarla con datos de ejemplo antes de poner los tuyos. Si te sirve, la compras una sola vez: sin suscripciones.</p>
+  <div class="offer">
+    <div class="tile reveal"><span class="m">Prueba gratis</span>
+      <span class="price">$0</span><p>7 días · todas las funciones</p>
+      <ul class="ticks"><li>Con datos de ejemplo para mirarla primero</li><li>Sin tarjeta, sin registro</li><li>Tus datos se quedan si después compras</li></ul>
+      <div style="margin-top:auto;padding-top:28px"><a class="btn ghost" data-href="download">Descargar Chauchera</a></div></div>
+    <div class="tile copper reveal" style="--d:1"><span class="m">Licencia Chauchera</span>
+      <span class="price">$<span data-text="price"></span></span><p>pago único</p>
+      <ul class="ticks"><li>Todo lo de la prueba, para siempre, en dos Macs</li><li>Las tablas del SRI de cada año incluidas</li><li>Soporte directo por WhatsApp o correo</li></ul>
+      <div style="margin-top:auto;padding-top:28px"><a class="btn" data-href="buy">Comprar</a></div></div>
+  </div>
+</div></section>
+
+<!-- ── questions ── -->
+<section class="tight" id="preguntas"><div class="wrap">
+  <h2 class="center reveal">Lo que todos preguntan.</h2>
+  <div class="faq">
+    <details><summary>¿Necesita conexión con mi banco?</summary><p>No, y nunca te pedirá la clave de tu banco. Tus facturas llegan desde tu correo, y los movimientos los importas con los archivos que te da tu banco (OFX, QFX, QIF, CSV o Excel) o los escribes.</p></details>
+    <details><summary>¿Cómo llegan mis facturas?</summary><p>Conectas tu correo una vez (en Gmail, con una contraseña de aplicación) y Chauchera lee las facturas electrónicas que te llegan. También puedes subir los XML o el listado de SRI en línea.</p></details>
+    <details data-sale><summary>¿Cómo pago?</summary><p>Con PayPal o con tarjeta de débito o crédito (a través de PayPal): toca <i>Comprar</i>, pagas y ves tu clave al instante. En Chauchera: <i>Tengo una clave</i>, pegas la clave y listo (necesitas internet esa vez). Es un pago único, para dos Macs tuyas; si cambias de computadora, escríbenos y la movemos: Chauchera es tuya para siempre, con las actualizaciones incluidas.</p></details>
+    <details><summary>¿Qué computadora necesito?</summary><p>Una Mac con macOS 13 (Ventura) o posterior, con Apple Silicon o Intel. La versión para Windows llega próximamente.</p></details>
+    <details data-sale><summary>¿Qué pasa cuando terminan los 7 días?</summary><p>Tus cuentas siguen ahí: puedes verlas y exportarlas cuando quieras. Para seguir anotando, compras tu clave y la pegas en Chauchera; todo lo que hiciste en la prueba se queda.</p></details>
+    <details><summary>¿Tienes dudas o un problema?</summary><p>Escríbenos por WhatsApp al <a href="https://wa.me/593999962080?text=Hola%2C%20tengo%20una%20pregunta%20sobre%20Chauchera.">+593 99 996 2080</a> o a <a href="mailto:avmlabs.dev.ec@gmail.com">avmlabs.dev.ec@gmail.com</a>. Te responde quien hace Chauchera.</p></details>
+  </div>
+</div></section>
+
+<section class="last center tight"><div class="wrap">
+  <span class="coin reveal" style="display:inline-block;width:56px;height:56px;margin-bottom:30px" aria-hidden="true"></span>
+  <h2 class="reveal">Que enero te encuentre <em>en orden</em>.</h2>
+  <p class="lede center reveal" style="--d:1">Pruébala gratis 7 días. Si te sirve, es tuya para siempre con un solo pago.</p>
+  <div class="ctas reveal" style="--d:1"><a class="btn" data-href="download">Descargar · prueba gratis 7 días</a><a class="btn ghost" data-href="buy">Comprar · $<span data-text="price"></span></a></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <span>© 2026 <span data-optional="name"><span data-text="name"></span> · </span>Chauchera, hecha en Cuenca, Ecuador, por <a href="https://avmlabs.alvarovm.uk/">AVM Labs</a></span>
+  <span><a href="../">Inicio</a> · <a href="../en/" hreflang="en" lang="en">English</a> · <a href="../guias/">Guías</a> · <a href="../privacidad.html">Privacidad</a> · <a href="https://wa.me/593999962080?text=Hola%2C%20tengo%20una%20pregunta%20sobre%20Chauchera.">WhatsApp</a><span data-optional="email"> · <a data-href="mail">Correo</a></span></span>
+</div></footer>
+
+<script>
+  // CONFIG into the page: a field not filled in yet hides what shows it
+  if (Date.now() >= Date.parse(CONFIG.launchEnds)) { CONFIG.price = CONFIG.regularPrice; for (const el of document.querySelectorAll("[data-launch]")) el.remove(); }
+  for (const el of document.querySelectorAll("[data-optional]")) if (!CONFIG[el.dataset.optional] || CONFIG[el.dataset.optional].includes("{{")) el.remove();
+  if (CONFIG.price) for (const el of document.querySelectorAll("[data-noprice]")) el.remove();
+  for (const el of document.querySelectorAll("[data-text]")) el.textContent = CONFIG[el.dataset.text];
+  const LINKS = { download: CONFIG.download, buy: CONFIG.buyUrl, mail: "mailto:" + CONFIG.email };
+  for (const el of document.querySelectorAll("[data-href]")) el.href = LINKS[el.dataset.href];
+</script>
+<script src="../chauchera.js"></script>
+<script src="../home.js?v=2"></script>
+</body>
+</html>

@@ -66,23 +66,34 @@
   for (const id of ["salary", "gastos", "cargas", "rol"]) $(id)?.addEventListener("input", update);
   update();
 
+  // the GitHub Pages copy has no server to keep the list: the form sends people to the real site
+  if ($("lista-form") && location.hostname.endsWith("github.io")) {
+    const en = document.documentElement.lang === "en", a = document.createElement("a");
+    a.className = "btn"; a.href = `https://chauchera.alvarovm.uk/${en ? "en/" : ""}#iphone`;
+    a.textContent = en ? "Get notified" : "Avísame";
+    $("lista-form").replaceWith(a); $("consent-row").hidden = true;
+  }
   $("lista-form")?.addEventListener("submit", async (e) => {
     e.preventDefault();
     const msg = $("lista-msg"), btn = $("lista-btn");
     const email = $("lista-email").value.trim(), consent = $("lista-consent").checked;
+    // the server answers in Spanish; the English page says its own words
+    const en = document.documentElement.lang === "en";
+    const say = (es, eng) => en ? eng : es;
     msg.dataset.state = "";
-    if (!/^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(email)) { msg.textContent = "Revisa tu correo: no parece una dirección válida."; msg.dataset.state = "bad"; $("lista-email").focus(); return; }
-    if (!consent) { msg.textContent = "Marca la casilla para que podamos escribirte."; msg.dataset.state = "bad"; return; }
+    if (!/^[^@\s]+@[^@\s]+\.[^@\s]{2,}$/.test(email)) { msg.textContent = say("Revisa tu correo: no parece una dirección válida.", "Check your email: that doesn't look like an address."); msg.dataset.state = "bad"; $("lista-email").focus(); return; }
+    if (!consent) { msg.textContent = say("Marca la casilla para que podamos escribirte.", "Tick the box so we can email you."); msg.dataset.state = "bad"; return; }
     btn.disabled = true;
     btn.dataset.busy = "1";
     try {
       const r = await fetch("/api/lista", { method: "POST", headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ email, consent, website: $("lista-website").value }) });
+        body: JSON.stringify({ email, consent, website: $("lista-website").value, para: e.target.dataset.para }) });
       const d = await r.json();
-      msg.textContent = d.message; msg.dataset.state = d.ok ? "ok" : "bad";
+      msg.textContent = en ? (d.ok ? "Done. We'll email you the day it's out." : r.status === 429 ? "Too many tries in a row: try again in a few minutes." : "We couldn't save your email: please try again.") : d.message;
+      msg.dataset.state = d.ok ? "ok" : "bad";
       if (d.ok) { hooks.onJoined?.(email); e.target.reset(); }
     } catch {
-      msg.textContent = "No pudimos enviar tu correo: revisa tu conexión y vuelve a intentar."; msg.dataset.state = "bad";
+      msg.textContent = say("No pudimos enviar tu correo: revisa tu conexión y vuelve a intentar.", "We couldn't send your email: check your connection and try again."); msg.dataset.state = "bad";
     }
     btn.disabled = false;
     delete btn.dataset.busy;
