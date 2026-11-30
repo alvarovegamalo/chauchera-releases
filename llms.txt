@@ -1,6 +1,6 @@
 # Chauchera
 
-> Personal and household finance app for Mac: accounts, cards, budgets, goals, a debt payoff plan, subscriptions and a couples mode. Pay once, no subscription, no bank login. Your data stays on your computer. Made in Cuenca, Ecuador, by AVM Labs. In Ecuador it also handles SRI electronic invoices, personal expenses (gastos personales), Formulario SRI-GP, income tax and the décimos. An iPhone version is coming soon.
+> Personal and household finance app for Mac: accounts, cards, budgets, goals, a debt payoff plan, subscriptions and a couples mode. Yearly subscription: Basic $40 a year, or Complete $60 a year with advanced planning (My plan, net worth, what-if simulator, couples mode) and the Ecuador SRI tools. No bank login. Your data stays on your computer. Made in Cuenca, Ecuador, by AVM Labs. In Ecuador the Complete plan also handles SRI electronic invoices, personal expenses (gastos personales), Formulario SRI-GP, income tax and the décimos. An iPhone version is coming soon.
 
 ## Pages
 

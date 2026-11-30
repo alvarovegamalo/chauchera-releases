@@ -10,10 +10,10 @@
 <link rel="alternate" hreflang="es" href="https://chauchera.alvarovm.uk/">
 <link rel="alternate" hreflang="en" href="https://chauchera.alvarovm.uk/en/">
 <link rel="alternate" hreflang="x-default" href="https://chauchera.alvarovm.uk/en/">
-<meta name="description" content="Personal and household finance for Mac: accounts, cards, budgets, goals, a debt payoff plan, subscriptions and a couples mode. Pay once, no subscription, no bank login. Your data stays on your computer.">
+<meta name="description" content="Personal and household finance for Mac: accounts, cards, budgets, goals, a debt payoff plan, subscriptions and a couples mode. Subscription from $40 a year, no bank login. Your data stays on your computer.">
 <meta property="og:title" content="Chauchera · Your money in order. Your household's too.">
-<meta property="og:description" content="Accounts, budgets, goals and debts on your Mac. Pay once: no subscription, no bank login.">
-<meta property="og:image" content="https://chauchera.alvarovm.uk/img/og-en.jpg">
+<meta property="og:description" content="Accounts, budgets, goals and debts on your Mac. From $40 a year, no bank login.">
+<meta property="og:image" content="https://chauchera.alvarovm.uk/img/og-en.jpg?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:url" content="https://chauchera.alvarovm.uk/en/">
@@ -28,7 +28,7 @@
  "@type": "SoftwareApplication",
  "name": "Chauchera",
  "url": "https://chauchera.alvarovm.uk/en/",
- "description": "Personal and household finance app for Mac: accounts, cards, budgets, goals, a debt payoff plan, subscriptions and a couples mode. Pay once. Your data stays on your computer.",
+ "description": "Personal and household finance app for Mac: accounts, cards, budgets, goals, a debt payoff plan, subscriptions and a couples mode. Yearly subscription: Basic $40, Complete $60. Your data stays on your computer.",
  "applicationCategory": "FinanceApplication",
  "operatingSystem": "macOS 13 or later (Apple Silicon and Intel)",
  "inLanguage": ["en", "es"],
@@ -51,7 +51,10 @@
   "Import from your bank (OFX, QFX, QIF, CSV, Excel) or from another finance app",
   "7-day free trial"
  ],
- "offers": {"@type": "Offer", "price": "40", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://chauchera.alvarovm.uk/en/#pricing", "description": "One-time payment"},
+ "offers": [
+  {"@type": "Offer", "name": "Basic", "price": "40", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://chauchera.alvarovm.uk/en/#pricing", "description": "Yearly subscription, two Macs"},
+  {"@type": "Offer", "name": "Complete", "price": "60", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://chauchera.alvarovm.uk/en/#pricing", "description": "Yearly subscription, two Macs: Basic plus planning and Ecuador taxes"}
+ ],
  "publisher": {"@type": "Organization", "name": "AVM Labs", "url": "https://avmlabs.alvarovm.uk/"}
 }
 </script>
@@ -89,7 +92,7 @@
    "name": "How do I pay?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "With PayPal or a debit or credit card (through PayPal): tap Buy, pay, and your key appears right away. In Chauchera: I have a key, paste it, done (you need internet that one time). It's a one-time payment for two of your Macs; if you change computers, write to us and we'll move it. The checkout is in Spanish."
+    "text": "With PayPal or a debit or credit card (through PayPal): tap Buy, pay, and your key appears right away. In Chauchera: I have a key, paste it, done (you need internet that one time). It's a yearly subscription (Basic $40 or Complete $60 a year) for two of your Macs; if you change computers, write to us and we'll move it. The checkout is in Spanish."
    }
   },
   {
@@ -105,7 +108,7 @@
    "name": "What happens after the 7 days?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Your accounts stay put: you can view and export them anytime. To keep adding to them, buy your key and paste it into Chauchera; everything from the trial stays."
+    "text": "Your accounts stay put: you can view and export them anytime. To keep adding to them, pick your plan and paste your key into Chauchera; everything from the trial stays."
    }
   },
   {
@@ -123,7 +126,7 @@
 <link rel="icon" href="../img/icon-192.png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="preload" href="../fonts/InterTight.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../home.css?v=3">
+<link rel="stylesheet" href="../home.css?v=4">
 </head>
 <body class="lista">
 <script>
@@ -151,10 +154,10 @@
 <main>
 <section class="hero center" id="top"><div class="wrap">
   <h1 class="rise" style="--d:1">Your money in order.<br><em>Your household's too.</em></h1>
-  <p class="lede rise" style="--d:2">Your accounts, cards, budgets, goals and debts in one place, on your Mac. Know what you can spend today and how to get where you want to be. No subscription, and no one ever gets your bank login.</p>
+  <p class="lede rise" style="--d:2">Your accounts, cards, budgets, goals and debts in one place, on your Mac. Know what you can spend today and how to get where you want to be. From $40 a year, and no one ever gets your bank login.</p>
 
   <div class="rise" style="--d:3" data-sale>
-    <div class="ctas"><a class="btn" data-href="download">Download · free for 7 days</a><a class="btn ghost" data-href="buy">Buy<span data-optional="price"> · $<span data-text="price"></span></span></a></div>
+    <div class="ctas"><a class="btn" data-href="download">Download · free for 7 days</a><a class="btn ghost" href="#pricing">See plans</a></div>
     <p class="small" style="margin:16px 0 0">7-day trial, no card · In English or Spanish, in your currency · macOS 13 or later, Apple Silicon and Intel</p>
   </div>
 
@@ -359,14 +362,14 @@
 
 
 <section id="compare" class="tight"><div class="wrap">
-  <h2 class="center reveal">What others charge every year, <em>once</em>.</h2>
-  <p class="lede center reveal" style="--d:1">The best-known budgeting apps are good, but you pay for them every year and they keep your accounts on their servers.</p>
+  <h2 class="center reveal">The same, for <em>less than half</em>.</h2>
+  <p class="lede center reveal" style="--d:1">The best-known budgeting apps are good, but they cost more than twice as much every year and keep your accounts on their servers.</p>
   <div class="compare reveal" style="--d:2">
     <table>
       <thead><tr><th scope="col"><span class="sr">What you compare</span></th><th scope="col" class="us">Chauchera</th><th scope="col">YNAB, Monarch or Copilot</th></tr></thead>
       <tbody>
-        <tr><th scope="row">Price</th><td class="us"><b>$40</b>, once</td><td>$95 to $109, every year</td></tr>
-        <tr><th scope="row">Over 3 years</th><td class="us"><b>$40</b></td><td>$285 to $327</td></tr>
+        <tr><th scope="row">Price</th><td class="us"><b>$40</b> or <b>$60</b> a year</td><td>$95 to $109 a year</td></tr>
+        <tr><th scope="row">Over 3 years</th><td class="us">From <b>$120</b></td><td>$285 to $327</td></tr>
         <tr><th scope="row">Your accounts live</th><td class="us">On your Mac</td><td>On their servers</td></tr>
         <tr><th scope="row">Your bank login</th><td class="us">Never asked for</td><td>Used to connect your bank</td></tr>
         <tr><th scope="row">Languages</th><td class="us">English and Spanish</td><td>English</td></tr>
@@ -377,29 +380,57 @@
 </div></section>
 
 <section id="pricing"><div class="wrap">
-  <h2 class="center reveal">Try it free. <em>Buy it once, it's yours.</em></h2>
-  <p class="lede center reveal" style="--d:1">Use all of it for 7 days, no card needed, and look around with sample data first. If it works for you, you pay once.</p>
+  <h2 class="center reveal">Try it free. <em>Then pick your plan.</em></h2>
+  <p class="lede center reveal" style="--d:1">Use all of it for 7 days, no card needed, and look around with sample data first. If it works for you, pick a yearly subscription: Basic or Complete.</p>
   <ol class="start reveal" style="--d:1" aria-label="How you start">
     <li><b>Download it and open it.</b><span>Look around with sample data first, if you like.</span></li>
     <li><b>Add your accounts.</b><span>With today's balance, or import your bank's file.</span></li>
     <li><b>See what you can afford.</b><span>What you can spend until your next income, with every bill still paid.</span></li>
   </ol>
-  <div class="offer">
+  <div class="offer plans">
     <div class="tile reveal"><span class="m">Free trial</span>
-      <span class="price">$0</span><p>7 days · every feature</p>
-      <ul class="ticks"><li>With sample data to look around first</li><li>No card, no sign-up</li><li>Your data stays if you buy later</li></ul>
-      <div style="margin-top:auto;padding-top:28px"><a class="btn ghost" data-href="download">Download Chauchera</a></div></div>
-    <div class="tile copper reveal" style="--d:1"><span class="m">Chauchera license</span>
-      <span class="price">$<span data-text="price"></span></span><p>one-time payment · no subscription</p>
-      <ul class="ticks"><li>Everything in the trial, forever, on two Macs</li><li>All updates included</li><li>Direct support by WhatsApp or email</li></ul>
-      <div style="margin-top:auto;padding-top:28px"><a class="btn" data-href="buy">Buy</a></div></div>
+      <span class="price">$0</span><p>7 days · everything in Complete</p>
+      <ul class="ticks"><li>With sample data to look around first</li><li>No card, no sign-up</li><li>Your data stays when you pick a plan</li></ul>
+      <div class="go"><a class="btn ghost" data-href="download">Download Chauchera</a></div></div>
+    <div class="tile reveal" style="--d:1"><span class="m">Basic</span>
+      <span class="price">$40<small>/year</small></span><p>yearly subscription · two Macs</p>
+      <ul class="ticks">
+        <li>Accounts, cards and cash, in any currency</li>
+        <li>Can I afford it? until your next income</li>
+        <li>Budget by category and savings goals</li>
+        <li>Bill calendar with each day's balance</li>
+        <li>Cards: statement date, minimum payment, installments</li>
+        <li>Debt payoff: your plan to clear it</li>
+        <li>Subscriptions and small everyday spending</li>
+        <li>Categories that learn, and scanned receipts</li>
+        <li>Import from your bank, Excel or another app</li>
+        <li>Note expenses from your phone</li>
+        <li>Reports and reminders</li>
+        <li>Updates and support by WhatsApp</li>
+      </ul></div>
+    <div class="tile copper reveal" style="--d:2"><span class="m">Complete</span>
+      <span class="price">$60<small>/year</small></span><p>yearly subscription · two Macs</p>
+      <ul class="ticks">
+        <li class="h"><b>Everything in Basic, plus:</b></li>
+        <li>My plan: your 3 money goals for the year</li>
+        <li>Net worth: what you should have and what you have</li>
+        <li>What if…?: try a purchase, a loan or a raise</li>
+        <li>Couples mode: yours, theirs, and who owes whom</li>
+        <li class="h"><b>In Ecuador, all the SRI tools:</b></li>
+        <li>E-invoices that arrive on their own from your email</li>
+        <li>Personal expenses and your tax rebate by group</li>
+        <li>SRI-GP form and income tax</li>
+        <li>Net salary, décimos and reserve funds</li>
+      </ul></div>
   </div>
+  <div class="early tile reveal" data-pre24><p><b>Before version 2.4, one payment.</b> The plans start with Chauchera's next version. Buy today and you pay $<span data-text="price"></span> once and keep Complete without paying more.</p>
+    <a class="btn" data-href="buy">Buy · $<span data-text="price"></span></a></div>
   <p class="small center reveal" style="margin-top:22px">With PayPal or a card. In Ecuador and prefer a bank transfer or Deuna? <a href="https://wa.me/593999962080?text=Hi%2C%20I%27d%20like%20to%20buy%20Chauchera%20by%20bank%20transfer.">Message us on WhatsApp</a>.</p>
 </div></section>
 
 <section id="ecuador" class="tight"><div class="wrap">
   <h2 class="center reveal">Living in Ecuador? <em>Your taxes, too.</em></h2>
-  <p class="lede center reveal" style="--d:1">In Ecuador, Chauchera also handles the SRI: e-invoices from your email, personal-expense deductions and your income tax. Anywhere else, you simply don't use it.</p>
+  <p class="lede center reveal" style="--d:1">In Ecuador, the Complete plan also handles the SRI: e-invoices from your email, personal-expense deductions and your income tax. Anywhere else, you simply don't use it.</p>
   <div class="ctas center reveal" style="margin-top:8px"><a class="btn ghost" href="../ecuador/" hreflang="es" lang="es">Chauchera y el SRI (en español)</a></div>
 </div></section>
 
@@ -409,9 +440,9 @@
     <details><summary>Does it work outside Ecuador?</summary><p>Yes. Chauchera is a personal finance app for anyone: it works in English or Spanish, with accounts in any currency (dollars, pesos, euros…) and with any bank that gives you a transactions file. The tax features for Ecuador are an extra.</p></details>
     <details><summary>What does "Chauchera" mean?</summary><p>In Ecuador and much of the Andes, a chauchera is the little purse for loose coins, "chauchas". Hence the name, and the copper coin in the logo.</p></details>
     <details><summary>Does it connect to my bank?</summary><p>No, and it will never ask for your bank login. You import transactions with the files your bank gives you (OFX, QFX, QIF, CSV or Excel), move them over from another finance app, or type them in.</p></details>
-    <details data-sale><summary>How do I pay?</summary><p>With PayPal or a debit or credit card (through PayPal): tap <i>Buy</i>, pay, and your key appears right away. In Chauchera: <i>I have a key</i>, paste it, done (you need internet that one time). It's a one-time payment for two of your Macs; if you change computers, write to us and we'll move it. The checkout is in Spanish.</p></details>
+    <details data-sale><summary>How do I pay?</summary><p>With PayPal or a debit or credit card (through PayPal): tap <i>Buy</i>, pay, and your key appears right away. In Chauchera: <i>I have a key</i>, paste it, done (you need internet that one time). It's a yearly subscription (Basic $40 or Complete $60 a year) for two of your Macs; if you change computers, write to us and we'll move it. The checkout is in Spanish.</p></details>
     <details><summary>What computer do I need?</summary><p>A Mac with macOS 13 (Ventura) or later, Apple Silicon or Intel. Chauchera for iPhone is coming soon (<a href="#iphone">get notified</a>), then Windows.</p></details>
-    <details data-sale><summary>What happens after the 7 days?</summary><p>Your accounts stay put: you can view and export them anytime. To keep adding to them, buy your key and paste it into Chauchera; everything from the trial stays.</p></details>
+    <details data-sale><summary>What happens after the 7 days?</summary><p>Your accounts stay put: you can view and export them anytime. To keep adding to them, pick your plan and paste your key into Chauchera; everything from the trial stays.</p></details>
     <details><summary>Questions or a problem?</summary><p>Write to us on WhatsApp at <a href="https://wa.me/593999962080?text=Hi%2C%20I%20have%20a%20question%20about%20Chauchera.">+593 99 996 2080</a> or at <a href="mailto:avmlabs.dev.ec@gmail.com">avmlabs.dev.ec@gmail.com</a>. The person who makes Chauchera answers.</p></details>
   </div>
 </div></section>
@@ -419,8 +450,8 @@
 <section class="last center tight"><div class="wrap">
   <span class="coin reveal" style="display:inline-block;width:56px;height:56px;margin-bottom:30px" aria-hidden="true"></span>
   <h2 class="reveal">Your money, <em>in order</em>.</h2>
-  <p class="lede center reveal" style="--d:1">Try it free for 7 days. If it works for you, it's yours forever with a single payment.</p>
-  <div class="ctas reveal" style="--d:1"><a class="btn" data-href="download">Download · free for 7 days</a><a class="btn ghost" data-href="buy">Buy · $<span data-text="price"></span></a></div>
+  <p class="lede center reveal" style="--d:1">Try it free for 7 days. If it works for you, pick your plan: Basic or Complete.</p>
+  <div class="ctas reveal" style="--d:1"><a class="btn" data-href="download">Download · free for 7 days</a><a class="btn ghost" href="#pricing">See plans</a></div>
 </div></section>
 </main>
 
@@ -432,7 +463,7 @@
 <script>
   // CONFIG into the page: a field not filled in yet hides what shows it
   if (Date.now() >= Date.parse(CONFIG.launchEnds)) { CONFIG.price = CONFIG.regularPrice; for (const el of document.querySelectorAll("[data-launch]")) el.remove(); }
-  if (CONFIG.nextShipped) for (const el of document.querySelectorAll(".next")) (el.closest("p.center") ?? el).remove();
+  if (CONFIG.nextShipped) for (const el of document.querySelectorAll(".next, [data-pre24]")) (el.closest("p.center") ?? el).remove();
   for (const el of document.querySelectorAll("[data-optional]")) if (!CONFIG[el.dataset.optional] || CONFIG[el.dataset.optional].includes("{{")) el.remove();
   if (CONFIG.price) for (const el of document.querySelectorAll("[data-noprice]")) el.remove();
   for (const el of document.querySelectorAll("[data-text]")) el.textContent = CONFIG[el.dataset.text];

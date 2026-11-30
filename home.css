@@ -224,6 +224,18 @@
   /* ── try it, price ── */
   .offer { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 18px; margin-top: 60px; }
   .offer .tile { min-height: 340px; }
+  .plans { grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: stretch; }
+  .price small { font-size: clamp(1.05rem, 1.6vw, 1.35rem); font-weight: 600; letter-spacing: -0.01em; color: var(--ink-2); margin-left: 4px; }
+  .copper .price small { color: inherit; opacity: .75; }
+  .plans .ticks li.h { margin-top: 8px; color: var(--ink); }
+  .plans .ticks li.h:first-child { margin-top: 0; }
+  .plans .ticks li.h::before { display: none; }
+  .plans .go { margin-top: auto; padding-top: 28px; }
+  .offer .price { margin: 10px 0 8px; padding-top: 0; }
+  .early { min-height: 0; flex-direction: row; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 18px 28px; margin-top: 18px; padding: 24px 28px; }
+  .early p { margin: 0; max-width: 62ch; color: var(--ink-2); }
+  .early p b { color: var(--ink); }
+  @media (max-width: 1000px) { .plans { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .plans > :first-child { grid-column: 1 / -1; min-height: 0; } }
   .price { font: 700 clamp(3.2rem, 6vw, 4.8rem)/1 var(--display); letter-spacing: -0.05em; margin: auto 0 8px; padding-top: 30px; }
   .ticks { list-style: none; padding: 0; margin: 18px 0 0; display: grid; gap: 10px; }
   .ticks li { display: flex; gap: 10px; color: var(--ink-2); }
@@ -253,7 +265,7 @@
     .keys { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .ev-list { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 28px; }
   }
-  @media (max-width: 860px) {
+  @media (max-width: 1120px) {
     /* phones: logo and both buttons on top, the whole menu on a second row you can swipe */
     html { scroll-padding-top: 104px; }
     .bar .wrap { flex-wrap: wrap; height: auto; column-gap: 12px; row-gap: 0; }
@@ -262,6 +274,8 @@
       -webkit-mask-image: linear-gradient(90deg, #000 88%, transparent); mask-image: linear-gradient(90deg, #000 88%, transparent); }
     .bar nav::-webkit-scrollbar { display: none; }
     .bar nav a { white-space: nowrap; flex: none; }
+  }
+  @media (max-width: 860px) {
     .three, .calc, .offer { grid-template-columns: 1fr; }
     .three { gap: 28px; }
     .tour { grid-template-columns: 1fr; gap: 0; }
