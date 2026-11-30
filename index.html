@@ -115,6 +115,30 @@
   },
   {
    "@type": "Question",
+   "name": "¿Qué plan me conviene?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Si solo quieres ordenar tus cuentas, tu presupuesto, tus tarjetas y tus deudas, Básica te alcanza. Toma Completa si vives en Ecuador y declaras gastos personales o impuesto a la renta, o si quieres planificar en serio: Mi plan, tu patrimonio, el simulador ¿Y si…? o el modo pareja. En la prueba de 7 días usas todo, así que puedes decidir después."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Y si no me convence?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Tienes 30 días desde que pagas para pedir tu plata de vuelta, sin explicaciones. Escríbenos por WhatsApp o a avmlabs.dev.ec@gmail.com."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Cómo se renueva y qué pasa si no renuevo?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Con PayPal la suscripción se renueva sola cada año y la cancelas cuando quieras. Si pagaste por transferencia o Deuna, te escribimos antes de que venza para renovar. Si no renuevas, nada se borra: tus cuentas siguen en tu Mac y puedes verlas y exportarlas cuando quieras; para seguir anotando, renuevas."
+   }
+  },
+  {
+   "@type": "Question",
    "name": "¿Qué computadora necesito?",
    "acceptedAnswer": {
     "@type": "Answer",
@@ -225,7 +249,7 @@
     <div class="tile s3 reveal"><span class="m">Tarjetas de crédito <span class="next">Próxima versión</span></span><h3>Pago total, pago mínimo y hasta cuándo pagar.</h3><p>Con tu fecha de corte, el cupo disponible, tus compras a meses y un aviso antes de la fecha de pago.</p></div>
     <div class="tile s3 reveal" style="--d:1"><span class="m">Recibos <span class="next">Próxima versión</span></span><h3>Escanea un recibo y se llena solo.</h3><p>El total, la fecha y el local se leen de la foto, en tu equipo.</p></div>
     <div class="tile s2 reveal"><span class="m">Presupuestos</span><h3>Los que necesites.</h3><p>Vista mensual o del año, el saldo que pasa al mes siguiente y <b>Llenar con el historial</b>.</p></div>
-    <div class="tile s2 reveal" style="--d:1"><span class="m">Importa de todo</span><h3>Trae tus movimientos del banco.</h3><p>O pasa todo de una vez desde otra app de finanzas o desde Excel.</p>
+    <div class="tile s2 reveal" style="--d:1"><span class="m">Importa de todo</span><h3>Trae tus movimientos del banco.</h3><p>O pasa todo de una vez desde Quicken u otra app de finanzas que exporte QIF.</p>
       <div class="chips"><span>OFX</span><span>QFX</span><span>QIF</span><span>CSV</span><span>Excel</span><span>Quicken</span></div></div>
     <div class="tile s2 reveal" style="--d:2"><span class="m">Avisos</span><h3>Nada se te pasa.</h3><p>Recordatorios de pagos, saldo bajo, gastos grandes y presupuestos pasados.</p></div>
   </div>
@@ -403,12 +427,13 @@
     </table>
   </div>
   <p class="small center" style="margin-top:16px">Precios anuales publicados por cada app en noviembre de 2026. YNAB, Monarch y Copilot son marcas de sus dueños.</p>
+  <p class="small center" style="margin-top:8px">¿Llevas tus cuentas en Excel? <a href="./cambiar/desde-excel.html">Así te pasas a Chauchera</a>.</p>
 </div></section>
 
 <!-- ── try it / price ── -->
 <section id="precio"><div class="wrap">
   <h2 class="center reveal">Pruébala gratis. <em>Después, elige tu plan.</em></h2>
-  <p class="lede center reveal" style="--d:1">Úsala completa 7 días, sin tarjeta, y mírala primero con datos de ejemplo. Si te sirve, eliges una suscripción anual: Básica o Completa.</p>
+  <p class="lede center reveal" style="--d:1">Úsala completa 7 días, sin tarjeta, y mírala primero con datos de ejemplo. Si te sirve, eliges una suscripción anual, Básica o Completa, con 30 días para pedir tu plata de vuelta.</p>
   <ol class="start reveal" style="--d:1" aria-label="Cómo empiezas">
     <li><b>Descárgala y ábrela.</b><span>Mírala primero con datos de ejemplo, si quieres.</span></li>
     <li><b>Agrega tus cuentas.</b><span>Con su saldo de hoy, o importa el archivo de tu banco.</span></li>
@@ -420,7 +445,7 @@
       <ul class="ticks"><li>Con datos de ejemplo para mirarla primero</li><li>Sin tarjeta, sin registro</li><li>Tus datos se quedan cuando eliges un plan</li></ul>
       <div class="go"><a class="btn ghost" data-href="download">Descargar Chauchera</a></div></div>
     <div class="tile reveal" style="--d:1"><span class="m">Básica</span>
-      <span class="price">$40<small>/año</small></span><p>suscripción anual · dos Macs</p>
+      <span class="price">$40<small>/año</small></span><p>$3,33 al mes · pago anual · dos Macs</p>
       <ul class="ticks">
         <li>Cuentas, tarjetas y efectivo, en cualquier moneda</li>
         <li>¿Me alcanza? hasta tu próximo ingreso</li>
@@ -436,7 +461,7 @@
         <li>Actualizaciones y soporte por WhatsApp</li>
       </ul></div>
     <div class="tile copper reveal" style="--d:2"><span class="m">Completa</span>
-      <span class="price">$60<small>/año</small></span><p>suscripción anual · dos Macs</p>
+      <span class="price">$60<small>/año</small></span><p>$5 al mes · pago anual · dos Macs</p>
       <ul class="ticks">
         <li class="h"><b>Todo lo de Básica, y además:</b></li>
         <li>Mi plan: tus 3 metas de plata del año</li>
@@ -452,7 +477,7 @@
   </div>
   <div class="early tile reveal" data-pre24><p><b>Antes de la versión 2.4, un solo pago.</b> Los planes empiezan con la próxima versión de Chauchera. Si compras hoy, pagas $<span data-text="price"></span> una sola vez y te quedas con Completa sin pagar más.</p>
     <a class="btn" data-href="buy">Comprar · $<span data-text="price"></span></a></div>
-  <p class="small center reveal" style="margin-top:22px">Con PayPal o tarjeta. ¿En Ecuador y prefieres transferencia o Deuna? <a href="https://wa.me/593999962080?text=Hola%2C%20quiero%20comprar%20Chauchera%20por%20transferencia.">Escríbenos por WhatsApp</a>.</p>
+  <p class="small center reveal" style="margin-top:22px"><b>Garantía de 30 días:</b> si no te convence, te devolvemos tu plata. Con PayPal o tarjeta. ¿En Ecuador y prefieres transferencia o Deuna? <a href="https://wa.me/593999962080?text=Hola%2C%20quiero%20comprar%20Chauchera%20por%20transferencia.">Escríbenos por WhatsApp</a>.</p>
 </div></section>
 
 <!-- ── Ecuador ── -->
@@ -475,6 +500,9 @@
     <details><summary>¿Qué significa «chauchera»?</summary><p>En Ecuador, y en buena parte de los Andes, la chauchera es el monedero de las monedas sueltas, las «chauchas». De ahí el nombre, y la moneda de cobre del logo.</p></details>
     <details><summary>¿Necesita conexión con mi banco?</summary><p>No, y nunca te pedirá la clave de tu banco. Importas los movimientos con los archivos que te da tu banco (OFX, QFX, QIF, CSV o Excel), los pasas desde otra app de finanzas o los escribes.</p></details>
     <details data-sale><summary>¿Cómo pago?</summary><p>Con PayPal o con tarjeta de débito o crédito (a través de PayPal): toca <i>Comprar</i>, pagas y ves tu clave al instante. En Chauchera: <i>Tengo una clave</i>, pegas la clave y listo (necesitas internet esa vez). Es una suscripción anual (Básica $40 o Completa $60 al año), para dos Macs tuyas; si cambias de computadora, escríbenos y la movemos.</p></details>
+    <details><summary>¿Qué plan me conviene?</summary><p>Si solo quieres ordenar tus cuentas, tu presupuesto, tus tarjetas y tus deudas, <b>Básica</b> te alcanza. Toma <b>Completa</b> si vives en Ecuador y declaras gastos personales o impuesto a la renta, o si quieres planificar en serio: Mi plan, tu patrimonio, el simulador ¿Y si…? o el modo pareja. En la prueba de 7 días usas todo, así que puedes decidir después.</p></details>
+    <details><summary>¿Y si no me convence?</summary><p>Tienes 30 días desde que pagas para pedir tu plata de vuelta, sin explicaciones. Escríbenos por <a href="https://wa.me/593999962080?text=Hola%2C%20tengo%20una%20pregunta%20sobre%20Chauchera.">WhatsApp</a> o a avmlabs.dev.ec@gmail.com.</p></details>
+    <details><summary>¿Cómo se renueva y qué pasa si no renuevo?</summary><p>Con PayPal la suscripción se renueva sola cada año y la cancelas cuando quieras. Si pagaste por transferencia o Deuna, te escribimos antes de que venza para renovar. Si no renuevas, nada se borra: tus cuentas siguen en tu Mac y puedes verlas y exportarlas cuando quieras; para seguir anotando, renuevas.</p></details>
     <details><summary>¿Qué computadora necesito?</summary><p>Una Mac con macOS 13 (Ventura) o posterior, con Apple Silicon o Intel. Chauchera para iPhone llega pronto (<a href="#iphone">avísame</a>), y después para Windows.</p></details>
     <details data-sale><summary>¿Qué pasa cuando terminan los 7 días?</summary><p>Tus cuentas siguen ahí: puedes verlas y exportarlas cuando quieras. Para seguir anotando, eliges tu plan y pegas tu clave en Chauchera; todo lo que hiciste en la prueba se queda.</p></details>
     <details><summary>¿Tienes dudas o un problema?</summary><p>Escríbenos por WhatsApp al <a href="https://wa.me/593999962080?text=Hola%2C%20tengo%20una%20pregunta%20sobre%20Chauchera.">+593 99 996 2080</a> o a <a href="mailto:avmlabs.dev.ec@gmail.com">avmlabs.dev.ec@gmail.com</a>. Te responde quien hace Chauchera.</p></details>

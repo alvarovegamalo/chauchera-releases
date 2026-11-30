@@ -21,3 +21,15 @@
 - [Proyección de gastos personales 2027 y anexo de gastos personales: en qué se diferencian](https://chauchera.alvarovm.uk/guias/proyeccion-gastos-personales-2027-vs-anexo.html)
 - [RIMPE 2026: negocio popular y emprendedor, límites y cuándo declarar](https://chauchera.alvarovm.uk/guias/rimpe-negocio-popular-emprendedor-2026.html)
 - [Tabla del impuesto a la renta 2026 para personas naturales (se declara en marzo de 2027)](https://chauchera.alvarovm.uk/guias/tabla-impuesto-renta-2026.html)
+
+## Guides (English)
+
+- [Debt avalanche vs debt snowball: which pays off faster?](https://chauchera.alvarovm.uk/en/guides/debt-avalanche-vs-snowball.html)
+- [How much can I spend until payday?](https://chauchera.alvarovm.uk/en/guides/how-much-can-i-spend-until-payday.html)
+- [How to make a monthly budget that actually works](https://chauchera.alvarovm.uk/en/guides/how-to-make-a-monthly-budget.html)
+
+## Switching to Chauchera
+
+- [A YNAB alternative for Mac](https://chauchera.alvarovm.uk/en/switch/ynab.html)
+- [A Monarch Money alternative for Mac](https://chauchera.alvarovm.uk/en/switch/monarch.html)
+- [De Excel a Chauchera: pasa tus gastos de una hoja de cálculo](https://chauchera.alvarovm.uk/cambiar/desde-excel.html)
