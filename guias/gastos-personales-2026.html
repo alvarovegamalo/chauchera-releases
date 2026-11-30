@@ -14,11 +14,12 @@
 <meta property="og:image" content="https://chauchera.alvarovm.uk/img/2-gastos-personales.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../img/icon-192.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="preload" href="../fonts/InterTight.woff2" as="font" type="font/woff2" crossorigin>
 <style>
   @font-face { font-family: "Inter Tight"; src: url(../fonts/InterTight.woff2) format("woff2"); font-weight: 100 900; font-display: swap; }
   :root {
-    --bg: #000; --tile: #161617; --ink: #f5f5f7; --ink-2: #a1a1a6; --ink-3: #86868b; --rule: #2a2a2d;
+    --bg: #0c0a09; --tile: #1a1715; --ink: #f7f3ef; --ink-2: #aba39b; --ink-3: #8f8780; --rule: #2e2925;
     --copper: #ec9a68; --copper-2: #f3b088; --copper-ink: #1c0f07; --copper-deep: #3a2316;
     --sans: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter Tight", "Segoe UI", sans-serif;
     --display: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter Tight", "Segoe UI", sans-serif;
@@ -31,7 +32,7 @@
   a { color: var(--copper); text-underline-offset: 3px; }
   :focus-visible { outline: 3px solid color-mix(in srgb, var(--copper) 65%, transparent); outline-offset: 3px; border-radius: 10px; }
   .wrap { max-width: 1120px; margin: 0 auto; padding: 0 max(24px, env(safe-area-inset-left, 0px)); }
-  .bar { position: sticky; top: 0; z-index: 20; padding-top: env(safe-area-inset-top, 0px); background: rgba(0, 0, 0, .66);
+  .bar { position: sticky; top: 0; z-index: 20; padding-top: env(safe-area-inset-top, 0px); background: rgba(12, 10, 9, .72);
     backdrop-filter: blur(20px) saturate(180%); -webkit-backdrop-filter: blur(20px) saturate(180%); box-shadow: 0 1px 0 rgba(255, 255, 255, .08); }
   .bar .wrap { display: flex; align-items: center; gap: 24px; height: 52px; }
   .brand { font: 650 1.1rem/1 var(--display); color: var(--ink); text-decoration: none; letter-spacing: -0.022em; display: flex; align-items: center; gap: 9px; }
@@ -57,8 +58,8 @@
   .article li { margin: .35em 0; }
   .article li::marker { color: var(--copper); }
   .article .meta { color: var(--ink-3); font-size: .9rem; margin: 0 0 2em; }
-  .article table { display: block; overflow-x: auto; -webkit-overflow-scrolling: touch; border-collapse: collapse; width: 100%; margin: 1.4em 0; font-size: .95rem; font-variant-numeric: tabular-nums;
-    background: var(--tile); border-radius: 18px; }
+  .article .tablewrap { overflow-x: auto; -webkit-overflow-scrolling: touch; margin: 1.4em 0; background: var(--tile); border-radius: 18px; }
+  .article table { border-collapse: collapse; width: 100%; font-size: .95rem; font-variant-numeric: tabular-nums; }
   .article th, .article td { border-bottom: 1px solid var(--rule); padding: 12px 16px; text-align: left; vertical-align: top; color: var(--ink-2); }
   .article th { font: 600 .82rem/1.3 var(--sans); color: var(--ink-3); text-transform: none; white-space: nowrap; }
   .article td:first-child { color: var(--ink); }
@@ -99,10 +100,10 @@ No se resta del ingreso: te da una <strong>rebaja directa del impuesto</strong>.
 <h2>Cuánto es la rebaja</h2>
 <p>La rebaja es el <strong>18 %</strong> del menor valor entre tus gastos personales del año y un límite que se mide en canastas familiares básicas.
 Para 2026 la canasta de referencia es de <strong>$821,80</strong> (valor de enero del INEC), y el límite depende de tus cargas familiares:</p>
-<table><thead><tr><th>Cargas familiares</th><th>Límite en canastas</th><th>Rebaja máxima (aprox.)</th></tr></thead><tbody>
+<div class="tablewrap"><table><thead><tr><th>Cargas familiares</th><th>Límite en canastas</th><th>Rebaja máxima (aprox.)</th></tr></thead><tbody>
 <tr><td>Sin cargas</td><td>7</td><td>$1.035</td></tr><tr><td>1</td><td>9</td><td>$1.331</td></tr><tr><td>2</td><td>11</td><td>$1.627</td></tr>
 <tr><td>3</td><td>14</td><td>$2.071</td></tr><tr><td>4</td><td>17</td><td>$2.515</td></tr><tr><td>5 o más</td><td>20</td><td>$2.958</td></tr>
-<tr><td>Enfermedad catastrófica, rara o huérfana (tú o una carga)</td><td>100</td><td>$14.792</td></tr></tbody></table>
+<tr><td>Enfermedad catastrófica, rara o huérfana (tú o una carga)</td><td>100</td><td>$14.792</td></tr></tbody></table></div>
 <p>Ejemplo: si no tienes cargas y gastaste $4.000 en el año, tu rebaja es 18 % de $4.000 = <strong>$720</strong>. Si gastaste $9.000, se toma el límite
 de 7 canastas ($5.752,60) y la rebaja es de unos <strong>$1.035</strong>. La rebaja nunca puede ser mayor que el impuesto que te toca pagar.</p>
 <p>Son cargas familiares tus padres, tu cónyuge o pareja, y tus hijos hasta 21 años o con discapacidad, que no tengan ingresos gravados y dependan
@@ -110,8 +111,8 @@ de ti. Una misma persona no puede ser carga de dos contribuyentes.</p>
 <h2>Cuándo se presenta: el anexo de gastos personales</h2>
 <p>El anexo de gastos personales se presenta en <strong>febrero</strong>, y la declaración del impuesto a la renta en <strong>marzo</strong>, en un día que
 depende del noveno dígito de tu cédula:</p>
-<table><thead><tr><th>Noveno dígito de tu cédula</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>0</th></tr></thead>
-<tbody><tr><td>Día de vencimiento</td><td>10</td><td>12</td><td>14</td><td>16</td><td>18</td><td>20</td><td>22</td><td>24</td><td>26</td><td>28</td></tr></tbody></table>
+<div class="tablewrap"><table><thead><tr><th>Noveno dígito de tu cédula</th><th>1</th><th>2</th><th>3</th><th>4</th><th>5</th><th>6</th><th>7</th><th>8</th><th>9</th><th>0</th></tr></thead>
+<tbody><tr><td>Día de vencimiento</td><td>10</td><td>12</td><td>14</td><td>16</td><td>18</td><td>20</td><td>22</td><td>24</td><td>26</td><td>28</td></tr></tbody></table></div>
 <p>Si el día cae en fin de semana o feriado, confirma la fecha en el calendario del SRI: mira <a href="../guias/fechas-declarar-renta-gastos-personales-2027.html">las fechas según tu noveno dígito</a>.</p>
 <h2>Lo más fácil: tus facturas ya están en tu correo</h2>
 <p>Cada compra hecha con tu cédula te envía una factura electrónica por correo y queda registrada en el SRI. También puedes descargarlas de

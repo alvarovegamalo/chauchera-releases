@@ -1,0 +1,23 @@
+# Chauchera
+
+> Personal and household finance app for Mac: accounts, cards, budgets, goals, a debt payoff plan, subscriptions and a couples mode. Pay once, no subscription, no bank login. Your data stays on your computer. Made in Cuenca, Ecuador, by AVM Labs. In Ecuador it also handles SRI electronic invoices, personal expenses (gastos personales), Formulario SRI-GP, income tax and the décimos. An iPhone version is coming soon.
+
+## Pages
+
+- [Chauchera (Español)](https://chauchera.alvarovm.uk/): app de finanzas personales y del hogar para Mac
+- [Chauchera (English)](https://chauchera.alvarovm.uk/en/): personal and household finance on your Mac
+- [Chauchera en Ecuador](https://chauchera.alvarovm.uk/ecuador/): facturas del SRI, gastos personales y renta
+- [Privacidad / Privacy](https://chauchera.alvarovm.uk/privacidad.html): privacy policy in Spanish and English
+
+## Guías (Ecuador)
+
+- [¿Cuánto cobra un contador por tu declaración? ¿Y hacerlo tú mismo?](https://chauchera.alvarovm.uk/guias/cuanto-cobra-contador-declaracion.html)
+- [Décimo tercero y décimo cuarto 2026: cuánto y cuándo te pagan](https://chauchera.alvarovm.uk/guias/decimos-2026.html)
+- [Cómo declarar el impuesto a la renta 2026 en SRI en línea: quién debe y qué necesitas](https://chauchera.alvarovm.uk/guias/declaracion-impuesto-renta-2026-paso-a-paso.html)
+- [Cómo descargar tus facturas electrónicas del SRI](https://chauchera.alvarovm.uk/guias/descargar-facturas-sri.html)
+- [Fechas para declarar la renta y los gastos personales según tu noveno dígito (2027)](https://chauchera.alvarovm.uk/guias/fechas-declarar-renta-gastos-personales-2027.html)
+- [Formulario SRI-GP: qué es y por qué te conviene entregarlo a tu empleador](https://chauchera.alvarovm.uk/guias/formulario-sri-gp.html)
+- [Gastos personales 2026: cuánto puedes rebajar de tu impuesto a la renta](https://chauchera.alvarovm.uk/guias/gastos-personales-2026.html)
+- [Proyección de gastos personales 2027 y anexo de gastos personales: en qué se diferencian](https://chauchera.alvarovm.uk/guias/proyeccion-gastos-personales-2027-vs-anexo.html)
+- [RIMPE 2026: negocio popular y emprendedor, límites y cuándo declarar](https://chauchera.alvarovm.uk/guias/rimpe-negocio-popular-emprendedor-2026.html)
+- [Tabla del impuesto a la renta 2026 para personas naturales (se declara en marzo de 2027)](https://chauchera.alvarovm.uk/guias/tabla-impuesto-renta-2026.html)
