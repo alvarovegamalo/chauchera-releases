@@ -56,7 +56,7 @@
 <meta name="theme-color" content="#0c0a09">
 <link rel="icon" href="../img/icon-192.png">
 <link rel="preload" href="../fonts/InterTight.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../home.css?v=2">
+<link rel="stylesheet" href="../home.css?v=3">
 </head>
 <body class="lista">
 <script>
@@ -111,15 +111,15 @@
     <article class="hl copper"><div class="txt"><span class="m">Can I afford it?</span><h3>What you can spend until your next paycheck, with every bill still paid.</h3></div>
       <div class="big">$336.00</div></article>
     <article class="hl"><div class="txt"><span class="m">Accounts</span><h3>Banks, cards and cash, in one place.</h3></div>
-      <div class="pic"><img src="../img/app/c-transacciones.jpg" alt="" loading="lazy"></div></article>
+      <div class="pic"><img src="../img/app/c-transacciones.jpg" width="1600" height="759" alt="" loading="lazy"></div></article>
     <article class="hl"><div class="txt"><span class="m">Budgets</span><h3>By category, month by month or for the whole year.</h3></div>
-      <div class="pic"><img src="../img/app/c-presupuesto.jpg" alt="" loading="lazy"></div></article>
+      <div class="pic"><img src="../img/app/c-presupuesto.jpg" width="1356" height="1060" alt="" loading="lazy"></div></article>
     <article class="hl"><div class="txt"><span class="m">Scheduled payments</span><h3>A calendar with your balance on every day.</h3></div>
-      <div class="pic"><img src="../img/app/c-calendario.jpg" alt="" loading="lazy"></div></article>
+      <div class="pic"><img src="../img/app/c-calendario.jpg" width="1336" height="910" alt="" loading="lazy"></div></article>
     <article class="hl"><div class="txt"><span class="m">Cards</span><h3>Every installment purchase, with its payments in sight.</h3></div>
-      <div class="pic"><img src="../img/app/c-diferidos.jpg" alt="" loading="lazy"></div></article>
+      <div class="pic"><img src="../img/app/c-diferidos.jpg" width="1476" height="790" alt="" loading="lazy"></div></article>
     <article class="hl"><div class="txt"><span class="m">Reports</span><h3>Where your money goes, at a glance.</h3></div>
-      <div class="pic"><img src="../img/app/c-informes.jpg" alt="" loading="lazy"></div></article>
+      <div class="pic"><img src="../img/app/c-informes.jpg" width="1600" height="506" alt="" loading="lazy"></div></article>
   </div>
   <div class="dots" id="dots"></div>
 </section>
@@ -312,6 +312,11 @@
 <section id="pricing"><div class="wrap">
   <h2 class="center reveal">Try it free. <em>Buy it once, it's yours.</em></h2>
   <p class="lede center reveal" style="--d:1">Use all of it for 7 days, no card needed, and look around with sample data first. If it works for you, you pay once.</p>
+  <ol class="start reveal" style="--d:1" aria-label="How you start">
+    <li><b>Download it and open it.</b><span>Look around with sample data first, if you like.</span></li>
+    <li><b>Add your accounts.</b><span>With today's balance, or import your bank's file.</span></li>
+    <li><b>See what you can afford.</b><span>What you can spend until your next income, with every bill still paid.</span></li>
+  </ol>
   <div class="offer">
     <div class="tile reveal"><span class="m">Free trial</span>
       <span class="price">$0</span><p>7 days · every feature</p>
@@ -334,7 +339,8 @@
 <section class="tight" id="faq"><div class="wrap">
   <h2 class="center reveal">What everyone asks.</h2>
   <div class="faq">
-    <details><summary>Does it work outside Ecuador?</summary><p>Yes. Chauchera is a personal finance app for anyone: it works in English or Spanish, with accounts in any currency. The tax features for Ecuador are an extra.</p></details>
+    <details><summary>Does it work outside Ecuador?</summary><p>Yes. Chauchera is a personal finance app for anyone: it works in English or Spanish, with accounts in any currency (dollars, pesos, euros…) and with any bank that gives you a transactions file. The tax features for Ecuador are an extra.</p></details>
+    <details><summary>What does "Chauchera" mean?</summary><p>In Ecuador and much of the Andes, a chauchera is the little purse for loose coins, "chauchas". Hence the name, and the copper coin in the logo.</p></details>
     <details><summary>Does it connect to my bank?</summary><p>No, and it will never ask for your bank login. You import transactions with the files your bank gives you (OFX, QFX, QIF, CSV or Excel), move them over from another finance app, or type them in.</p></details>
     <details data-sale><summary>How do I pay?</summary><p>With PayPal or a debit or credit card (through PayPal): tap <i>Buy</i>, pay, and your key appears right away. In Chauchera: <i>I have a key</i>, paste it, done (you need internet that one time). It's a one-time payment for two of your Macs; if you change computers, write to us and we'll move it. The checkout is in Spanish.</p></details>
     <details><summary>What computer do I need?</summary><p>A Mac with macOS 13 (Ventura) or later, Apple Silicon or Intel. Chauchera for iPhone is coming soon (<a href="#iphone">get notified</a>), then Windows.</p></details>
@@ -367,6 +373,6 @@
   for (const el of document.querySelectorAll("[data-href]")) el.href = LINKS[el.dataset.href];
 </script>
 <script src="../chauchera.js"></script>
-<script src="../home.js?v=2"></script>
+<script src="../home.js?v=3"></script>
 </body>
 </html>

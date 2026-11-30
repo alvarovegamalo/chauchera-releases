@@ -79,7 +79,7 @@
 <meta name="theme-color" content="#0c0a09">
 <link rel="icon" href="./img/icon-192.png">
 <link rel="preload" href="./fonts/InterTight.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="./home.css?v=2">
+<link rel="stylesheet" href="./home.css?v=3">
 </head>
 <body class="lista">
 <script>
@@ -136,15 +136,15 @@
     <article class="hl copper"><div class="txt"><span class="m">¿Me alcanza?</span><h3>Lo que puedes gastar hasta tu próximo ingreso, sin dejar de pagar nada.</h3></div>
       <div class="big">$336,00</div></article>
     <article class="hl"><div class="txt"><span class="m">Cuentas</span><h3>Bancos, tarjetas y efectivo, en un solo lugar.</h3></div>
-      <div class="pic"><img src="./img/app/c-transacciones.jpg" alt="" loading="lazy"></div></article>
+      <div class="pic"><img src="./img/app/c-transacciones.jpg" width="1600" height="759" alt="" loading="lazy"></div></article>
     <article class="hl"><div class="txt"><span class="m">Presupuesto</span><h3>Por categoría, mes a mes o el año entero.</h3></div>
-      <div class="pic"><img src="./img/app/c-presupuesto.jpg" alt="" loading="lazy"></div></article>
+      <div class="pic"><img src="./img/app/c-presupuesto.jpg" width="1356" height="1060" alt="" loading="lazy"></div></article>
     <article class="hl"><div class="txt"><span class="m">Pagos programados</span><h3>Un calendario con el saldo de cada día.</h3></div>
-      <div class="pic"><img src="./img/app/c-calendario.jpg" alt="" loading="lazy"></div></article>
+      <div class="pic"><img src="./img/app/c-calendario.jpg" width="1336" height="910" alt="" loading="lazy"></div></article>
     <article class="hl"><div class="txt"><span class="m">Tarjetas</span><h3>Cada compra a meses, con sus cuotas a la vista.</h3></div>
-      <div class="pic"><img src="./img/app/c-diferidos.jpg" alt="" loading="lazy"></div></article>
+      <div class="pic"><img src="./img/app/c-diferidos.jpg" width="1476" height="790" alt="" loading="lazy"></div></article>
     <article class="hl"><div class="txt"><span class="m">Informes</span><h3>A dónde se va tu plata, en un vistazo.</h3></div>
-      <div class="pic"><img src="./img/app/c-informes.jpg" alt="" loading="lazy"></div></article>
+      <div class="pic"><img src="./img/app/c-informes.jpg" width="1600" height="506" alt="" loading="lazy"></div></article>
   </div>
   <div class="dots" id="dots"></div>
 </section>
@@ -344,6 +344,11 @@
 <section id="precio"><div class="wrap">
   <h2 class="center reveal">Pruébala gratis. <em>Cómprala una vez, es tuya.</em></h2>
   <p class="lede center reveal" style="--d:1">Úsala completa 7 días, sin tarjeta, y mírala primero con datos de ejemplo. Si te sirve, se paga una sola vez.</p>
+  <ol class="start reveal" style="--d:1" aria-label="Cómo empiezas">
+    <li><b>Descárgala y ábrela.</b><span>Mírala primero con datos de ejemplo, si quieres.</span></li>
+    <li><b>Agrega tus cuentas.</b><span>Con su saldo de hoy, o importa el archivo de tu banco.</span></li>
+    <li><b>Mira cuánto te alcanza.</b><span>Lo que puedes gastar hasta tu próximo ingreso, sin dejar de pagar nada.</span></li>
+  </ol>
   <div class="offer">
     <div class="tile reveal"><span class="m">Prueba gratis</span>
       <span class="price">$0</span><p>7 días · todas las funciones</p>
@@ -373,7 +378,8 @@
 <section class="tight" id="preguntas"><div class="wrap">
   <h2 class="center reveal">Lo que todos preguntan.</h2>
   <div class="faq">
-    <details><summary>¿Sirve si no vivo en Ecuador?</summary><p>Sí. Chauchera es una app de finanzas personales para cualquiera: funciona en español o en inglés, con cuentas en cualquier moneda. Las funciones del SRI son un extra para quien vive en Ecuador.</p></details>
+    <details><summary>¿Sirve si no vivo en Ecuador?</summary><p>Sí. Chauchera es una app de finanzas personales para cualquiera: funciona en español o en inglés, con cuentas en cualquier moneda (dólares, pesos, euros…) y con el archivo de movimientos de cualquier banco. Las funciones del SRI son un extra para quien vive en Ecuador.</p></details>
+    <details><summary>¿Qué significa «chauchera»?</summary><p>En Ecuador, y en buena parte de los Andes, la chauchera es el monedero de las monedas sueltas, las «chauchas». De ahí el nombre, y la moneda de cobre del logo.</p></details>
     <details><summary>¿Necesita conexión con mi banco?</summary><p>No, y nunca te pedirá la clave de tu banco. Importas los movimientos con los archivos que te da tu banco (OFX, QFX, QIF, CSV o Excel), los pasas desde otra app de finanzas o los escribes.</p></details>
     <details data-sale><summary>¿Cómo pago?</summary><p>Con PayPal o con tarjeta de débito o crédito (a través de PayPal): toca <i>Comprar</i>, pagas y ves tu clave al instante. En Chauchera: <i>Tengo una clave</i>, pegas la clave y listo (necesitas internet esa vez). Es un pago único, para dos Macs tuyas; si cambias de computadora, escríbenos y la movemos.</p></details>
     <details><summary>¿Qué computadora necesito?</summary><p>Una Mac con macOS 13 (Ventura) o posterior, con Apple Silicon o Intel. Chauchera para iPhone llega pronto (<a href="#iphone">avísame</a>), y después para Windows.</p></details>
@@ -406,6 +412,6 @@
   for (const el of document.querySelectorAll("[data-href]")) el.href = LINKS[el.dataset.href];
 </script>
 <script src="./chauchera.js"></script>
-<script src="./home.js?v=2"></script>
+<script src="./home.js?v=3"></script>
 </body>
 </html>

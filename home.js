@@ -27,7 +27,8 @@
   const seen = new IntersectionObserver((es) => es.forEach((e) => {
     if (e.isIntersecting) links.forEach((a) => a.classList.toggle("on", a.getAttribute("href") === "#" + e.target.id));
   }), { rootMargin: "-45% 0px -50% 0px" });
-  links.forEach((a) => { const s = document.querySelector(a.getAttribute("href")); if (s) seen.observe(s); });
+  // every section is watched: one without a link in the bar clears the highlight instead of leaving the last one lit
+  document.querySelectorAll("main section[id]").forEach((s) => seen.observe(s));
 
   // the hero Mac settles from tilted-back to flat as it reaches you
   const mac = $("hero-mac");
@@ -161,7 +162,11 @@
   // joining: the form gives way to a confirmation that settles into place
   window.chauchera.onJoined = () => {
     const done = document.createElement("p");
-    done.className = "joined"; done.textContent = document.documentElement.lang === "en" ? "Done. We'll email you the day it's out." : "Listo. Te escribimos el día que salga.";
+    // one confirmation: the server's words move into the pill, which says them to screen readers too
+    const msg = $("lista-msg");
+    done.className = "joined"; done.setAttribute("role", "status");
+    done.textContent = msg.textContent || (document.documentElement.lang === "en" ? "Done. We'll email you the day it's out." : "Listo. Te escribimos el día que salga.");
+    msg.textContent = "";
     $("lista-form").replaceWith(done); $("consent-row").hidden = true;
   };
 })();
