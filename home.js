@@ -170,3 +170,24 @@
     $("lista-form").replaceWith(done); $("consent-row").hidden = true;
   };
 })();
+
+// The hero's Mac plays a short demo once the page has loaded: only while it is on screen, never with reduced motion or
+// data saver, and with a button to pause it (the still Home screen stays underneath until the video is playing).
+(() => {
+  const v = document.querySelector("video.demo"), btn = document.querySelector(".demo-toggle");
+  if (!v || matchMedia("(prefers-reduced-motion: reduce)").matches || navigator.connection?.saveData) return;
+  let paused = false, visible = false;
+  const set = () => { if (!paused && visible) v.play().catch(() => {}); else v.pause(); };
+  addEventListener("load", () => setTimeout(() => {
+    const type = v.canPlayType('video/webm; codecs="vp9"') ? "webm" : "mp4";
+    v.src = `${v.dataset.src}.${type}`; v.preload = "auto";
+    v.addEventListener("playing", () => { v.classList.add("on"); if (btn) btn.hidden = false; }, { once: true });
+    new IntersectionObserver(([e]) => { visible = e.isIntersecting; set(); }).observe(v);
+  }, 600));
+  btn?.addEventListener("click", () => {
+    paused = !paused; set();
+    btn.textContent = paused ? btn.dataset.play : btn.dataset.pause;
+    btn.setAttribute("aria-pressed", String(paused));
+  });
+})();
+
