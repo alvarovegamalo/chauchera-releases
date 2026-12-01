@@ -157,11 +157,11 @@
  ]
 }
 </script>
-<meta name="theme-color" content="#0c0a09">
+<meta name="theme-color" content="#f4ede2">
 <link rel="icon" href="../img/icon-192.png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="preload" href="../fonts/InterTight.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../home.css?v=6">
+<link rel="stylesheet" href="../home.css?v=12">
 </head>
 <body class="lista">
 <script>
@@ -360,32 +360,6 @@
   </div>
 </div></section>
 
-<section id="phone" class="tight"><div class="wrap">
-  <h2 class="center reveal">Note it <em>from your phone</em>.</h2>
-  <p class="lede center reveal" style="--d:1">You spent $4 at the pharmacy. Email it to yourself or tell Siri, and Chauchera records it on your Mac, with its category.</p>
-  <div class="phone-grid">
-    <div class="chat reveal" aria-label="How it will work on WhatsApp, coming soon">
-      <span class="who">On WhatsApp · <span class="soon">coming soon</span></span>
-      <p class="bubble me">4 at the pharmacy</p>
-      <p class="bubble it">Noted: $4.00 · Health:Pharmacy · Cash</p>
-      <p class="bubble me">groceries 23.40 on the visa</p>
-      <p class="bubble it">Noted: $23.40 · Food:Groceries · Visa</p>
-      <p class="bubble me">lunch 6</p>
-      <p class="bubble it">Noted: $6.00 · Food:Restaurants · Cash<small>Each expense waits for review, with a blue dot, until you see it.</small></p>
-    </div>
-    <div class="reveal" style="--d:1">
-      <h3>Choose how to note it.</h3>
-      <ul class="ways">
-        <li><b>An email to yourself</b><span>Send "pharmacy 4.50" to your own address with +chauchera, and it reaches your Mac.</span></li>
-        <li><b>Siri on your iPhone</b><span>Set up a shortcut once (Chauchera walks you through it), then just tell Siri. Your note travels through your own iCloud Drive.</span></li>
-        <li><b>WhatsApp <span class="soon">coming soon</span></b><span>Message Chauchera's number. Your messages pass through encrypted for your Mac, which deletes them on arrival.</span></li>
-      </ul>
-      <p class="small" style="margin-top:22px">Your Mac can be off: it records it when you open Chauchera. Your accounts stay only on your computer.</p>
-    </div>
-  </div>
-</div></section>
-
-
 <section id="iphone" class="tight"><div class="wrap">
   <h2 class="center reveal">And soon, <em>on your iPhone</em>.</h2>
   <p class="lede center reveal" style="--d:1">Chauchera for iPhone is the whole app in your pocket: note an expense in seconds, scan the receipt and see what's left for the month, wherever you are.</p>
@@ -476,7 +450,7 @@
 
 <section id="pricing"><div class="wrap">
   <h2 class="center reveal">Try it free. <em>Then pick your plan.</em></h2>
-  <p class="lede center reveal" style="--d:1">Use all of it for 7 days, no card needed, and look around with sample data first. If it works for you, pick a yearly subscription, Basic or Premium, with 30 days to ask for your money back.</p>
+  <p class="lede center reveal" style="--d:1">Use all of it for 7 days, no card needed, and look around with sample data first. If it works for you, pick Basic or Premium and pay monthly or yearly, with 30 days to ask for your money back.</p>
   <ol class="start reveal" style="--d:1" aria-label="How you start">
     <li><b>Download it and open it.</b><span>Look around with sample data first, if you like.</span></li>
     <li><b>Add your accounts.</b><span>With today's balance, or import your bank's file.</span></li>
@@ -488,7 +462,7 @@
       <ul class="ticks"><li>With sample data to look around first</li><li>No card, no sign-up</li><li>Your data stays when you pick a plan</li></ul>
       <div class="go"><a class="btn ghost" data-href="download">Download Chauchera</a></div></div>
     <div class="tile reveal" style="--d:1"><span class="m">Basic</span>
-      <span class="price">$40<small>/year</small></span><p>or $4 a month · <b>2 months free</b> paying yearly</p>
+      <div class="billing"><div><span class="amt">$4</span><span class="per">a month</span><span class="how">Cancel anytime</span></div><div><span class="amt">$40</span><span class="per">a year</span><span class="how">2 months free</span></div></div>
       <ul class="ticks">
         <li>Accounts, cards and cash, in any currency</li>
         <li>Can I afford it? until your next income</li>
@@ -504,9 +478,9 @@
         <li>Reports and reminders</li>
         <li>Updates and support by WhatsApp</li>
       </ul>
-      <div class="go" data-after24 style="display:grid;gap:10px"><a class="btn" data-href="basica">Choose Basic · $40 a year</a><a class="btn ghost" data-href="basica-mensual">Or $4 a month</a></div></div>
+      <div class="go" data-after24 style="display:grid;gap:10px"><a class="btn" data-href="basica">Choose Basic · $40 a year</a><a class="btn ghost" data-href="basica-mensual">Choose Basic · $4 a month</a></div></div>
     <div class="tile copper reveal" style="--d:2"><span class="m">Premium</span>
-      <span class="price">$60<small>/year</small></span><p>or $6 a month · <b>2 months free</b> paying yearly</p>
+      <div class="billing"><div><span class="amt">$6</span><span class="per">a month</span><span class="how">Cancel anytime</span></div><div><span class="amt">$60</span><span class="per">a year</span><span class="how">2 months free</span></div></div>
       <ul class="ticks">
         <li class="h"><b>Everything in Basic, plus:</b></li>
         <li>My plan: your 3 money goals for the year</li>
@@ -519,7 +493,7 @@
         <li>SRI-GP form and income tax</li>
         <li>Net salary, décimos and reserve funds</li>
       </ul>
-      <div class="go" data-after24 style="display:grid;gap:10px"><a class="btn" data-href="premium">Choose Premium · $60 a year</a><a class="btn ghost" data-href="premium-mensual">Or $6 a month</a></div></div>
+      <div class="go" data-after24 style="display:grid;gap:10px"><a class="btn" data-href="premium">Choose Premium · $60 a year</a><a class="btn ghost" data-href="premium-mensual">Choose Premium · $6 a month</a></div></div>
   </div>
   <div class="early tile reveal" data-pre24><p><b>Before version 2.4, one payment.</b> The plans start with Chauchera's next version. Buy today and you pay $<span data-text="price"></span> once and keep Premium without paying more, on two Macs.</p>
     <a class="btn" data-href="buy">Buy · $<span data-text="price"></span></a></div>

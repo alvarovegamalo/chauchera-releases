@@ -177,11 +177,11 @@
  ]
 }
 </script>
-<meta name="theme-color" content="#0c0a09">
+<meta name="theme-color" content="#f4ede2">
 <link rel="icon" href="./img/icon-192.png">
 <link rel="apple-touch-icon" href="./apple-touch-icon.png">
 <link rel="preload" href="./fonts/InterTight.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="./home.css?v=6">
+<link rel="stylesheet" href="./home.css?v=12">
 </head>
 <body class="lista">
 <script>
@@ -386,32 +386,6 @@
   </div>
 </div></section>
 
-<!-- ── note it from the phone ── -->
-<section id="telefono" class="tight"><div class="wrap">
-  <h2 class="center reveal">Anótalo <em>desde tu teléfono</em>.</h2>
-  <p class="lede center reveal" style="--d:1">Pagaste $4 en la farmacia. Escríbelo en un correo a ti mismo o díselo a Siri, y Chauchera lo anota en tu Mac, con su categoría.</p>
-  <div class="phone-grid">
-    <div class="chat reveal" aria-label="Así será por WhatsApp, próximamente">
-      <span class="who">Por WhatsApp · <span class="soon">próximamente</span></span>
-      <p class="bubble me">gasté 4 en la farmacia</p>
-      <p class="bubble it">Anotado: $4,00 · Salud:Farmacia · Efectivo</p>
-      <p class="bubble me">supermercado 23,40 con la visa</p>
-      <p class="bubble it">Anotado: $23,40 · Alimentación:Supermercado · Visa</p>
-      <p class="bubble me">almuerzo 6</p>
-      <p class="bubble it">Anotado: $6,00 · Alimentación:Restaurantes · Efectivo<small>Cada gasto queda por revisar, con un punto azul, hasta que lo veas.</small></p>
-    </div>
-    <div class="reveal" style="--d:1">
-      <h3>Elige cómo anotarlo.</h3>
-      <ul class="ways">
-        <li><b>Un correo a ti mismo</b><span>Envía "farmacia 4,50" a tu propio correo con +chauchera, y llega a tu Mac.</span></li>
-        <li><b>Siri en tu iPhone</b><span>Creas un atajo una vez (Chauchera te guía paso a paso) y luego dices "Oye Siri, gasto en Chauchera". Tu nota viaja por tu propio iCloud Drive.</span></li>
-        <li><b>WhatsApp <span class="soon">próximamente</span></b><span>Escríbele al número de Chauchera. Tus mensajes pasan cifrados para tu Mac, que los borra al recibirlos.</span></li>
-      </ul>
-      <p class="small" style="margin-top:22px">Tu Mac puede estar apagada: lo anota cuando abras Chauchera. Tus cuentas siguen solo en tu computadora.</p>
-    </div>
-  </div>
-</div></section>
-
 <!-- ── iPhone, coming ── -->
 <section id="iphone" class="tight"><div class="wrap">
   <h2 class="center reveal">Y pronto, <em>en tu iPhone</em>.</h2>
@@ -505,7 +479,7 @@
 <!-- ── try it / price ── -->
 <section id="precio"><div class="wrap">
   <h2 class="center reveal">Pruébala gratis. <em>Después, elige tu plan.</em></h2>
-  <p class="lede center reveal" style="--d:1">Úsala completa 7 días, sin tarjeta, y mírala primero con datos de ejemplo. Si te sirve, eliges una suscripción anual, Básica o Premium, con 30 días para pedir tu plata de vuelta.</p>
+  <p class="lede center reveal" style="--d:1">Úsala completa 7 días, sin tarjeta, y mírala primero con datos de ejemplo. Si te sirve, eliges Básica o Premium y pagas al mes o al año, con 30 días para pedir tu plata de vuelta.</p>
   <ol class="start reveal" style="--d:1" aria-label="Cómo empiezas">
     <li><b>Descárgala y ábrela.</b><span>Mírala primero con datos de ejemplo, si quieres.</span></li>
     <li><b>Agrega tus cuentas.</b><span>Con su saldo de hoy, o importa el archivo de tu banco.</span></li>
@@ -517,7 +491,7 @@
       <ul class="ticks"><li>Con datos de ejemplo para mirarla primero</li><li>Sin tarjeta, sin registro</li><li>Tus datos se quedan cuando eliges un plan</li></ul>
       <div class="go"><a class="btn ghost" data-href="download">Descargar Chauchera</a></div></div>
     <div class="tile reveal" style="--d:1"><span class="m">Básica</span>
-      <span class="price">$40<small>/año</small></span><p>o $4 al mes · <b>2 meses gratis</b> pagando el año</p>
+      <div class="billing"><div><span class="amt">$4</span><span class="per">al mes</span><span class="how">Cancela cuando quieras</span></div><div><span class="amt">$40</span><span class="per">al año</span><span class="how">2 meses gratis</span></div></div>
       <ul class="ticks">
         <li>Cuentas, tarjetas y efectivo, en cualquier moneda</li>
         <li>¿Me alcanza? hasta tu próximo ingreso</li>
@@ -533,9 +507,9 @@
         <li>Informes y avisos</li>
         <li>Actualizaciones y soporte por WhatsApp</li>
       </ul>
-      <div class="go" data-after24 style="display:grid;gap:10px"><a class="btn" data-href="basica">Elegir Básica · $40 al año</a><a class="btn ghost" data-href="basica-mensual">O $4 al mes</a></div></div>
+      <div class="go" data-after24 style="display:grid;gap:10px"><a class="btn" data-href="basica">Elegir Básica · $40 al año</a><a class="btn ghost" data-href="basica-mensual">Elegir Básica · $4 al mes</a></div></div>
     <div class="tile copper reveal" style="--d:2"><span class="m">Premium</span>
-      <span class="price">$60<small>/año</small></span><p>o $6 al mes · <b>2 meses gratis</b> pagando el año</p>
+      <div class="billing"><div><span class="amt">$6</span><span class="per">al mes</span><span class="how">Cancela cuando quieras</span></div><div><span class="amt">$60</span><span class="per">al año</span><span class="how">2 meses gratis</span></div></div>
       <ul class="ticks">
         <li class="h"><b>Todo lo de Básica, y además:</b></li>
         <li>Mi plan: tus 3 metas de plata del año</li>
@@ -548,7 +522,7 @@
         <li>Formulario SRI-GP e impuesto a la renta</li>
         <li>Sueldo neto, décimos y fondos de reserva</li>
       </ul>
-      <div class="go" data-after24 style="display:grid;gap:10px"><a class="btn" data-href="premium">Elegir Premium · $60 al año</a><a class="btn ghost" data-href="premium-mensual">O $6 al mes</a></div></div>
+      <div class="go" data-after24 style="display:grid;gap:10px"><a class="btn" data-href="premium">Elegir Premium · $60 al año</a><a class="btn ghost" data-href="premium-mensual">Elegir Premium · $6 al mes</a></div></div>
   </div>
   <div class="early tile reveal" data-pre24><p><b>Antes de la versión 2.4, un solo pago.</b> Los planes empiezan con la próxima versión de Chauchera. Si compras hoy, pagas $<span data-text="price"></span> una sola vez y te quedas con Premium sin pagar más, en dos Macs.</p>
     <a class="btn" data-href="buy">Comprar · $<span data-text="price"></span></a></div>
