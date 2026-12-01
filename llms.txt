@@ -1,11 +1,12 @@
 # Chauchera
 
-> Personal and household finance app for Mac: accounts, cards, budgets, goals, a debt payoff plan, subscriptions and a couples mode. Subscription: Basic $40 a year (or $4 a month), or Premium $60 a year (or $6 a month) with advanced planning (My plan, net worth, what-if simulator, couples mode) and the Ecuador SRI tools. From the next version (2.4), an on-device assistant helps you save: give it a goal (say $5,000 for a trip) and it finds the monthly money in your own spending (small everyday spending, a quarter less on restaurants or delivery, subscriptions to review), shows what paying only a credit card's minimum costs versus paying more, and gives a checkup (emergency fund, savings rate, debt) plus plain-word lessons; it's in Basic. No bank login. Your data stays on your computer. Made in Cuenca, Ecuador, by AVM Labs. In Ecuador the Premium plan also handles SRI electronic invoices, personal expenses (gastos personales), Formulario SRI-GP, income tax and the décimos. An iPhone version is coming soon.
+> Personal and household finance app for Mac: accounts, cards, budgets, goals, a debt payoff plan, subscriptions and a couples mode. Subscription: Basic $40 a year (or $4 a month), or Premium $60 a year (or $6 a month) with advanced planning (My plan, net worth, what-if simulator, couples mode) and the Ecuador SRI tools. Since version 2.4, an on-device assistant helps you save: give it a goal (say $5,000 for a trip) and it finds the monthly money in your own spending (small everyday spending, a quarter less on restaurants or delivery, subscriptions to review), shows what paying only a credit card's minimum costs versus paying more, and gives a checkup (emergency fund, savings rate, debt) plus plain-word lessons; it's in Basic. No bank login. Your data stays on your computer. Made in Cuenca, Ecuador, by AVM Labs. In Ecuador the Premium plan also handles SRI electronic invoices, personal expenses (gastos personales), Formulario SRI-GP, income tax and the décimos. An iPhone version is coming soon.
 
 ## Pages
 
 - [Chauchera (Español)](https://chauchera.alvarovm.uk/): app de finanzas personales y del hogar para Mac
 - [Chauchera (English)](https://chauchera.alvarovm.uk/en/): personal and household finance on your Mac
+- [Chauchera (Italiano)](https://chauchera.alvarovm.uk/it/): finanze personali e di casa sul tuo Mac (the app is in English or Spanish)
 - [Chauchera en Ecuador](https://chauchera.alvarovm.uk/ecuador/): facturas del SRI, gastos personales y renta
 - [Privacidad / Privacy](https://chauchera.alvarovm.uk/privacidad.html): privacy policy in Spanish and English
 

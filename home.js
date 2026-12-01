@@ -165,7 +165,7 @@
     // one confirmation: the server's words move into the pill, which says them to screen readers too
     const msg = $("lista-msg");
     done.className = "joined"; done.setAttribute("role", "status");
-    done.textContent = msg.textContent || (document.documentElement.lang === "en" ? "Done. We'll email you the day it's out." : "Listo. Te escribimos el día que salga.");
+    done.textContent = msg.textContent || ({ en: "Done. We'll email you the day it's out.", it: "Fatto. Ti scriviamo il giorno in cui esce." }[document.documentElement.lang] ?? "Listo. Te escribimos el día que salga.");
     msg.textContent = "";
     $("lista-form").replaceWith(done); $("consent-row").hidden = true;
   };

@@ -63,6 +63,11 @@
   .pill { font: 600 .82rem/1 var(--sans); background: var(--copper); color: var(--copper-ink); border-radius: 999px; padding: 8px 14px; text-decoration: none; transition: transform .1s, background .2s; white-space: nowrap; }
   .pill:hover { background: var(--copper-2); } .pill:active { transform: scale(.96); }
   .bar-ctas { display: flex; gap: 8px; flex: none; }
+  /* language: three short codes, the current one filled */
+  .langs { display: flex; flex: none; gap: 2px; padding: 3px; border-radius: 999px; box-shadow: inset 0 0 0 1px var(--rule); font: 600 .72rem/1 var(--sans); letter-spacing: .04em; }
+  .langs a, .langs span { padding: 6px 8px; border-radius: 999px; color: var(--ink-2); text-decoration: none; transition: color .2s, background .2s; }
+  .langs a:hover { color: var(--ink); background: color-mix(in srgb, var(--ink) 6%, transparent); }
+  .langs [aria-current] { color: var(--ink); background: color-mix(in srgb, var(--ink) 10%, transparent); }
   .bar nav a, .bar .pill { position: relative; } .bar nav a::after, .bar .pill::after { content: ""; position: absolute; inset: -5px -2px; }
   .bar .pill { padding: 10px 16px; }
   .pill.ghost { background: transparent; color: var(--copper); box-shadow: inset 0 0 0 1px var(--copper-deep); } .pill.ghost:hover { background: var(--copper-deep); }
@@ -286,7 +291,7 @@
     /* phones: logo and both buttons on top, the whole menu on a second row you can swipe */
     html { scroll-padding-top: 104px; }
     .bar .wrap { flex-wrap: wrap; height: auto; column-gap: 12px; row-gap: 0; }
-    .brand { height: 52px; } .bar .bar-ctas { margin-left: auto; }
+    .brand { height: 52px; } .bar .langs { margin-left: auto; }
     .bar nav { order: 3; flex: 0 0 100%; margin: 0 0 0 -11px; padding: 0 0 8px; overflow-x: auto; scrollbar-width: none;
       -webkit-mask-image: linear-gradient(90deg, #000 88%, transparent); mask-image: linear-gradient(90deg, #000 88%, transparent); }
     .bar nav::-webkit-scrollbar { display: none; }
@@ -304,6 +309,7 @@
     .rail-nav { display: none; }
     .hl { height: 520px; }
   }
+  @media (max-width: 420px) { .bar .wrap { column-gap: 8px; } .langs a, .langs span { padding: 6px 6px; } }
   @media (max-width: 400px) { .bar .bar-ctas { gap: 6px; } .bar .pill { padding: 8px 11px; font-size: .78rem; } .brand { font-size: 1rem; } }
   @media (max-width: 360px) { .brand { font-size: 0; gap: 0; } .coin { width: 28px; height: 28px; } }
   @media (max-width: 620px) {

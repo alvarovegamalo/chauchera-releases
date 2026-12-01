@@ -1,0 +1,472 @@
+<!doctype html>
+<!-- Chauchera's home page in Italian (translated from ../en/index.html; the app itself is in English or Spanish).
+     Keep it in step with the English page. The calculator runs in the browser (chauchera.js). -->
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Chauchera · Le finanze personali e di casa sul tuo Mac</title>
+<link rel="canonical" href="https://chauchera.alvarovm.uk/it/">
+<link rel="alternate" hreflang="es" href="https://chauchera.alvarovm.uk/">
+<link rel="alternate" hreflang="en" href="https://chauchera.alvarovm.uk/en/">
+<link rel="alternate" hreflang="it" href="https://chauchera.alvarovm.uk/it/">
+<link rel="alternate" hreflang="x-default" href="https://chauchera.alvarovm.uk/en/">
+<meta name="description" content="Finanze personali e di casa per Mac: conti, carte, budget, obiettivi, un piano per uscire dai debiti, abbonamenti e una modalità di coppia. Abbonamento da $40 all'anno, senza le credenziali della banca. I tuoi dati restano sul tuo computer.">
+<meta property="og:title" content="Chauchera · I tuoi soldi in ordine. Anche quelli di casa.">
+<meta property="og:description" content="Conti, budget, obiettivi e debiti sul tuo Mac. Da $40 all'anno, senza le credenziali della banca.">
+<meta property="og:image" content="https://chauchera.alvarovm.uk/img/og-en.jpg?v=2">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://chauchera.alvarovm.uk/it/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Chauchera">
+<meta property="og:locale" content="it_IT">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:locale:alternate" content="es_EC">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "SoftwareApplication",
+ "name": "Chauchera",
+ "url": "https://chauchera.alvarovm.uk/it/",
+ "description": "App di finanze personali e di casa per Mac: conti, carte, budget, obiettivi, un piano per uscire dai debiti, abbonamenti e una modalità di coppia. Abbonamento annuale: Base $40, Premium $60. I tuoi dati restano sul tuo computer. L'app è in inglese o in spagnolo.",
+ "applicationCategory": "FinanceApplication",
+ "operatingSystem": "macOS 13 o successivo (Apple Silicon e Intel)",
+ "inLanguage": ["en", "es"],
+ "image": "https://chauchera.alvarovm.uk/img/icon-192.png",
+ "screenshot": "https://chauchera.alvarovm.uk/img/app/en/inicio-1200.jpg",
+ "downloadUrl": "https://github.com/alvarovegamalo/chauchera-releases/releases/latest/download/Chauchera-para-Mac.dmg",
+ "featureList": [
+  "Conti bancari, carte e contanti in un solo posto, in qualsiasi valuta",
+  "Budget per categoria, e quanto puoi spendere fino al prossimo stipendio",
+  "Il mio piano: i tuoi 3 obiettivi di soldi dell'anno, con passi semplici",
+  "Obiettivo di patrimonio: reddito × età ÷ 10, confrontato con quello che hai",
+  "Uscire dai debiti: un semaforo, metodo valanga o palla di neve, e un file Word da scaricare",
+  "Simulatore E se…?: un acquisto, un prestito o un aumento, e i tuoi prossimi 12 mesi",
+  "Carte di credito: data di chiusura, pagamento totale e minimo, rate e un promemoria",
+  "Abbonamenti e piccole spese quotidiane, con un avviso quando un prezzo sale",
+  "Obiettivi di risparmio con una cifra mensile e un avviso se resti indietro",
+  "Assistente: idee dalle tue spese per raggiungere un obiettivo, quanto costa pagare solo il minimo della carta, un check-up e lezioni in parole semplici",
+  "Modalità di coppia: il tuo, quello del partner e il comune, e chi deve a chi",
+  "Categorie suggerite che imparano dalle tue correzioni, senza inviare nulla online",
+  "Scansione degli scontrini: totale, data e negozio letti sul tuo computer",
+  "Importa dalla tua banca (OFX, QFX, QIF, CSV, Excel) o da un'altra app di finanze",
+  "Prova gratuita di 7 giorni"
+ ],
+ "offers": [
+  {"@type": "Offer", "name": "Base", "price": "40", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://chauchera.alvarovm.uk/it/#prezzi", "description": "Abbonamento annuale, un Mac e un iPhone"},
+  {"@type": "Offer", "name": "Base mensile", "price": "4", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://chauchera.alvarovm.uk/it/#prezzi", "description": "Abbonamento mensile con PayPal, un Mac e un iPhone"},
+  {"@type": "Offer", "name": "Premium", "price": "60", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://chauchera.alvarovm.uk/it/#prezzi", "description": "Abbonamento annuale, un Mac e un iPhone: Base più la pianificazione e le tasse dell'Ecuador"},
+  {"@type": "Offer", "name": "Premium mensile", "price": "6", "priceCurrency": "USD", "availability": "https://schema.org/InStock", "url": "https://chauchera.alvarovm.uk/it/#prezzi", "description": "Abbonamento mensile con PayPal, un Mac e un iPhone: Base più la pianificazione e le tasse dell'Ecuador"}
+ ],
+ "publisher": {"@type": "Organization", "name": "AVM Labs", "url": "https://avmlabs.alvarovm.uk/"}
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {"@type": "Question", "name": "L'app è in italiano?", "acceptedAnswer": {"@type": "Answer", "text": "Non ancora: Chauchera è in inglese o in spagnolo, a tua scelta. Questa pagina è in italiano per spiegarti cosa fa. I numeri, le valute e le date funzionano come ti aspetti."}},
+  {"@type": "Question", "name": "Funziona fuori dall'Ecuador?", "acceptedAnswer": {"@type": "Answer", "text": "Sì. Chauchera è un'app di finanze personali per chiunque: conti in qualsiasi valuta (euro, dollari, pesos…) e qualsiasi banca che ti dia un file dei movimenti. Le funzioni fiscali per l'Ecuador sono un extra."}},
+  {"@type": "Question", "name": "Cosa vuol dire \"Chauchera\"?", "acceptedAnswer": {"@type": "Answer", "text": "In Ecuador e in gran parte delle Ande, la chauchera è il borsellino per gli spiccioli, le \"chauchas\". Da qui il nome, e la moneta di rame nel logo."}},
+  {"@type": "Question", "name": "Si collega alla mia banca?", "acceptedAnswer": {"@type": "Answer", "text": "No, e non ti chiederà mai le credenziali della banca. Importi i movimenti con i file che ti dà la tua banca (OFX, QFX, QIF, CSV o Excel), li porti da un'altra app di finanze, oppure li scrivi a mano."}},
+  {"@type": "Question", "name": "Come pago?", "acceptedAnswer": {"@type": "Answer", "text": "Con PayPal o con una carta di debito o di credito (tramite PayPal): tocchi Compra, paghi, e la tua chiave appare subito. In Chauchera: Ho una chiave, la incolli, fatto (serve internet solo quella volta). È un abbonamento per un Mac e un iPhone: Base $40 all'anno o $4 al mese, Premium $60 all'anno o $6 al mese (pagando l'anno risparmi due mesi; il mensile è solo con PayPal); se cambi computer, scrivici e lo spostiamo. La pagina di pagamento è in spagnolo."}},
+  {"@type": "Question", "name": "Chauchera mi aiuta a risparmiare?", "acceptedAnswer": {"@type": "Answer", "text": "Sì. All'assistente dici per cosa vuoi risparmiare, per esempio $5.000 per un viaggio, e ti dice quanto mettere da parte ogni mese e dove trovarlo nelle tue spese: le piccole spese quotidiane, un po' meno ristoranti o consegne a domicilio, gli abbonamenti da rivedere. Ti mostra quanto costa pagare solo il minimo della carta e quanto risparmi pagando di più, e ti fa un check-up: fondo di emergenza, quanto risparmi di quello che guadagni e i tuoi debiti. È incluso in Base, $40 all'anno."}},
+  {"@type": "Question", "name": "Quale piano scelgo?", "acceptedAnswer": {"@type": "Answer", "text": "Se vuoi mettere in ordine conti, budget, carte e debiti, Base basta. Scegli Premium se vuoi pianificare: Il mio piano, il patrimonio, il simulatore E se…? o la modalità di coppia, oppure se vivi in Ecuador e dichiari le spese personali o l'imposta sul reddito al SRI. La prova di 7 giorni include tutto, quindi puoi decidere dopo."}},
+  {"@type": "Question", "name": "E se non fa per me?", "acceptedAnswer": {"@type": "Answer", "text": "Hai 30 giorni dal pagamento per chiedere il rimborso, senza domande. Scrivici su WhatsApp o a avmlabs.dev.ec@gmail.com."}},
+  {"@type": "Question", "name": "Come funziona il rinnovo, e se non rinnovo?", "acceptedAnswer": {"@type": "Answer", "text": "Il mensile (PayPal) si rinnova da solo e puoi disdirlo quando vuoi. L'annuale si rinnova comprandolo di nuovo: ti scriviamo prima che scada. Se non rinnovi, non si cancella nulla: i tuoi conti restano sul tuo Mac e puoi vederli ed esportarli quando vuoi; per continuare ad aggiungere movimenti, rinnovi."}},
+  {"@type": "Question", "name": "Che computer mi serve?", "acceptedAnswer": {"@type": "Answer", "text": "Un Mac con macOS 13 (Ventura) o successivo, Apple Silicon o Intel. Chauchera per iPhone arriva presto, poi Windows."}},
+  {"@type": "Question", "name": "Domande o un problema?", "acceptedAnswer": {"@type": "Answer", "text": "Scrivici su WhatsApp al +593 99 996 2080 o a avmlabs.dev.ec@gmail.com. Risponde la persona che fa Chauchera."}}
+ ]
+}
+</script>
+<meta name="theme-color" content="#f4ede2">
+<link rel="icon" href="../img/icon-192.png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preload" href="../fonts/InterTight.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../home.css?v=13">
+</head>
+<body class="lista">
+<script>
+  // Same CONFIG as ../en/index.html: keep them in step
+  const CONFIG = {
+    nextShipped: true,
+    mode: "sale",
+    price: "40",
+    regularPrice: "40",
+    launchEnds: "2026-12-21T05:00:00Z",
+    payBase: "https://chauchera.alvarovm.uk/pagar",
+    buyUrl: "https://chauchera.alvarovm.uk/pagar/chauchera",
+    download: "https://github.com/alvarovegamalo/chauchera-releases/releases/latest/download/Chauchera-para-Mac.dmg",
+    email: "avmlabs.dev.ec@gmail.com",
+    name: "Alvaro Vega Malo",
+  };
+  document.body.className = CONFIG.mode === "sale" ? "sale" : "lista";
+</script>
+
+<header class="bar" id="bar"><div class="wrap">
+  <a class="brand" href="#"><span class="coin" aria-hidden="true"></span>Chauchera</a>
+  <nav aria-label="Sezioni"><a href="#funzioni">Funzioni</a><a href="#prezzi">Prezzi</a><a href="#faq">Domande</a></nav>
+  <div class="langs" role="group" aria-label="Lingua"><a href="../" hreflang="es" lang="es" title="Español" aria-label="Español">ES</a><a href="../en/" hreflang="en" lang="en" title="English" aria-label="English">EN</a><span aria-current="true" lang="it" title="Italiano">IT</span></div>
+  <span class="bar-ctas"><a class="pill" data-href="download" data-sale>Provalo gratis</a></span>
+</div></header>
+
+<main>
+<section class="hero center" id="top"><div class="wrap">
+  <h1 class="rise" style="--d:1">I tuoi soldi in ordine.<br><em>Anche quelli di casa.</em></h1>
+  <p class="lede rise" style="--d:2">Conti, carte, budget, obiettivi e debiti in un solo posto, sul tuo Mac. Sai quanto puoi spendere oggi e come arrivare dove vuoi. Da $40 all'anno, e nessuno riceve mai le credenziali della tua banca.</p>
+
+  <div class="rise" style="--d:3" data-sale>
+    <div class="ctas"><a class="btn" data-href="download">Scarica · gratis per 7 giorni</a><a class="btn ghost" href="#prezzi">Vedi i piani</a></div>
+    <p class="small" style="margin:16px 0 0">Prova di 7 giorni, senza carta · App in inglese o spagnolo, nella tua valuta · macOS 13 o successivo, Apple Silicon e Intel</p>
+  </div>
+
+  <figure class="mac rise" style="--d:4" id="hero-mac">
+    <div class="screen"><div class="glassy"><img class="on" src="../img/app/en/inicio.jpg" srcset="../img/app/en/inicio-1200.jpg 1200w, ../img/app/en/inicio.jpg 2400w" sizes="(max-width: 1100px) 92vw, 1000px"
+      alt="Chauchera su un Mac in modalità scura: la schermata Home con patrimonio, contanti e banche, quello che devi e il mese, con dati di esempio" width="2400" height="1500" fetchpriority="high"><video class="demo" muted loop playsinline preload="none" aria-label="Video di Chauchera in uso: Home, Can I afford it?, una spesa veloce, il budget, il calendario dei pagamenti e i report, con dati di esempio" data-src="../img/app/video/demo-en"></video></div></div>
+    <div class="base"></div>
+    <button class="demo-toggle" type="button" hidden aria-pressed="false" data-play="Riproduci il video" data-pause="Metti in pausa il video">Metti in pausa il video</button>
+  </figure>
+  <div class="floor" aria-hidden="true"></div>
+</div></section>
+
+<section id="funzioni" class="tight">
+  <div class="wrap rail-head">
+  <h2 class="reveal">Tutti i tuoi soldi, a colpo d'occhio.</h2>
+    <div class="rail-nav">
+      <button type="button" data-dir="-1" aria-label="Precedente"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M10 3L5 8l5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <button type="button" data-dir="1" aria-label="Successivo"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M6 3l5 5-5 5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+    </div>
+  </div>
+  <div class="rail" id="rail" tabindex="0" aria-label="L'essenziale di Chauchera; usa le frecce per scorrere">
+    <article class="hl copper"><div class="txt"><span class="m">Posso permettermelo?</span><h3>Quanto puoi spendere fino al prossimo stipendio, con ogni bolletta già pagata.</h3></div>
+      <div class="big">$336,00</div></article>
+    <article class="hl"><div class="txt"><span class="m">Conti</span><h3>Banche, carte e contanti, in un solo posto.</h3></div>
+      <div class="pic"><img src="../img/app/en/c-transacciones.jpg" width="1600" height="759" alt="L'elenco dei movimenti di un conto" loading="lazy"></div></article>
+    <article class="hl"><div class="txt"><span class="m">Budget</span><h3>Per categoria, mese per mese o per tutto l'anno.</h3></div>
+      <div class="pic"><img src="../img/app/en/c-presupuesto.jpg" width="1356" height="1060" alt="Budget mensile per categoria" loading="lazy"></div></article>
+    <article class="hl"><div class="txt"><span class="m">Pagamenti programmati</span><h3>Un calendario con il tuo saldo di ogni giorno.</h3></div>
+      <div class="pic"><img src="../img/app/en/c-calendario.jpg" width="1336" height="910" alt="Calendario dei pagamenti con il saldo di ogni giorno" loading="lazy"></div></article>
+    <article class="hl"><div class="txt"><span class="m">Carte</span><h3>Ogni acquisto a rate, con le sue rate sotto controllo.</h3></div>
+      <div class="pic"><img src="../img/app/en/c-diferidos.jpg" width="1476" height="790" alt="Acquisti a rate sulla carta con i relativi pagamenti" loading="lazy"></div></article>
+    <article class="hl"><div class="txt"><span class="m">Report</span><h3>Dove vanno i tuoi soldi, a colpo d'occhio.</h3></div>
+      <div class="pic"><img src="../img/app/en/c-informes.jpg" width="1600" height="506" alt="Report delle spese per categoria" loading="lazy"></div></article>
+  </div>
+  <div class="dots" id="dots"></div>
+</section>
+
+<section id="everyday" class="tight"><div class="wrap">
+  <h2 class="center reveal">Sai dove <em>vanno i tuoi soldi</em>.</h2>
+  <p class="lede center reveal" style="--d:1">Tutto quello che ti aspetti da una buona app di finanze personali, senza pubblicità e senza nessuno che guarda i tuoi conti.</p>
+  <div class="bento">
+    <div class="tile s2 copper reveal"><span class="m">Piccole spese</span><h3>Le piccole cose che si sommano.</h3><p>Caffè, consegne a domicilio e piccoli acquisti, sommati nel mese così li vedi tutti insieme.</p></div>
+    <div class="tile s2 reveal" style="--d:1"><span class="m">Abbonamenti</span><h3>Trovati da soli.</h3><p>Chauchera trova quello che paghi ogni mese e ti avvisa quando un abbonamento <b>aumenta di prezzo</b>.</p></div>
+    <div class="tile s2 reveal" style="--d:2"><span class="m">Categorie che imparano</span><h3>Ogni correzione conta.</h3><p>Ti suggerisce la categoria di ogni spesa e impara da quelle che cambi. Tutto gira sul tuo Mac: niente viene inviato online.</p></div>
+    <div class="tile s3 reveal"><span class="m">Carte di credito</span><h3>Pagamento totale, minimo, e quando scade.</h3><p>Con la data di chiusura dell'estratto conto, il credito disponibile, gli acquisti a rate e un promemoria prima della scadenza.</p></div>
+    <div class="tile s3 reveal" style="--d:1"><span class="m">Scontrini</span><h3>Scansiona uno scontrino e si compila da solo.</h3><p>Totale, data e negozio vengono letti dalla foto, sul tuo computer.</p></div>
+    <div class="tile s2 reveal"><span class="m">Budget</span><h3>Quanti ne servono.</h3><p>Vista mensile o annuale, avanzi che passano al mese dopo, e <b>Riempi dalla cronologia</b>.</p></div>
+    <div class="tile s2 reveal" style="--d:1"><span class="m">Importa di tutto</span><h3>Porta dentro i movimenti della tua banca.</h3><p>Oppure sposta tutto in una volta da Quicken o da un'altra app di finanze che esporta in QIF.</p>
+      <div class="chips"><span>OFX</span><span>QFX</span><span>QIF</span><span>CSV</span><span>Excel</span><span>Quicken</span></div></div>
+    <div class="tile s2 reveal" style="--d:2"><span class="m">Avvisi</span><h3>Non ti sfugge niente.</h3><p>Promemoria delle bollette, saldi bassi, spese grandi e budget superati.</p></div>
+  </div>
+</div></section>
+
+<!-- ── assistant ── -->
+<section id="assistant" class="tight"><div class="wrap">
+  <h2 class="center reveal">Un assistente che ti aiuta <em>a risparmiare davvero</em>.</h2>
+  <p class="lede center reveal" style="--d:1">Dici per cosa stai risparmiando e Chauchera trova i soldi nelle tue stesse spese. Ti insegna anche a usare bene la carta di credito e ti fa un check-up su come stai andando. Tutto calcolato sul tuo Mac, con i tuoi numeri.</p>
+  <div class="phone-grid">
+    <figure class="split reveal" aria-label="Esempio: un obiettivo di $5.000 per un viaggio e da dove vengono i soldi">
+      <div class="split-head"><b>Viaggio alle Galápagos · $5.000</b><span>in 24 mesi</span></div>
+      <table>
+        <thead><tr><th scope="col">Idea</th><th scope="col">Perché</th><th scope="col" class="r">Al mese</th></tr></thead>
+        <tbody>
+          <tr><td>Niente caffè fuori questo mese</td><td>18 caffè il mese scorso: $77,40</td><td class="r">+$75</td></tr>
+          <tr><td>Ristoranti</td><td>$240 al mese, un quarto in meno</td><td class="r">+$60</td></tr>
+          <tr><td>Consegne a domicilio</td><td>$180 al mese, un quarto in meno</td><td class="r">+$45</td></tr>
+          <tr><td>Palestra</td><td>Un abbonamento da rivedere</td><td class="r">+$30</td></tr>
+        </tbody>
+      </table>
+      <figcaption class="owe">Ti servono $208,34 al mese. <b>Queste quattro idee fanno $210: ci arrivi in tempo.</b></figcaption>
+    </figure>
+    <div class="reveal" style="--d:1">
+      <h3>Digli quanto vuoi risparmiare. Ti dice dove trovarlo.</h3>
+      <ul class="ways">
+        <li><b>Un obiettivo con una data</b><span>Il viaggio, l'auto, l'anticipo per una casa o il fondo di emergenza: quanto mettere da parte ogni mese per arrivarci.</span></li>
+        <li><b>Idee dalle tue spese</b><span>Le piccole spese del mese scorso, un po' meno ristoranti, consegne o shopping, e gli abbonamenti da rivedere. Prima le più grandi.</span></li>
+        <li><b>Ti dice se basta</b><span>E se non basta, quanto ti manca e quanti mesi ci vorrebbero con quelle idee da sole.</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="phone-grid flip">
+    <figure class="split keep reveal" aria-label="Esempio: quanto costa pagare solo il minimo della carta">
+      <div class="split-head"><b>Carta · $1.000 di debito</b><span>24% all'anno</span></div>
+      <table>
+        <thead><tr><th scope="col">Se paghi</th><th scope="col">Estinto in</th><th scope="col" class="r">Interessi</th></tr></thead>
+        <tbody>
+          <tr><td>Solo il minimo, $50</td><td>26 mesi</td><td class="r">$289,88</td></tr>
+          <tr><td>Il doppio, $100</td><td>12 mesi</td><td class="r">$127,04</td></tr>
+          <tr><td>Il saldo intero, puntuale</td><td>questo mese</td><td class="r">$0</td></tr>
+        </tbody>
+      </table>
+      <figcaption class="owe">Pagando il doppio del minimo <b>risparmi $162,84 e 14 mesi</b>, se smetti di usare la carta.</figcaption>
+    </figure>
+    <div class="reveal" style="--d:1">
+      <h3>Pagare il minimo non conviene. Ti mostra quanto costa.</h3>
+      <ul class="ways">
+        <li><b>Saldo intero o minimo</b><span>Quanto pagare ed entro quando per non pagare interessi, dalla data di chiusura di ogni carta.</span></li>
+        <li><b>Quanto costa il minimo</b><span>In mesi e in soldi, al tasso della tua carta, e quanto risparmi pagando di più.</span></li>
+        <li><b>Quanto del tuo limite usi</b><span>Sopra il 30% te lo dice: protegge la tua storia creditizia e ti lascia margine per un'emergenza.</span></li>
+      </ul>
+    </div>
+  </div>
+  <div class="bento">
+    <div class="tile s2 reveal"><span class="m">Check-up</span><h3>Come stai andando, a colpo d'occhio.</h3><p>Quanti mesi copre il tuo fondo di emergenza, quanto risparmi di quello che guadagni, il semaforo dei debiti, i budget superati e quanto ti costano gli abbonamenti in un anno.</p></div>
+    <div class="tile s2 reveal" style="--d:1"><span class="m">Impara</span><h3>Quello che nessuno ti ha insegnato sulle carte di credito.</h3><p>Data di chiusura e di scadenza, rate, anticipi di contante, la tua storia creditizia, paga prima te stesso, la regola delle 24 ore e altro, in parole semplici.</p></div>
+    <div class="tile s2 copper reveal" style="--d:2"><span class="m">Si ripaga da sola</span><h3>Base costa $40 all'anno.</h3><p>Solo i caffè dell'esempio sono $900 all'anno per il tuo viaggio, e pagare il doppio del minimo fa risparmiare $162,84. Segui anche una sola idea e Chauchera si ripaga.</p><span class="num c">$900<small>/anno</small></span></div>
+  </div>
+</div></section>
+
+<section id="plan" class="tight"><div class="wrap">
+  <h2 class="center reveal">Dal sapere quanto spendi <em>al sapere dove stai andando</em>.</h2>
+  <p class="lede center reveal" style="--d:1">Chauchera guarda i tuoi numeri e ti propone un piano. Decidi tu.</p>
+  <div class="bento">
+    <div class="tile s4 copper reveal"><span class="m">Il mio piano</span><h3>I tuoi 3 obiettivi di soldi dell'anno, con passi semplici.</h3><p>Prima la tua tranquillità, poi qualcosa che ti renda davvero felice. Ogni obiettivo ha il suo perché e passi che chiunque può seguire, e lo riscrivi con parole tue.</p></div>
+    <div class="tile s2 reveal" style="--d:1"><span class="m">Patrimonio</span><h3>Quanto dovresti avere alla tua età?</h3><p>Il tuo reddito annuo per la tua età, diviso 10, confrontato con quello che hai davvero oggi.</p><span class="num c">× età ÷ 10</span></div>
+    <div class="tile s3 reveal"><span class="m">Esci dai debiti</span><h3>Un semaforo e una via d'uscita.</h3><p>Tutti i tuoi debiti in una lista, un semaforo che mostra quanto del tuo reddito se ne va per loro, e l'ordine in cui pagarli: prima il tasso più alto o prima il debito più piccolo. Scaricalo come file Word da modificare.</p>
+      <div class="chips"><span>Semaforo</span><span>Valanga</span><span>Palla di neve</span><span>Word</span></div></div>
+    <div class="tile s3 reveal" style="--d:1"><span class="m">E se…?</span><h3>Provalo prima di decidere.</h3><p>Un acquisto pagato subito o a rate, un prestito o un aumento: guarda i tuoi prossimi 12 mesi. E prima di comprare, chiedi <b>posso permettermelo?</b></p></div>
+    <div class="tile s3 reveal"><span class="m">Obiettivi di risparmio</span><h3>Per il viaggio, l'auto o il fondo di emergenza.</h3><p>Con quanto mettere da parte ogni mese e un avviso se resti indietro.</p></div>
+    <div class="tile s3 reveal" style="--d:1"><span class="m">In arrivo</span><h3>Prestiti, investimenti e pensione.</h3><p><b>Prestiti</b> con il piano di ammortamento e gli scenari per estinguerli prima. <b>Investimenti</b> con il tuo portafoglio. E un <b>pianificatore per la pensione</b>.</p></div>
+  </div>
+</div></section>
+
+<section id="casa" class="tight"><div class="wrap">
+  <h2 class="center reveal">I soldi di casa, <em>senza conti in sospeso</em>.</h2>
+  <p class="lede center reveal" style="--d:1">Ogni conto e ogni spesa può essere tuo, del tuo partner o in comune. Chauchera ti dice chi deve a chi.</p>
+  <div class="phone-grid">
+    <figure class="split reveal" aria-label="Esempio: il mese di Ana e Luis in Chauchera">
+      <div class="split-head"><b>Ana e Luis</b><span>Novembre</span></div>
+      <table>
+        <thead><tr><th scope="col">Spesa</th><th scope="col">Pagata da</th><th scope="col">Di chi</th><th scope="col" class="r">Importo</th></tr></thead>
+        <tbody>
+          <tr><td>Affitto</td><td>Luis</td><td><span class="who both">In comune</span></td><td class="r">$650,00</td></tr>
+          <tr><td>Spesa</td><td>Ana</td><td><span class="who both">In comune</span></td><td class="r">$186,40</td></tr>
+          <tr><td>Internet</td><td>Ana</td><td><span class="who both">In comune</span></td><td class="r">$35,00</td></tr>
+          <tr><td>Palestra</td><td>Luis</td><td><span class="who">Luis</span></td><td class="r">$35,00</td></tr>
+          <tr><td>Cena con amici</td><td>Ana</td><td><span class="who">Ana</span></td><td class="r">$42,00</td></tr>
+        </tbody>
+      </table>
+      <figcaption class="owe">Metà e metà: <b>Ana deve a Luis $214,30</b></figcaption>
+    </figure>
+    <div class="reveal" style="--d:1">
+      <h3>Ognuno con il suo, e le spese di casa in comune.</h3>
+      <ul class="ways">
+        <li><b>Tuo e del tuo partner</b><span>Ogni conto e ogni spesa ha un proprietario. Il personale resta personale.</span></li>
+        <li><b>In comune</b><span>Affitto, spesa, bollette: divisi come vi siete accordati, metà e metà o in qualsiasi proporzione.</span></li>
+        <li><b>Chi deve a chi</b><span>Chauchera somma quello che ha pagato ciascuno e vi dice cosa resta da saldare. Niente calcolatrice, niente discussioni.</span></li>
+      </ul>
+    </div>
+  </div>
+  <p class="small center" style="margin-top:22px">Tenete un unico registro condiviso sul Mac di casa.</p>
+</div></section>
+
+<section class="privacy center" id="privacy"><div class="wrap">
+  <h2 class="reveal">I tuoi conti restano<br><em>sul tuo Mac</em>.</h2>
+  <p class="lede reveal" style="--d:1">Chauchera non ha un cloud dove tenere i tuoi dati. Sono sul tuo computer, e da nessun'altra parte.</p>
+  <div class="three">
+    <div class="reveal"><h3>Niente credenziali della banca</h3><p>Non te le chiede mai e non si collega mai alla tua banca. Importi i file che ti dà la banca, o annoti le tue spese.</p></div>
+    <div class="reveal" style="--d:1"><h3>Backup automatici</h3><p>Una copia completa ogni giorno all'apertura, ogni poche ore se qualcosa è cambiato, dopo le importazioni e alla chiusura. E, se vuoi, una seconda su iCloud Drive o su un disco esterno.</p></div>
+    <div class="reveal" style="--d:2"><h3>Firmata da Apple</h3><p>Chauchera per Mac è firmata e autenticata da Apple. E quello che scrivi è tuo: esportalo in CSV quando vuoi.</p></div>
+    <div class="reveal" style="--d:3"><h3>Nessun tracciamento</h3><p>Niente pubblicità, niente analytics, niente cookie di tracciamento, né nell'app né su questa pagina. <a href="../privacidad.html">Informativa sulla privacy</a> (in spagnolo e inglese).</p></div>
+  </div>
+</div></section>
+
+<section id="iphone" class="tight"><div class="wrap">
+  <h2 class="center reveal">E presto, <em>sul tuo iPhone</em>.</h2>
+  <p class="lede center reveal" style="--d:1">Chauchera per iPhone è tutta l'app in tasca: annoti una spesa in pochi secondi, scansioni lo scontrino e vedi quanto ti resta per il mese, ovunque tu sia.</p>
+  <div class="phone-grid">
+    <figure class="iphone reveal" aria-label="Come sarà Chauchera su iPhone: la schermata Home, con Annota una spesa, le spese del mese, i prossimi pagamenti e gli ultimi movimenti">
+      <div class="ip-screen" aria-hidden="true">
+        <div class="ip-status"><span>9:41</span><span class="ip-island"></span><span class="ip-icons"><i></i><i></i><i></i></span></div>
+        <div class="ip-title"><span class="coin"></span>Chauchera</div>
+        <div class="ip-add">Note an expense</div>
+        <div class="ip-scan"><svg viewBox="0 0 20 20"><path d="M3 7V4.5A1.5 1.5 0 0 1 4.5 3H7M13 3h2.5A1.5 1.5 0 0 1 17 4.5V7M17 13v2.5a1.5 1.5 0 0 1-1.5 1.5H13M7 17H4.5A1.5 1.5 0 0 1 3 15.5V13M7 8h6M7 11h6M7 14h3"/></svg>Scan a receipt</div>
+        <div class="ip-card">
+          <div class="ip-row"><b>Spent this month</b><b>$1,284.60</b></div>
+          <div class="ip-donut"><span class="ring"></span><ul>
+            <li><i style="--c:#3f8a62"></i>Food<em>38%</em></li><li><i style="--c:#e08a5a"></i>Home<em>24%</em></li>
+            <li><i style="--c:#5b7fc7"></i>Transport<em>16%</em></li><li><i style="--c:#b46aa8"></i>Health<em>12%</em></li><li><i style="--c:#9a948c"></i>Other<em>10%</em></li></ul></div>
+        </div>
+        <p class="ip-h">Upcoming payments</p>
+        <div class="ip-card ip-list">
+          <div class="ip-row"><span>Internet<small>Dec 3</small></span><span>$35.00</span></div>
+          <div class="ip-row"><span>Visa card<small>Dec 8 · statement balance</small></span><span>$412.80</span></div>
+        </div>
+        <p class="ip-h">Latest transactions</p>
+        <div class="ip-card ip-list">
+          <div class="ip-row"><span>Groceries<small>Food</small></span><span class="neg">−$45.50</span></div>
+          <div class="ip-row"><span>Pharmacy<small>Health</small></span><span class="neg">−$4.50</span></div>
+          <div class="ip-row"><span>Salary<small>Income</small></span><span class="pos">+$1,500.00</span></div>
+        </div>
+        <div class="ip-tabs"><span class="on">Home</span><span>Accounts</span><span>Budget</span><span>More</span></div>
+      </div>
+    </figure>
+    <div class="reveal" style="--d:1">
+      <p class="soon-badge">Presto sull'App Store</p>
+      <ul class="ways">
+        <li><b>Annotala in pochi secondi</b><span>L'importo, il conto, fatto: la categoria te la suggerisce Chauchera.</span></li>
+        <li><b>Scansiona lo scontrino</b><span>La fotocamera legge il totale, la data e il negozio, direttamente sul tuo iPhone.</span></li>
+        <li><b>Il tuo mese a colpo d'occhio</b><span>Il budget, gli obiettivi di risparmio e i prossimi pagamenti.</span></li>
+        <li><b>I tuoi dati sul tuo iPhone</b><span>Nessun account cloud e nessuna credenziale della banca, come sul Mac.</span></li>
+      </ul>
+      <form class="join" id="lista-form" data-para="iphone" novalidate aria-label="Avvisami quando Chauchera arriva su iPhone">
+        <label for="lista-email" class="sr">La tua email</label>
+        <input id="lista-email" type="email" name="email" autocomplete="email" placeholder="tu@email.com" required maxlength="254">
+        <button class="btn" type="submit" id="lista-btn">Avvisami</button>
+      </form>
+      <label class="consent" id="consent-row"><input type="checkbox" id="lista-consent" form="lista-form"> Accetto di ricevere un'email quando arriva su iPhone.</label>
+      <input type="text" name="website" id="lista-website" form="lista-form" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp">
+      <p id="lista-msg" class="msg" role="status" aria-live="polite"></p>
+    </div>
+  </div>
+</div></section>
+
+<section id="mac" class="tight"><div class="wrap">
+  <h2 class="center reveal">Sul tuo Mac <em>si sente a casa</em>.</h2>
+  <p class="lede center reveal" style="--d:1">Scorciatoie da tastiera, menu, notifiche e backup, come ti aspetti da un'app per Mac.</p>
+  <div class="keys">
+    <div class="key reveal"><span class="cap"><kbd>⌘</kbd><kbd>N</kbd></span><span class="t"><b>Nuovo movimento</b>in qualsiasi conto.</span></div>
+    <div class="key reveal" style="--d:1"><span class="cap"><kbd>⌘</kbd><kbd>I</kbd></span><span class="t"><b>Importa</b>il file della tua banca.</span></div>
+    <div class="key reveal" style="--d:2"><span class="cap"><kbd>⌘</kbd><kbd>R</kbd></span><span class="t"><b>Riconcilia</b>con l'estratto conto.</span></div>
+    <div class="key reveal"><span class="cap"><kbd>⌘</kbd><kbd>F</kbd></span><span class="t"><b>Trova</b>qualsiasi movimento.</span></div>
+    <div class="key reveal" style="--d:1"><span class="cap"><kbd>⌘</kbd><kbd>Z</kbd></span><span class="t"><b>Annulla</b>l'ultima modifica, ovunque. Il cestino tiene 60 giorni.</span></div>
+    <div class="key reveal" style="--d:2"><span class="cap"><kbd>⇧</kbd><kbd>⌘</kbd><kbd>B</kbd></span><span class="t"><b>Backup adesso</b>, anche se lo fa da sola.</span></div>
+  </div>
+  <div class="bento" style="margin-top:18px">
+    <div class="tile s2 reveal"><span class="m">La tua lingua, la tua valuta</span><p>L'app è in inglese o in spagnolo. Ogni conto nella sua valuta, con il tasso di cambio, e tutto sommato nella tua.</p></div>
+    <div class="tile s2 reveal" style="--d:1"><span class="m">Mettere in ordine è veloce</span><p>I nuovi movimenti della banca hanno un pallino blu finché non li controlli. Cambia la categoria di tante righe insieme, e le <b>regole</b> lo fanno per te la volta dopo.</p></div>
+    <div class="tile s2 reveal" style="--d:2"><span class="m">Precisa</span><p>Gli importi sono salvati come decimali, mai arrotondati, e ogni movimento torna a zero.</p></div>
+  </div>
+</div></section>
+
+
+<section id="compare" class="tight"><div class="wrap">
+  <h2 class="center reveal">Lo stesso, a <em>meno della metà</em>.</h2>
+  <p class="lede center reveal" style="--d:1">Le app di budget più famose sono buone, ma costano più del doppio ogni anno e tengono i tuoi conti sui loro server.</p>
+  <div class="compare reveal" style="--d:2">
+    <table>
+      <thead><tr><th scope="col"><span class="sr">Cosa confronti</span></th><th scope="col" class="us">Chauchera</th><th scope="col">YNAB, Monarch o Copilot</th></tr></thead>
+      <tbody>
+        <tr><th scope="row">Prezzo</th><td class="us"><b>$40</b> o <b>$60</b> all'anno</td><td>Da $95 a $109 all'anno</td></tr>
+        <tr><th scope="row">In 3 anni</th><td class="us">Da <b>$120</b></td><td>Da $285 a $327</td></tr>
+        <tr><th scope="row">Dove stanno i tuoi conti</th><td class="us">Sul tuo Mac</td><td>Sui loro server</td></tr>
+        <tr><th scope="row">Le credenziali della banca</th><td class="us">Mai richieste</td><td>Usate per collegare la banca</td></tr>
+        <tr><th scope="row">Lingue dell'app</th><td class="us">Inglese e spagnolo</td><td>Inglese</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="small center" style="margin-top:16px">Prezzi annuali pubblicati da ogni app a novembre 2026. YNAB, Monarch e Copilot sono marchi dei rispettivi proprietari.</p>
+  <p class="small center" style="margin-top:8px">Cambi app? <a href="../en/switch/ynab.html" hreflang="en" lang="en">From YNAB</a> · <a href="../en/switch/monarch.html" hreflang="en" lang="en">From Monarch or Copilot</a> (in inglese)</p>
+</div></section>
+
+<section id="prezzi"><div class="wrap">
+  <h2 class="center reveal">Provala gratis. <em>Poi scegli il tuo piano.</em></h2>
+  <p class="lede center reveal" style="--d:1">Usala tutta per 7 giorni, senza carta, e guardati intorno prima con dati di esempio. Se fa per te, scegli Base o Premium e paga al mese o all'anno, con 30 giorni per chiedere il rimborso.</p>
+  <ol class="start reveal" style="--d:1" aria-label="Come inizi">
+    <li><b>Scaricala e aprila.</b><span>Se vuoi, prima guardati intorno con i dati di esempio.</span></li>
+    <li><b>Aggiungi i tuoi conti.</b><span>Con il saldo di oggi, o importa il file della tua banca.</span></li>
+    <li><b>Guarda cosa puoi permetterti.</b><span>Quanto puoi spendere fino alla prossima entrata, con ogni bolletta già pagata.</span></li>
+  </ol>
+  <div class="offer plans">
+    <div class="tile reveal"><span class="m">Prova gratuita</span>
+      <span class="price">$0</span><p>7 giorni · tutto Premium</p>
+      <ul class="ticks"><li>Con dati di esempio per guardarti intorno</li><li>Niente carta, niente registrazione</li><li>I tuoi dati restano quando scegli un piano</li></ul>
+      <div class="go"><a class="btn ghost" data-href="download">Scarica Chauchera</a></div></div>
+    <div class="tile reveal" style="--d:1"><span class="m">Base</span>
+      <div class="billing"><div><span class="amt">$4</span><span class="per">al mese</span><span class="how">Disdici quando vuoi</span></div><div><span class="amt">$40</span><span class="per">all'anno</span><span class="how">2 mesi gratis</span></div></div>
+      <ul class="ticks">
+        <li>Conti, carte e contanti, in qualsiasi valuta</li>
+        <li>Posso permettermelo? fino alla prossima entrata</li>
+        <li>Budget per categoria e obiettivi di risparmio</li>
+        <li>Assistente: idee per il tuo obiettivo, la carta senza interessi e un check-up</li>
+        <li>Calendario delle bollette con il saldo di ogni giorno</li>
+        <li>Carte: data di chiusura, pagamento minimo, rate</li>
+        <li>Uscire dai debiti: il tuo piano per azzerarli</li>
+        <li>Abbonamenti e piccole spese quotidiane</li>
+        <li>Categorie che imparano, e scontrini scansionati</li>
+        <li>Importa dalla banca, da Excel o da un'altra app</li>
+        <li>Annota le spese dal telefono</li>
+        <li>Report e promemoria</li>
+        <li>Aggiornamenti e assistenza su WhatsApp</li>
+      </ul>
+      <div class="go" data-after24 style="display:grid;gap:10px"><a class="btn" data-href="basica">Scegli Base · $40 all'anno</a><a class="btn ghost" data-href="basica-mensual">Scegli Base · $4 al mese</a></div></div>
+    <div class="tile copper reveal" style="--d:2"><span class="m">Premium</span>
+      <div class="billing"><div><span class="amt">$6</span><span class="per">al mese</span><span class="how">Disdici quando vuoi</span></div><div><span class="amt">$60</span><span class="per">all'anno</span><span class="how">2 mesi gratis</span></div></div>
+      <ul class="ticks">
+        <li class="h"><b>Tutto Base, più:</b></li>
+        <li>Il mio piano: i tuoi 3 obiettivi di soldi dell'anno</li>
+        <li>Patrimonio: quanto dovresti avere e quanto hai</li>
+        <li>E se…?: prova un acquisto, un prestito o un aumento</li>
+        <li>Modalità di coppia: il tuo, il suo, e chi deve a chi</li>
+        <li class="h"><b>In Ecuador, tutti gli strumenti del SRI:</b></li>
+        <li>Fatture elettroniche che arrivano da sole dalla tua email</li>
+        <li>Spese personali e il tuo rimborso d'imposta per gruppo</li>
+        <li>Modulo SRI-GP e imposta sul reddito</li>
+        <li>Stipendio netto, décimos e fondi di riserva</li>
+      </ul>
+      <div class="go" data-after24 style="display:grid;gap:10px"><a class="btn" data-href="premium">Scegli Premium · $60 all'anno</a><a class="btn ghost" data-href="premium-mensual">Scegli Premium · $6 al mese</a></div></div>
+  </div>
+  <p class="small center reveal" data-after24 style="margin-top:18px">Hai già Base? <a data-href="mejorar">Passa a Premium</a>: paghi solo la differenza per il tempo che ti resta, e la data di scadenza non cambia.</p>
+  <p class="small center reveal" style="margin-top:22px"><b>Garanzia di 30 giorni:</b> se non fa per te, ti rimborsiamo. Con PayPal o con una carta. Prezzi in dollari USA; la pagina di pagamento è in spagnolo.</p>
+</div></section>
+
+<section class="tight" id="faq"><div class="wrap">
+  <h2 class="center reveal">Quello che chiedono tutti.</h2>
+  <div class="faq">
+    <details><summary>L'app è in italiano?</summary><p>Non ancora: Chauchera è in inglese o in spagnolo, a tua scelta. Questa pagina è in italiano per spiegarti cosa fa. I numeri, le valute e le date funzionano come ti aspetti.</p></details>
+    <details><summary>Funziona fuori dall'Ecuador?</summary><p>Sì. Chauchera è un'app di finanze personali per chiunque: conti in qualsiasi valuta (euro, dollari, pesos…) e qualsiasi banca che ti dia un file dei movimenti. Le funzioni fiscali per l'Ecuador sono un extra.</p></details>
+    <details><summary>Cosa vuol dire "Chauchera"?</summary><p>In Ecuador e in gran parte delle Ande, la chauchera è il borsellino per gli spiccioli, le "chauchas". Da qui il nome, e la moneta di rame nel logo.</p></details>
+    <details><summary>Si collega alla mia banca?</summary><p>No, e non ti chiederà mai le credenziali della banca. Importi i movimenti con i file che ti dà la tua banca (OFX, QFX, QIF, CSV o Excel), li porti da un'altra app di finanze, oppure li scrivi a mano.</p></details>
+    <details data-sale><summary>Come pago?</summary><p>Con PayPal o con una carta di debito o di credito (tramite PayPal): tocchi <i>Compra</i>, paghi, e la tua chiave appare subito. In Chauchera: <i>I have a key</i>, la incolli, fatto (serve internet solo quella volta). È un abbonamento per un Mac e un iPhone (l'iPhone quando esce la sua app): Base $40 all'anno o $4 al mese, Premium $60 all'anno o $6 al mese (pagando l'anno risparmi due mesi; il mensile è solo con PayPal); se cambi computer, scrivici e lo spostiamo. La pagina di pagamento è in spagnolo.</p></details>
+    <details><summary>Chauchera mi aiuta a risparmiare?</summary><p>Sì. All'assistente dici per cosa vuoi risparmiare, per esempio $5.000 per un viaggio, e ti dice quanto mettere da parte ogni mese e dove trovarlo nelle tue spese: le piccole spese quotidiane, un po' meno ristoranti o consegne a domicilio, gli abbonamenti da rivedere. Ti mostra quanto costa pagare solo il minimo della carta e quanto risparmi pagando di più, e ti fa un check-up: fondo di emergenza, quanto risparmi di quello che guadagni e i tuoi debiti. È incluso in Base, $40 all'anno.</p></details>
+    <details><summary>Quale piano scelgo?</summary><p>Se vuoi mettere in ordine conti, budget, carte e debiti, <b>Base</b> basta. Scegli <b>Premium</b> se vuoi pianificare: Il mio piano, il patrimonio, il simulatore E se…? o la modalità di coppia, oppure se vivi in Ecuador e dichiari le spese personali o l'imposta sul reddito al SRI. La prova di 7 giorni include tutto, quindi puoi decidere dopo.</p></details>
+    <details><summary>E se non fa per me?</summary><p>Hai 30 giorni dal pagamento per chiedere il rimborso, senza domande. Scrivici su <a href="https://wa.me/593999962080?text=Ciao%2C%20ho%20una%20domanda%20su%20Chauchera.">WhatsApp</a> o a avmlabs.dev.ec@gmail.com.</p></details>
+    <details><summary>Come funziona il rinnovo, e se non rinnovo?</summary><p>Il mensile (PayPal) si rinnova da solo e puoi disdirlo quando vuoi. L'annuale si rinnova comprandolo di nuovo: ti scriviamo prima che scada, e Chauchera mostra “Renew” negli ultimi 30 giorni. Se non rinnovi, non si cancella nulla: i tuoi conti restano sul tuo Mac e puoi vederli ed esportarli quando vuoi; per continuare ad aggiungere movimenti, rinnovi.</p></details>
+    <details><summary>Che computer mi serve?</summary><p>Un Mac con macOS 13 (Ventura) o successivo, Apple Silicon o Intel. Chauchera per iPhone arriva presto (<a href="#iphone">fatti avvisare</a>), poi Windows.</p></details>
+    <details data-sale><summary>Cosa succede dopo i 7 giorni?</summary><p>I tuoi conti restano dove sono: puoi vederli ed esportarli quando vuoi. Per continuare ad aggiungere movimenti, scegli il tuo piano e incolla la chiave in Chauchera; tutto quello che hai fatto nella prova resta.</p></details>
+    <details><summary>Domande o un problema?</summary><p>Scrivici su WhatsApp al <a href="https://wa.me/593999962080?text=Ciao%2C%20ho%20una%20domanda%20su%20Chauchera.">+593 99 996 2080</a> o a <a href="mailto:avmlabs.dev.ec@gmail.com">avmlabs.dev.ec@gmail.com</a>. Risponde la persona che fa Chauchera (in italiano, inglese o spagnolo).</p></details>
+  </div>
+</div></section>
+
+<section class="last center tight"><div class="wrap">
+  <span class="coin reveal" style="display:inline-block;width:56px;height:56px;margin-bottom:30px" aria-hidden="true"></span>
+  <h2 class="reveal">I tuoi soldi, <em>in ordine</em>.</h2>
+  <p class="lede center reveal" style="--d:1">Provala gratis per 7 giorni. Se fa per te, scegli il tuo piano: Base o Premium.</p>
+  <div class="ctas reveal" style="--d:1"><a class="btn" data-href="download">Scarica · gratis per 7 giorni</a><a class="btn ghost" href="#prezzi">Vedi i piani</a></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <span>© 2026 <span data-optional="name"><span data-text="name"></span> · </span>Chauchera, fatta a Cuenca, Ecuador, da <a href="https://avmlabs.alvarovm.uk/">AVM Labs</a></span>
+  <span><a href="../en/" hreflang="en" lang="en">English</a> · <a href="../" hreflang="es" lang="es">Español</a> · <a href="../privacidad.html">Privacy</a> · <a href="https://wa.me/593999962080?text=Ciao%2C%20ho%20una%20domanda%20su%20Chauchera.">WhatsApp</a><span data-optional="email"> · <a data-href="mail">Email</a></span></span>
+</div></footer>
+
+<script>
+  // CONFIG into the page (as on ../en/index.html)
+  if (Date.now() >= Date.parse(CONFIG.launchEnds)) { CONFIG.price = CONFIG.regularPrice; for (const el of document.querySelectorAll("[data-launch]")) el.remove(); }
+  if (CONFIG.nextShipped) for (const el of document.querySelectorAll(".next, [data-pre24]")) (el.closest("p.center") ?? el).remove();
+  else for (const el of document.querySelectorAll("[data-after24]")) el.remove();
+  for (const el of document.querySelectorAll("[data-optional]")) if (!CONFIG[el.dataset.optional] || CONFIG[el.dataset.optional].includes("{{")) el.remove();
+  if (CONFIG.price) for (const el of document.querySelectorAll("[data-noprice]")) el.remove();
+  for (const el of document.querySelectorAll("[data-text]")) el.textContent = CONFIG[el.dataset.text];
+  const LINKS = { download: CONFIG.download, buy: CONFIG.buyUrl, mail: "mailto:" + CONFIG.email };
+  for (const p of ["basica", "premium", "basica-mensual", "premium-mensual", "mejorar"]) LINKS[p] = CONFIG.payBase + "/" + p;
+  for (const el of document.querySelectorAll("[data-href]")) el.href = LINKS[el.dataset.href];
+</script>
+<script src="../chauchera.js?v=2"></script>
+<script src="../home.js?v=5"></script>
+</body>
+</html>
