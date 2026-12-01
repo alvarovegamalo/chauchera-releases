@@ -1,5 +1,6 @@
 // The sales pages' shared behaviour (index.html, ecuador/, en/); each part runs only where its section exists.
 (() => {
+  document.documentElement.classList.add("js");
   const $ = (id) => document.getElementById(id);
   const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
   const fmt = window.chauchera.fmt;
