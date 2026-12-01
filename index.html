@@ -28,7 +28,7 @@
  "@type": "SoftwareApplication",
  "name": "Chauchera",
  "url": "https://chauchera.alvarovm.uk/",
- "description": "App de finanzas personales y del hogar para Mac: cuentas, tarjetas, presupuesto, metas, plan para salir de deudas, suscripciones y modo pareja. Suscripción anual: Básica $40, Completa $60. Tus datos se quedan en tu computadora.",
+ "description": "App de finanzas personales y del hogar para Mac: cuentas, tarjetas, presupuesto, metas, plan para salir de deudas, suscripciones y modo pareja. Suscripción anual: Básica $40, Premium $60. Tus datos se quedan en tu computadora.",
  "applicationCategory": "FinanceApplication",
  "operatingSystem": "macOS 13 o posterior (Apple Silicon e Intel)",
  "inLanguage": ["es", "en"],
@@ -58,9 +58,9 @@
    "url": "https://chauchera.alvarovm.uk/#precio", "description": "Suscripción anual, una Mac y un iPhone"},
   {"@type": "Offer", "name": "Básica mensual", "price": "4", "priceCurrency": "USD", "availability": "https://schema.org/InStock",
    "url": "https://chauchera.alvarovm.uk/#precio", "description": "Suscripción mensual con PayPal, una Mac y un iPhone"},
-  {"@type": "Offer", "name": "Completa", "price": "60", "priceCurrency": "USD", "availability": "https://schema.org/InStock",
+  {"@type": "Offer", "name": "Premium", "price": "60", "priceCurrency": "USD", "availability": "https://schema.org/InStock",
    "url": "https://chauchera.alvarovm.uk/#precio", "description": "Suscripción anual, una Mac y un iPhone: Básica más planificación y SRI"},
-  {"@type": "Offer", "name": "Completa mensual", "price": "6", "priceCurrency": "USD", "availability": "https://schema.org/InStock",
+  {"@type": "Offer", "name": "Premium mensual", "price": "6", "priceCurrency": "USD", "availability": "https://schema.org/InStock",
    "url": "https://chauchera.alvarovm.uk/#precio", "description": "Suscripción mensual con PayPal, una Mac y un iPhone: Básica más planificación y SRI"}
  ],
  "publisher": {
@@ -115,7 +115,7 @@
    "name": "¿Cómo pago?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Con PayPal o con tarjeta de débito o crédito (a través de PayPal): toca Comprar, pagas y ves tu clave al instante. En Chauchera: Tengo una clave, pegas la clave y listo (necesitas internet esa vez). Es una suscripción: Básica $40 al año o $4 al mes, Completa $60 al año o $6 al mes (pagando el año te ahorras dos meses; mes a mes, solo con PayPal), para una Mac y un iPhone tuyos (el iPhone, cuando llegue su app); si cambias de equipo, escríbenos y la movemos."
+    "text": "Con PayPal o con tarjeta de débito o crédito (a través de PayPal): toca Comprar, pagas y ves tu clave al instante. En Chauchera: Tengo una clave, pegas la clave y listo (necesitas internet esa vez). Es una suscripción: Básica $40 al año o $4 al mes, Premium $60 al año o $6 al mes (pagando el año te ahorras dos meses; mes a mes, solo con PayPal), para una Mac y un iPhone tuyos (el iPhone, cuando llegue su app); si cambias de equipo, escríbenos y la movemos."
    }
   },
   {
@@ -131,7 +131,7 @@
    "name": "¿Qué plan me conviene?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Si solo quieres ordenar tus cuentas, tu presupuesto, tus tarjetas y tus deudas, Básica te alcanza. Toma Completa si vives en Ecuador y declaras gastos personales o impuesto a la renta, o si quieres planificar en serio: Mi plan, tu patrimonio, el simulador ¿Y si…? o el modo pareja. En la prueba de 7 días usas todo, así que puedes decidir después."
+    "text": "Si solo quieres ordenar tus cuentas, tu presupuesto, tus tarjetas y tus deudas, Básica te alcanza. Toma Premium si vives en Ecuador y declaras gastos personales o impuesto a la renta, o si quieres planificar en serio: Mi plan, tu patrimonio, el simulador ¿Y si…? o el modo pareja. En la prueba de 7 días usas todo, así que puedes decidir después."
    }
   },
   {
@@ -147,7 +147,7 @@
    "name": "¿Cómo se renueva y qué pasa si no renuevo?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Con PayPal la suscripción se renueva sola cada año y la cancelas cuando quieras. Si pagaste por transferencia o Deuna, te escribimos antes de que venza para renovar. Si no renuevas, nada se borra: tus cuentas siguen en tu Mac y puedes verlas y exportarlas cuando quieras; para seguir anotando, renuevas."
+    "text": "Mes a mes (PayPal) la suscripción se renueva sola y la cancelas cuando quieras. El plan anual se renueva comprándolo otra vez: te avisamos antes de que venza. Si no renuevas, nada se borra: tus cuentas siguen en tu Mac y puedes verlas y exportarlas cuando quieras; para seguir anotando, renuevas."
    }
   },
   {
@@ -187,11 +187,12 @@
 <script>
   // ── Fill these in before publishing (scripts/check_store.sh checks) ───────────────────────────────
   const CONFIG = {
-    nextShipped: false,                  // true the day 2.4 is the download: removes every "Próxima versión" tag
+    nextShipped: true,                   // true the day 2.4 is the download: removes every "Próxima versión" tag
     mode: "sale",                        // "lista" until launch (the waiting list), then "sale" (Download and Buy)
     price: "40",                         // one-time, launch price until launchEnds (then regularPrice): shown as "$40"; empty: buttons just say "Comprar"
     regularPrice: "40",
     launchEnds: "2026-12-21T05:00:00Z",  // the end of Dec 20 in Ecuador; the checkout switches at the same moment (pay/ LAUNCH_UNTIL)
+    payBase: "https://chauchera.alvarovm.uk/pagar",   // the plans' checkouts (pay/): /basica, /basica-mensual, /premium, /premium-mensual, /mejorar
     buyUrl: "https://chauchera.alvarovm.uk/pagar/chauchera",   // the checkout (pay/): PayPal or card
     download: "https://github.com/alvarovegamalo/chauchera-releases/releases/latest/download/Chauchera-para-Mac.dmg",   // RELEASES = https://github.com/alvarovegamalo/chauchera-releases
     email: "avmlabs.dev.ec@gmail.com",                 // where people write to you
@@ -504,7 +505,7 @@
 <!-- ── try it / price ── -->
 <section id="precio"><div class="wrap">
   <h2 class="center reveal">Pruébala gratis. <em>Después, elige tu plan.</em></h2>
-  <p class="lede center reveal" style="--d:1">Úsala completa 7 días, sin tarjeta, y mírala primero con datos de ejemplo. Si te sirve, eliges una suscripción anual, Básica o Completa, con 30 días para pedir tu plata de vuelta.</p>
+  <p class="lede center reveal" style="--d:1">Úsala completa 7 días, sin tarjeta, y mírala primero con datos de ejemplo. Si te sirve, eliges una suscripción anual, Básica o Premium, con 30 días para pedir tu plata de vuelta.</p>
   <ol class="start reveal" style="--d:1" aria-label="Cómo empiezas">
     <li><b>Descárgala y ábrela.</b><span>Mírala primero con datos de ejemplo, si quieres.</span></li>
     <li><b>Agrega tus cuentas.</b><span>Con su saldo de hoy, o importa el archivo de tu banco.</span></li>
@@ -512,7 +513,7 @@
   </ol>
   <div class="offer plans">
     <div class="tile reveal"><span class="m">Prueba gratis</span>
-      <span class="price">$0</span><p>7 días · todo lo de Completa</p>
+      <span class="price">$0</span><p>7 días · todo lo de Premium</p>
       <ul class="ticks"><li>Con datos de ejemplo para mirarla primero</li><li>Sin tarjeta, sin registro</li><li>Tus datos se quedan cuando eliges un plan</li></ul>
       <div class="go"><a class="btn ghost" data-href="download">Descargar Chauchera</a></div></div>
     <div class="tile reveal" style="--d:1"><span class="m">Básica</span>
@@ -531,8 +532,9 @@
         <li>Anota desde tu teléfono</li>
         <li>Informes y avisos</li>
         <li>Actualizaciones y soporte por WhatsApp</li>
-      </ul></div>
-    <div class="tile copper reveal" style="--d:2"><span class="m">Completa</span>
+      </ul>
+      <div class="go" data-after24 style="display:grid;gap:10px"><a class="btn" data-href="basica">Elegir Básica · $40 al año</a><a class="btn ghost" data-href="basica-mensual">O $4 al mes</a></div></div>
+    <div class="tile copper reveal" style="--d:2"><span class="m">Premium</span>
       <span class="price">$60<small>/año</small></span><p>o $6 al mes · <b>2 meses gratis</b> pagando el año</p>
       <ul class="ticks">
         <li class="h"><b>Todo lo de Básica, y además:</b></li>
@@ -545,17 +547,19 @@
         <li>Gastos personales y tu rebaja por grupo</li>
         <li>Formulario SRI-GP e impuesto a la renta</li>
         <li>Sueldo neto, décimos y fondos de reserva</li>
-      </ul></div>
+      </ul>
+      <div class="go" data-after24 style="display:grid;gap:10px"><a class="btn" data-href="premium">Elegir Premium · $60 al año</a><a class="btn ghost" data-href="premium-mensual">O $6 al mes</a></div></div>
   </div>
-  <div class="early tile reveal" data-pre24><p><b>Antes de la versión 2.4, un solo pago.</b> Los planes empiezan con la próxima versión de Chauchera. Si compras hoy, pagas $<span data-text="price"></span> una sola vez y te quedas con Completa sin pagar más, en dos Macs.</p>
+  <div class="early tile reveal" data-pre24><p><b>Antes de la versión 2.4, un solo pago.</b> Los planes empiezan con la próxima versión de Chauchera. Si compras hoy, pagas $<span data-text="price"></span> una sola vez y te quedas con Premium sin pagar más, en dos Macs.</p>
     <a class="btn" data-href="buy">Comprar · $<span data-text="price"></span></a></div>
+  <p class="small center reveal" data-after24 style="margin-top:18px">¿Ya tienes Básica? <a data-href="mejorar">Mejora a Premium</a>: pagas solo la diferencia por el tiempo que te queda y la fecha de vencimiento no cambia.</p>
   <p class="small center reveal" style="margin-top:22px"><b>Garantía de 30 días:</b> si no te convence, te devolvemos tu plata. Con PayPal o tarjeta. ¿En Ecuador y prefieres transferencia o Deuna? <a href="https://wa.me/593999962080?text=Hola%2C%20quiero%20comprar%20Chauchera%20por%20transferencia.">Escríbenos por WhatsApp</a>.</p>
 </div></section>
 
 <!-- ── Ecuador ── -->
 <section id="ecuador" class="tight"><div class="wrap">
   <h2 class="center reveal">¿Vives en Ecuador? <em>También tus impuestos.</em></h2>
-  <p class="lede center reveal" style="--d:1">Si vives en Ecuador, el plan Completa también se encarga del SRI. Si no, simplemente no lo necesitas.</p>
+  <p class="lede center reveal" style="--d:1">Si vives en Ecuador, el plan Premium también se encarga del SRI. Si no, simplemente no lo necesitas.</p>
   <div class="bento">
     <div class="tile s2 reveal"><span class="m">Facturas del SRI</span><h3>Llegan solas desde tu correo.</h3></div>
     <div class="tile s2 copper reveal" style="--d:1"><span class="m">Gastos personales</span><h3>Tu rebaja, calculada por grupo del SRI.</h3></div>
@@ -571,11 +575,11 @@
     <details><summary>¿Sirve si no vivo en Ecuador?</summary><p>Sí. Chauchera es una app de finanzas personales para cualquiera: funciona en español o en inglés, con cuentas en cualquier moneda (dólares, pesos, euros…) y con el archivo de movimientos de cualquier banco. Las funciones del SRI son un extra para quien vive en Ecuador.</p></details>
     <details><summary>¿Qué significa «chauchera»?</summary><p>En Ecuador, y en buena parte de los Andes, la chauchera es el monedero de las monedas sueltas, las «chauchas». De ahí el nombre, y la moneda de cobre del logo.</p></details>
     <details><summary>¿Necesita conexión con mi banco?</summary><p>No, y nunca te pedirá la clave de tu banco. Importas los movimientos con los archivos que te da tu banco (OFX, QFX, QIF, CSV o Excel), los pasas desde otra app de finanzas o los escribes.</p></details>
-    <details data-sale><summary>¿Cómo pago?</summary><p>Con PayPal o con tarjeta de débito o crédito (a través de PayPal): toca <i>Comprar</i>, pagas y ves tu clave al instante. En Chauchera: <i>Tengo una clave</i>, pegas la clave y listo (necesitas internet esa vez). Es una suscripción: Básica $40 al año o $4 al mes, Completa $60 al año o $6 al mes (pagando el año te ahorras dos meses; mes a mes, solo con PayPal), para una Mac y un iPhone tuyos (el iPhone, cuando llegue su app); si cambias de equipo, escríbenos y la movemos.</p></details>
+    <details data-sale><summary>¿Cómo pago?</summary><p>Con PayPal o con tarjeta de débito o crédito (a través de PayPal): toca <i>Comprar</i>, pagas y ves tu clave al instante. En Chauchera: <i>Tengo una clave</i>, pegas la clave y listo (necesitas internet esa vez). Es una suscripción: Básica $40 al año o $4 al mes, Premium $60 al año o $6 al mes (pagando el año te ahorras dos meses; mes a mes, solo con PayPal), para una Mac y un iPhone tuyos (el iPhone, cuando llegue su app); si cambias de equipo, escríbenos y la movemos.</p></details>
     <details><summary>¿Chauchera me ayuda a ahorrar?</summary><p>Sí. Con el asistente (llega en la próxima versión) le dices para qué quieres ahorrar, por ejemplo $5.000 para un viaje, y te dice cuánto apartar cada mes y de dónde sacarlo en tus propios gastos: los gastos hormiga, un poco menos en restaurantes o delivery, las suscripciones que puedes revisar. Te muestra lo que cuesta pagar solo el mínimo de tu tarjeta y cuánto te ahorras si pagas más, y te hace un chequeo: fondo de emergencia, cuánto ahorras de lo que ganas y tus deudas. Viene en Básica, $40 al año.</p></details>
-    <details><summary>¿Qué plan me conviene?</summary><p>Si solo quieres ordenar tus cuentas, tu presupuesto, tus tarjetas y tus deudas, <b>Básica</b> te alcanza. Toma <b>Completa</b> si vives en Ecuador y declaras gastos personales o impuesto a la renta, o si quieres planificar en serio: Mi plan, tu patrimonio, el simulador ¿Y si…? o el modo pareja. En la prueba de 7 días usas todo, así que puedes decidir después.</p></details>
+    <details><summary>¿Qué plan me conviene?</summary><p>Si solo quieres ordenar tus cuentas, tu presupuesto, tus tarjetas y tus deudas, <b>Básica</b> te alcanza. Toma <b>Premium</b> si vives en Ecuador y declaras gastos personales o impuesto a la renta, o si quieres planificar en serio: Mi plan, tu patrimonio, el simulador ¿Y si…? o el modo pareja. En la prueba de 7 días usas todo, así que puedes decidir después.</p></details>
     <details><summary>¿Y si no me convence?</summary><p>Tienes 30 días desde que pagas para pedir tu plata de vuelta, sin explicaciones. Escríbenos por <a href="https://wa.me/593999962080?text=Hola%2C%20tengo%20una%20pregunta%20sobre%20Chauchera.">WhatsApp</a> o a avmlabs.dev.ec@gmail.com.</p></details>
-    <details><summary>¿Cómo se renueva y qué pasa si no renuevo?</summary><p>Con PayPal la suscripción se renueva sola cada año y la cancelas cuando quieras. Si pagaste por transferencia o Deuna, te escribimos antes de que venza para renovar. Si no renuevas, nada se borra: tus cuentas siguen en tu Mac y puedes verlas y exportarlas cuando quieras; para seguir anotando, renuevas.</p></details>
+    <details><summary>¿Cómo se renueva y qué pasa si no renuevo?</summary><p>Mes a mes (PayPal) la suscripción se renueva sola y la cancelas cuando quieras. El plan anual se renueva comprándolo otra vez: te avisamos antes de que venza y en Chauchera aparece «Renovar» en los últimos 30 días. Si no renuevas, nada se borra: tus cuentas siguen en tu Mac y puedes verlas y exportarlas cuando quieras; para seguir anotando, renuevas.</p></details>
     <details><summary>¿Qué computadora necesito?</summary><p>Una Mac con macOS 13 (Ventura) o posterior, con Apple Silicon o Intel. Chauchera para iPhone llega pronto (<a href="#iphone">avísame</a>), y después para Windows.</p></details>
     <details data-sale><summary>¿Qué pasa cuando terminan los 7 días?</summary><p>Tus cuentas siguen ahí: puedes verlas y exportarlas cuando quieras. Para seguir anotando, eliges tu plan y pegas tu clave en Chauchera; todo lo que hiciste en la prueba se queda.</p></details>
     <details><summary>¿Tienes dudas o un problema?</summary><p>Escríbenos por WhatsApp al <a href="https://wa.me/593999962080?text=Hola%2C%20tengo%20una%20pregunta%20sobre%20Chauchera.">+593 99 996 2080</a> o a <a href="mailto:avmlabs.dev.ec@gmail.com">avmlabs.dev.ec@gmail.com</a>. Te responde quien hace Chauchera.</p></details>
@@ -585,7 +589,7 @@
 <section class="last center tight"><div class="wrap">
   <span class="coin reveal" style="display:inline-block;width:56px;height:56px;margin-bottom:30px" aria-hidden="true"></span>
   <h2 class="reveal">Tu plata, <em>en orden</em>.</h2>
-  <p class="lede center reveal" style="--d:1">Pruébala gratis 7 días. Si te sirve, elige tu plan: Básica o Completa.</p>
+  <p class="lede center reveal" style="--d:1">Pruébala gratis 7 días. Si te sirve, elige tu plan: Básica o Premium.</p>
   <div class="ctas reveal" style="--d:1"><a class="btn" data-href="download">Descargar · prueba gratis 7 días</a><a class="btn ghost" href="#precio">Ver planes</a></div>
 </div></section>
 </main>
@@ -599,10 +603,12 @@
   // CONFIG into the page: a field not filled in yet hides what shows it
   if (Date.now() >= Date.parse(CONFIG.launchEnds)) { CONFIG.price = CONFIG.regularPrice; for (const el of document.querySelectorAll("[data-launch]")) el.remove(); }
   if (CONFIG.nextShipped) for (const el of document.querySelectorAll(".next, [data-pre24]")) (el.closest("p.center") ?? el).remove();
+  else for (const el of document.querySelectorAll("[data-after24]")) el.remove();     // the plans' buy buttons exist from 2.4 on
   for (const el of document.querySelectorAll("[data-optional]")) if (!CONFIG[el.dataset.optional] || CONFIG[el.dataset.optional].includes("{{")) el.remove();
   if (CONFIG.price) for (const el of document.querySelectorAll("[data-noprice]")) el.remove();
   for (const el of document.querySelectorAll("[data-text]")) el.textContent = CONFIG[el.dataset.text];
   const LINKS = { download: CONFIG.download, buy: CONFIG.buyUrl, mail: "mailto:" + CONFIG.email };
+  for (const p of ["basica", "premium", "basica-mensual", "premium-mensual", "mejorar"]) LINKS[p] = CONFIG.payBase + "/" + p;
   for (const el of document.querySelectorAll("[data-href]")) el.href = LINKS[el.dataset.href];
 </script>
 <script src="./chauchera.js"></script>
