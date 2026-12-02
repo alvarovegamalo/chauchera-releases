@@ -77,7 +77,7 @@
   {"@type": "Question", "name": "Quale piano scelgo?", "acceptedAnswer": {"@type": "Answer", "text": "Se vuoi mettere in ordine conti, budget, carte e debiti, Base basta. Scegli Premium se vuoi pianificare: Il mio piano, il patrimonio, il simulatore E se…? o la modalità di coppia, oppure se vivi in Ecuador e dichiari le spese personali o l'imposta sul reddito al SRI. La prova di 7 giorni include tutto, quindi puoi decidere dopo."}},
   {"@type": "Question", "name": "E se non fa per me?", "acceptedAnswer": {"@type": "Answer", "text": "Hai 30 giorni dal pagamento per chiedere il rimborso, senza domande. Scrivici su WhatsApp o a avmlabs.dev.ec@gmail.com."}},
   {"@type": "Question", "name": "Come funziona il rinnovo, e se non rinnovo?", "acceptedAnswer": {"@type": "Answer", "text": "Il mensile (PayPal) si rinnova da solo e puoi disdirlo quando vuoi. L'annuale si rinnova comprandolo di nuovo: ti scriviamo prima che scada. Se non rinnovi, non si cancella nulla: i tuoi conti restano sul tuo Mac e puoi vederli ed esportarli quando vuoi; per continuare ad aggiungere movimenti, rinnovi."}},
-  {"@type": "Question", "name": "Che computer mi serve?", "acceptedAnswer": {"@type": "Answer", "text": "Un Mac con macOS 13 (Ventura) o successivo, Apple Silicon o Intel. Chauchera per iPhone arriva presto, poi Windows."}},
+  {"@type": "Question", "name": "Che computer mi serve?", "acceptedAnswer": {"@type": "Answer", "text": "Un Mac con macOS 13 (Ventura) o successivo, Apple Silicon o Intel. Per iPhone, Chauchera è sull'App Store (iOS 17 o successivo). Poi arriva Windows."}},
   {"@type": "Question", "name": "Domande o un problema?", "acceptedAnswer": {"@type": "Answer", "text": "Scrivici su WhatsApp al +593 99 996 2080 o a avmlabs.dev.ec@gmail.com. Risponde la persona che fa Chauchera."}}
  ]
 }
@@ -86,7 +86,7 @@
 <link rel="icon" href="../img/icon-192.png">
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="preload" href="../fonts/InterTight.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../home.css?v=13">
+<link rel="stylesheet" href="../home.css?v=14">
 </head>
 <body class="lista">
 <script>
@@ -285,10 +285,10 @@
 </div></section>
 
 <section id="iphone" class="tight"><div class="wrap">
-  <h2 class="center reveal">E presto, <em>sul tuo iPhone</em>.</h2>
+  <h2 class="center reveal">E adesso, <em>sul tuo iPhone</em>.</h2>
   <p class="lede center reveal" style="--d:1">Chauchera per iPhone è tutta l'app in tasca: annoti una spesa in pochi secondi, scansioni lo scontrino e vedi quanto ti resta per il mese, ovunque tu sia.</p>
   <div class="phone-grid">
-    <figure class="iphone reveal" aria-label="Come sarà Chauchera su iPhone: la schermata Home, con Annota una spesa, le spese del mese, i prossimi pagamenti e gli ultimi movimenti">
+    <figure class="iphone reveal" aria-label="Chauchera su iPhone: la schermata Home, con Annota una spesa, le spese del mese, i prossimi pagamenti e gli ultimi movimenti">
       <div class="ip-screen" aria-hidden="true">
         <div class="ip-status"><span>9:41</span><span class="ip-island"></span><span class="ip-icons"><i></i><i></i><i></i></span></div>
         <div class="ip-title"><span class="coin"></span>Chauchera</div>
@@ -315,21 +315,14 @@
       </div>
     </figure>
     <div class="reveal" style="--d:1">
-      <p class="soon-badge">Presto sull'App Store</p>
+      <p class="soon-badge">Ora sull'App Store · iPhone con iOS 17 o successivo</p>
       <ul class="ways">
         <li><b>Annotala in pochi secondi</b><span>L'importo, il conto, fatto: la categoria te la suggerisce Chauchera.</span></li>
         <li><b>Scansiona lo scontrino</b><span>La fotocamera legge il totale, la data e il negozio, direttamente sul tuo iPhone.</span></li>
         <li><b>Il tuo mese a colpo d'occhio</b><span>Il budget, gli obiettivi di risparmio e i prossimi pagamenti.</span></li>
         <li><b>I tuoi dati sul tuo iPhone</b><span>Nessun account cloud e nessuna credenziale della banca, come sul Mac.</span></li>
       </ul>
-      <form class="join" id="lista-form" data-para="iphone" novalidate aria-label="Avvisami quando Chauchera arriva su iPhone">
-        <label for="lista-email" class="sr">La tua email</label>
-        <input id="lista-email" type="email" name="email" autocomplete="email" placeholder="tu@email.com" required maxlength="254">
-        <button class="btn" type="submit" id="lista-btn">Avvisami</button>
-      </form>
-      <label class="consent" id="consent-row"><input type="checkbox" id="lista-consent" form="lista-form"> Accetto di ricevere un'email quando arriva su iPhone.</label>
-      <input type="text" name="website" id="lista-website" form="lista-form" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp">
-      <p id="lista-msg" class="msg" role="status" aria-live="polite"></p>
+      <p class="store-cta"><a class="btn" href="https://apps.apple.com/app/id6841180948">Scaricala dall'App Store</a></p>
     </div>
   </div>
 </div></section>
@@ -430,12 +423,12 @@
     <details><summary>Funziona fuori dall'Ecuador?</summary><p>Sì. Chauchera è un'app di finanze personali per chiunque: conti in qualsiasi valuta (euro, dollari, pesos…) e qualsiasi banca che ti dia un file dei movimenti. Le funzioni fiscali per l'Ecuador sono un extra.</p></details>
     <details><summary>Cosa vuol dire "Chauchera"?</summary><p>In Ecuador e in gran parte delle Ande, la chauchera è il borsellino per gli spiccioli, le "chauchas". Da qui il nome, e la moneta di rame nel logo.</p></details>
     <details><summary>Si collega alla mia banca?</summary><p>No, e non ti chiederà mai le credenziali della banca. Importi i movimenti con i file che ti dà la tua banca (OFX, QFX, QIF, CSV o Excel), li porti da un'altra app di finanze, oppure li scrivi a mano.</p></details>
-    <details data-sale><summary>Come pago?</summary><p>Con PayPal o con una carta di debito o di credito (tramite PayPal): tocchi <i>Compra</i>, paghi, e la tua chiave appare subito. In Chauchera: <i>I have a key</i>, la incolli, fatto (serve internet solo quella volta). È un abbonamento per un Mac e un iPhone (l'iPhone quando esce la sua app): Base $40 all'anno o $4 al mese, Premium $60 all'anno o $6 al mese (pagando l'anno risparmi due mesi; il mensile è solo con PayPal); se cambi computer, scrivici e lo spostiamo. La pagina di pagamento è in spagnolo.</p></details>
+    <details data-sale><summary>Come pago?</summary><p>Con PayPal o con una carta di debito o di credito (tramite PayPal): tocchi <i>Compra</i>, paghi, e la tua chiave appare subito. In Chauchera: <i>I have a key</i>, la incolli, fatto (serve internet solo quella volta). È un abbonamento per un Mac e un iPhone: Base $40 all'anno o $4 al mese, Premium $60 all'anno o $6 al mese (pagando l'anno risparmi due mesi; il mensile è solo con PayPal); se cambi computer, scrivici e lo spostiamo. La pagina di pagamento è in spagnolo.</p></details>
     <details><summary>Chauchera mi aiuta a risparmiare?</summary><p>Sì. All'assistente dici per cosa vuoi risparmiare, per esempio $5.000 per un viaggio, e ti dice quanto mettere da parte ogni mese e dove trovarlo nelle tue spese: le piccole spese quotidiane, un po' meno ristoranti o consegne a domicilio, gli abbonamenti da rivedere. Ti mostra quanto costa pagare solo il minimo della carta e quanto risparmi pagando di più, e ti fa un check-up: fondo di emergenza, quanto risparmi di quello che guadagni e i tuoi debiti. È incluso in Base, $40 all'anno.</p></details>
     <details><summary>Quale piano scelgo?</summary><p>Se vuoi mettere in ordine conti, budget, carte e debiti, <b>Base</b> basta. Scegli <b>Premium</b> se vuoi pianificare: Il mio piano, il patrimonio, il simulatore E se…? o la modalità di coppia, oppure se vivi in Ecuador e dichiari le spese personali o l'imposta sul reddito al SRI. La prova di 7 giorni include tutto, quindi puoi decidere dopo.</p></details>
     <details><summary>E se non fa per me?</summary><p>Hai 30 giorni dal pagamento per chiedere il rimborso, senza domande. Scrivici su <a href="https://wa.me/593999962080?text=Ciao%2C%20ho%20una%20domanda%20su%20Chauchera.">WhatsApp</a> o a avmlabs.dev.ec@gmail.com.</p></details>
     <details><summary>Come funziona il rinnovo, e se non rinnovo?</summary><p>Il mensile (PayPal) si rinnova da solo e puoi disdirlo quando vuoi. L'annuale si rinnova comprandolo di nuovo: ti scriviamo prima che scada, e Chauchera mostra “Renew” negli ultimi 30 giorni. Se non rinnovi, non si cancella nulla: i tuoi conti restano sul tuo Mac e puoi vederli ed esportarli quando vuoi; per continuare ad aggiungere movimenti, rinnovi.</p></details>
-    <details><summary>Che computer mi serve?</summary><p>Un Mac con macOS 13 (Ventura) o successivo, Apple Silicon o Intel. Chauchera per iPhone arriva presto (<a href="#iphone">fatti avvisare</a>), poi Windows.</p></details>
+    <details><summary>Che computer mi serve?</summary><p>Un Mac con macOS 13 (Ventura) o successivo, Apple Silicon o Intel. Per iPhone, <a href="https://apps.apple.com/app/id6841180948">Chauchera è sull'App Store</a> (iOS 17 o successivo). Poi arriva Windows.</p></details>
     <details data-sale><summary>Cosa succede dopo i 7 giorni?</summary><p>I tuoi conti restano dove sono: puoi vederli ed esportarli quando vuoi. Per continuare ad aggiungere movimenti, scegli il tuo piano e incolla la chiave in Chauchera; tutto quello che hai fatto nella prova resta.</p></details>
     <details><summary>Domande o un problema?</summary><p>Scrivici su WhatsApp al <a href="https://wa.me/593999962080?text=Ciao%2C%20ho%20una%20domanda%20su%20Chauchera.">+593 99 996 2080</a> o a <a href="mailto:avmlabs.dev.ec@gmail.com">avmlabs.dev.ec@gmail.com</a>. Risponde la persona che fa Chauchera (in italiano, inglese o spagnolo).</p></details>
   </div>
